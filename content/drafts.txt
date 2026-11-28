@@ -1,3 +1,59 @@
+[2359] (retail) AKIKI London opens new Mumbai store at Infiniti Mall
+    AKIKI London has expanded its footprint in Mumbai by launching a new retail store at Infiniti Mall in Malad. The development marks a physical expansion for the brand within the region.
+    sources: India Retailing
+
+[2361] (d2c) Black Friday D2C Spending Rises 63% as Orders Jump 55%: GoKwik
+    Black Friday D2C spending rose by 63% while orders jumped by 55%, according to GoKwik. The data highlights significant growth in direct-to-consumer sales during the Black Friday period.
+    sources: MediaNews4U
+
+[2362] (d2c) D2C Growth Playbook: Building and Scaling a Brand
+    This article discusses the playbook for building and scaling a direct-to-consumer brand. It explores the key steps and strategies required for D2C growth.
+    sources: SheThePeople
+
+[2364] (textiles) Gokaldas Exports and Sportking gain as orders shift to India
+    Global fashion brands are shifting apparel orders from Bangladesh to India. This shift has resulted in gains for companies like Gokaldas Exports and Sportking.
+    sources: Kotak Neo
+
+[2365] (textiles) Bangladesh unrest pushes fashion brands to shift orders to India
+    Unrest in Bangladesh is causing global fashion brands to shift their orders to India. This shift impacts the textile and export sector in the region.
+    sources: Free Press Kashmir
+
+[2366] (textiles) Zara, H&M, and Marks & Spencer move garment orders to India
+    Global brands including Zara, H&M, and Marks & Spencer are shifting their garment manufacturing orders from Bangladesh to India. This strategic shift impacts the textile and export sector.
+    sources: The Indian Express
+
+[2367] (textiles) Textile exporters unfazed, pin hopes on early trade deal
+    Textile exporters remain unfazed and are pinning their hopes on an early trade deal. The text does not provide additional details or figures regarding the exporters or the trade agreement.
+    sources: The Financial Express
+
+[2368] (textiles) Textile stocks gain as global brands turn to India
+    Textile stocks including Gokaldas Exports and Trident gained up to 8 percent. The increase follows global brands turning their attention to India.
+    sources: Livemint
+
+[2369] (textiles) Global Fashion Brands Turn to India Amid Bangladesh Garment Crisis
+    Global fashion brands are turning to India as Bangladesh faces a garment crisis. The shift highlights changes in the textiles and exports sector.
+    sources: Outlook India
+
+[2370] (textiles) Kiaasa Retail Hits Upper Circuit After ₹45 Cr Export Order
+    Kiaasa Retail hit a 5% upper circuit following a ₹45 crore garment export order from a Dubai-based firm.
+    sources: Trade Brains
+
+[2371] (textiles) Why textile stocks like Gokaldas Exports and KPR Mill are rallying
+    Textile stocks including Gokaldas Exports and KPR Mill are experiencing a rally in the market. The article discusses the triggers behind this upward movement in the textile sector.
+    sources: Business Today
+
+[2372] (textiles) US Tariff Proposal Keeps Most Indian Textiles and Garments in Scope
+    A US tariff proposal exempts smartphones while keeping most Indian textiles and garments in scope. The measure impacts the Indian textile and garment sector regarding exports to the United States.
+    sources: Munsif News 24x7
+
+[2373] (textiles) Trump's Proposed Tariffs: Textiles Remain Exposed
+    Proposed tariffs by Trump exempt smartphones and medicines while leaving Indian textiles exposed. The text notes potential impacts on the textiles sector under trade policy changes.
+    sources: Dainik Jagran MP CG
+
+[2375] (policy) Bangladesh Moves Madras HC to Cancel India's Tangail Saree GI Tag
+    Bangladesh has moved the Madras High Court to challenge India's Geographical Indication (GI) tag for the Tangail saree. The legal challenge highlights a potential dispute over market share for the traditional textile.
+    sources: The Times of India
+
 [2341] (funding) Zerodha co-founder Nikhil Kamath's WTF invests in Ayurveda brand
     Zerodha co-founder Nikhil Kamath's WTF has invested in an Ayurveda-inspired brand following its five million dollar round. The investment connects to the funding sector of the business.
     sources: Livemint
@@ -136,7 +192,7 @@
 
 [2252] (funding) Nikhil Kamath’s WTF invests in beauty brand indē wild
     Nikhil Kamath’s WTF has made an investment in the beauty brand indē wild. The snippet announces the funding development without providing further details.
-    sources: ET Retail, IMPACT Magazine
+    sources: ET Retail, IMPACT Magazine, https://www.manifest-media.in/
 
 [2255] (funding) Bloom raises $75m in funding round from Kedaara
     Bloom has raised 75 million dollars in its latest funding round. The investment was made by Kedaara.
@@ -200,7 +256,7 @@
 
 [2233] (funding) Nikhil Kamath Invests In Indē Wild As Strategic Partner
     Nikhil Kamath has invested in Indē Wild and joined the brand as a strategic partner. No additional financial details or operational specifics were provided in the text.
-    sources: IFAB MEDIA
+    sources: IFAB MEDIA, IFAB MEDIA
 
 [2234] (retail) Forever New's growth strategy in India
     Forever New is focusing on growing alongside its customer base in India rather than prioritizing mere store count expansion. The brand's India story highlights its strategic retail approach in the market.
