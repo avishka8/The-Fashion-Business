@@ -1,3 +1,43 @@
+[2392] (funding) Tata Sons board to discuss IPO, funding and leadership
+    The board of Tata Sons is scheduled to discuss an IPO roadmap, fresh funding, and Chandrasekaran's third term. The discussions focus on strategic financial and leadership matters for the company.
+    sources: Storyboard18
+
+[2393] (funding) Zavya raises ₹22.6 crore for omnichannel retail expansion
+    Zavya has raised ₹22.6 crore in funding. The capital will be used to expand its omnichannel sterling silver jewellery retail operations.
+    sources: The Retail Jeweller India
+
+[2396] (d2c) Indian D2C brands expand globally across UAE, US and Asia
+    Indian D2C brands are expanding their presence globally across the UAE, the US, and Asia. This international growth highlights the changing reach of domestic direct-to-consumer businesses.
+    sources: Storyboard18
+
+[2397] (retail) Tumi Opens New Store in Noida
+    Tumi has launched a new store located in DLF Mall of India, Noida. The announcement marks an expansion of the brand's retail presence.
+    sources: Indian Retailer
+
+[2400] (retail) Uniqlo tweaks clothing calendar as India's winters get shorter
+    Uniqlo is adjusting its clothing calendar in response to shorter winters in India. The brand is modifying its retail strategy to adapt to changing seasonal weather patterns in the Indian market.
+    sources: The Economic Times
+
+[2401] (d2c) Vedant Bang on Modern Fashion E-Commerce
+    Vedant Bang from Thomas Scott India discusses modern fashion e-commerce. The text provides insight into online retail strategies within the fashion sector.
+    sources: SugerMint
+
+[2402] (textiles) Textile Exports Need Policy Stability, FDI, Bold Reforms
+    Textile exports require policy stability, foreign direct investment, and bold reforms. The text highlights these essential needs for the sector without providing further details.
+    sources: Deccan Chronicle
+
+[2403] (textiles) Global brands look beyond Bangladesh amid unrest
+    Global brands like Zara and H&M are looking beyond Bangladesh due to unrest. The situation raises questions about why India could become a major alternative.
+    sources: Moneycontrol.com
+
+[2404] (textiles) RMG work orders shifted from Bangladesh to other countries
+    Ready-made garment work orders have been shifted from Bangladesh to other countries, according to BGMEA. The shift highlights changes in manufacturing and export patterns within the region.
+    sources: The Daily Star
+
+[2405] (textiles) Tangail saree GI tag challenged
+    Bangladesh gets a chance to challenge West Bengal's GI tag for the Tangail saree. The article discusses ownership claims regarding this traditional textile.
+    sources: The Times of India
+
 [2377] (funding) Indē Wild Adds New Investor
     Indē Wild has added a new investor. The announcement provides no further details on the funding amount or the identity of the investor.
     sources: The Business of Fashion
@@ -148,7 +188,7 @@
 
 [2305] (brand-moves) Reid & Taylor expands its menswear business beyond suiting
     Reid & Taylor is expanding its menswear business beyond traditional suiting. The piece provides an inside look at this strategic business expansion.
-    sources: TheWire.in
+    sources: TheWire.in, ANI News
 
 [2306] (retail) The Organic World expands Hyderabad presence with two new stores
     The Organic World has expanded its presence in Hyderabad by launching two new stores. The retail expansion aims to increase the availability of its offerings in the region.
@@ -156,7 +196,7 @@
 
 [2307] (retail) MiniKlub Introduces New Retail Concept In Madurai
     MiniKlub has introduced an imagination-led store design and debuted a new retail concept in Madurai. The development highlights the brand's latest retail strategy and store format updates.
-    sources: IFAB MEDIA
+    sources: IFAB MEDIA, Indian Retailer
 
 [2308] (retail) AAPE By A Bathing Ape makes India debut
     AAPE BY A BATHING APE® has made its debut in India. The brand launched its first store at Ambience Mall in Vasant Kunj.
@@ -240,11 +280,11 @@
 
 [2258] (retail) BCBG Opens Third Store in India at Noida Mall
     BCBG has opened its third store in India. The new retail location is situated at the DLF Mall of India in Noida.
-    sources: IFAB MEDIA
+    sources: IFAB MEDIA, IFAB MEDIA
 
 [2259] (retail) ECCO India aims for 50 stores by 2028 and strong CAGR
     ECCO India has announced plans to expand its presence to 50 stores by the year 2028. The brand is also targeting a 65 percent CAGR through 2030.
-    sources: ET Retail
+    sources: ET Retail, ET Retail
 
 [2260] (funding) GIVA Raises Rs 90 Cr Amid Organised Jewellery Retail Growth
     GIVA has raised Rs 90 crore as India's organised jewellery retail market grows. The funding highlights the expansion of the jewellery sector in the country.
