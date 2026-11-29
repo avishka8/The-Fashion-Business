@@ -1,3 +1,39 @@
+[2377] (funding) Indē Wild Adds New Investor
+    Indē Wild has added a new investor. The announcement provides no further details on the funding amount or the identity of the investor.
+    sources: The Business of Fashion
+
+[2379] (funding) Indian Startup Funding Slumps 49% to $146.7 Mn
+    Indian startup funding experienced a significant slump, declining by 49% to reach $146.7 million. This weekly funding update highlights the current downward trend in capital deployment across Indian startups.
+    sources: TechStory
+
+[2380] (retail) India's retail expansion to add 43.7 million sq. ft. by 2030
+    India's retail expansion is projected to add 43.7 million square feet of new supply across seven cities by the year 2030. This development highlights significant growth in the country's retail sector.
+    sources: PropNewsTime
+
+[2381] (retail) Chapter2Drip opens fifth store in Jaipur
+    Chapter2Drip has opened its fifth store in Jaipur. The expansion includes a partnership with Tan Coffee.
+    sources: ET Retail
+
+[2384] (retail) TechnoSport targets Rs 1,000 crore revenue by FY27
+    TechnoSport is on track to achieve its Rs 1,000 crore revenue target in FY27. The company also plans to open 130 EBOs and 40 Express stores.
+    sources: ET Retail
+
+[2387] (textiles) India requires 20% annual export growth for textiles target
+    According to a BCG-CII report, India needs over 20 percent annual export growth to achieve its 100 billion dollar textiles target by FY31. The finding highlights the export trajectory required for the Indian textile sector.
+    sources: CNBC TV18
+
+[2388] (textiles) A.Piovan to showcase rubber technology at India ITME 2026
+    A.Piovan has announced plans to highlight its rubber technology at the upcoming India ITME 2026 event. The company will present its technological offerings at the exhibition.
+    sources: Fibre2Fashion
+
+[2389] (textiles) Gualchieri to showcase specialty yarn machinery at India ITME 2026
+    Gualchieri is set to showcase specialty yarn machinery at the upcoming India ITME 2026 event. The announcement highlights the company's participation in the industry exhibition focused on textile technology.
+    sources: Fibre2Fashion
+
+[2390] (textiles) 5 Textile Stocks India 2026: Strong Future Roadmaps
+    This article discusses five textile stocks in India with strong future roadmaps for the year 2026. It highlights the potential outlook for these companies within the textile sector.
+    sources: Univest
+
 [2359] (retail) AKIKI London opens new Mumbai store at Infiniti Mall
     AKIKI London has expanded its footprint in Mumbai by launching a new retail store at Infiniti Mall in Malad. The development marks a physical expansion for the brand within the region.
     sources: India Retailing
@@ -176,7 +212,7 @@
 
 [2247] (funding) Style Union secures ₹485 crore in funding
     Style Union has secured ₹485 crore in funding. The company is evaluating its growth trajectory and expansion goals to reach 450 stores by 2030.
-    sources: Fibre2Fashion
+    sources: Fibre2Fashion, Fibre2Fashion
 
 [2248] (funding) indē wild secures investment from Nikhil Kamath through WTF
     indē wild has secured an investment from Nikhil Kamath through WTF. The funding news was announced in the text.
