@@ -1,3 +1,31 @@
+[2418] (funding) Jarwal Group Launches INR 5 Crore Strategic Funding Round
+    Jarwal Group has launched an INR 5 crore strategic funding round. The capital is aimed at scaling over 25 consumer brands across India.
+    sources: FinancialContent
+
+[2419] (retail) Canali targets double-digit growth in India
+    Canali aims to achieve double-digit growth in India by the year 2030. The brand also plans to double its store network and achieve top-five market status in the country.
+    sources: ET Retail
+
+[2420] (textiles) Showroom B2B Bridges Manufacturing and Retail in India
+    Showroom B2B aims to bridge the gap between manufacturing and retail in the Indian apparel sector. The platform focuses on connecting these two segments within the domestic industry.
+    sources: Indian Startup Times
+
+[2422] (brand-moves) TechnoSport targets 35 million garment sales and global expansion
+    TechnoSport is targeting 35 million garment sales and has experienced growth of 60 to 70 percent. The activewear brand is expanding its presence globally from India.
+    sources: ET Retail
+
+[2424] (retail) Italian handbag brand Carpisa targets 100 stores in India
+    Italian handbag brand Carpisa is targeting a footprint of 100 stores in India. The brand has also opened its second flagship store in Jaipur.
+    sources: ET Retail
+
+[2425] (retail) IKEA aims to double production in India in 5 years
+    IKEA has announced its goal to double production in India over the next five years. The plan includes increasing local furniture manufacturing.
+    sources: ET Retail
+
+[2426] (textiles) Textile stocks rally up to 17 percent
+    Shares of textile companies including Kitex Garments, Gokaldas Exports, and Indo Count experienced a significant rally of up to 17 percent. The text explains the market movement for these specific textile stocks in India.
+    sources: The Economic Times
+
 [2409] (funding) Kalyan Jewellers Plans ₹2,000 Crore Fundraise Via Stake Sales
     Kalyan Jewellers is looking to raise ₹2,000 crore through stake sales in Candere and ATM. Warburg Pincus is currently in talks regarding the transaction.
     sources: Kotak Neo
@@ -56,7 +84,7 @@
 
 [2405] (textiles) Tangail saree GI tag challenged
     Bangladesh gets a chance to challenge West Bengal's GI tag for the Tangail saree. The article discusses ownership claims regarding this traditional textile.
-    sources: The Times of India
+    sources: The Times of India, The Times of India
 
 [2377] (funding) Indē Wild Adds New Investor
     Indē Wild has added a new investor. The announcement provides no further details on the funding amount or the identity of the investor.
@@ -156,7 +184,7 @@
 
 [2344] (retail) Retail and consumer companies expand across stores and markets
     Retail and consumer companies have undertaken expansions across various stores, distribution channels, and new markets. This weekly recap highlights ongoing growth initiatives within the retail and consumer sector.
-    sources: ET Retail
+    sources: ET Retail, ET Retail
 
 [2345] (retail) Polo Ralph Lauren Opens New Store in Bengaluru
     Polo Ralph Lauren has opened a new retail store in Bengaluru. The expansion increases the brand's presence in the Indian market.
