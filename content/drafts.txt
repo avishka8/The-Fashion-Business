@@ -1,3 +1,127 @@
+[2457] (funding) QUA raises Rs 7 crore in first external funding round
+    QUA has raised Rs 7 crore in its first external funding round. The investment round was led by Spotlight Strategic Partners.
+    sources: ET Retail, Indian Startup Times, Entrackr, Siliconindia, ET Retail
+
+[2458] (funding) Premium Fashion Brand QUA Secures Rs 7 Cr in Seed Funding
+    Premium fashion brand QUA has secured Rs 7 crore in seed funding. The funding alert highlights financial investment in the Indian fashion brand.
+    sources: Indian Retailer
+
+[2462] (funding) Indian Startup Funding Fell 49% To $146.7 Million
+    Indian startup funding experienced a decline of 49 percent, falling to $146.7 million according to the provided text. No further details about specific sectors or companies were included.
+    sources: Retail News Asia
+
+[2463] (d2c) How PRAO Built India's Fast-Fashion Jewellery Brand
+    PRAO started bootstrapped with INR 25 Lakh and reached a INR 36 Crore run-rate. The brand achieved this growth without burning cash.
+    sources: TheWire.in
+
+[2464] (funding) Early-stage funding secured by EzStays, QUA, Away AI, NeuralGarage, Ambak
+    EzStays, QUA, Away AI, NeuralGarage, and Ambak have secured early-stage funding. The text reports on this early-stage investment activity involving these companies.
+    sources: VCCircle
+
+[2466] (funding) Secret Alchemist Raises $6 Million
+    Secret Alchemist has raised $6 million in funding. The company secured the capital as announced in the recent funding news.
+    sources: The Business of Fashion
+
+[2470] (funding) AI Leads India Startup Revival as Funding Hits $857 Million
+    Artificial intelligence is leading a revival in India's startup ecosystem as overall funding reaches $857 million. The report highlights broader startup funding trends without mentioning specific fashion brands.
+    sources: TICE News
+
+[2471] (retail) Etimya to Open Its First Fashion Store in New Delhi
+    Etimya is planning to open its first fashion store in New Delhi, according to Retail India News. No further details regarding the launch or the store's offerings were provided in the text.
+    sources: Indian Retailer
+
+[2472] (retail) BCBG Makes Physical Retail Debut In India With First Stores In Pune And Delhi NCR
+    BCBG has made its physical retail debut in India by opening its first stores in Pune and Delhi NCR. This marks the brand's entry into the Indian physical retail market.
+    sources: IFAB MEDIA
+
+[2473] (retail) India Retail Market Size, Share and Industry Report, 2034
+    An industry report on the India retail market size and share has been released. The report covers projections up to the year 2034.
+    sources: IMARC Group
+
+[2474] (brand-moves) Fashion Executives Rank India Top Growth Market
+    Fashion executives have ranked India as the top growth market for the year 2027. The text provides this ranking without mentioning additional details or companies.
+    sources: Retail News Asia
+
+[2476] (retail) RIMOWA Opens a New Store in Bengaluru
+    RIMOWA has expanded its retail footprint in India with the opening of a new store in Bengaluru. The brand continues its market presence through this physical retail launch.
+    sources: Indian Retailer
+
+[2478] (retail) Smytten Expands Retail Presence into Tier 2 and Tier 3 Markets
+    Smytten is accelerating its retail expansion beyond major metropolitan areas. The company is strengthening its market presence across various Tier 2 and Tier 3 markets.
+    sources: Indian Retailer
+
+[2479] (retail) Smytten Expands Retail Network Beyond Metros with 20 Stores
+    Smytten is expanding its retail network by opening 20 stores. The new locations are being established beyond major metro cities.
+    sources: Indian Retailer
+
+[2480] (retail) 5àsec Opens Fourth Store in Ludhiana
+    5àsec has opened its fourth store in Ludhiana according to a Franchise TV exclusive report. The expansion highlights the brand's growing retail presence in the location.
+    sources: Indian Retailer
+
+[2481] (retail) Carpisa opens second flagship store in Jaipur
+    Carpisa has strengthened its presence in India by opening its second flagship store in Jaipur. The brand has set a target of establishing over 100 outlets across the country.
+    sources: IFAB MEDIA
+
+[2482] (d2c) Celénor to Launch in India with Skincare Range
+    Celénor is set to launch in India on December 3. The brand will introduce a science-led skincare range upon its entry into the Indian market.
+    sources: Indian Retailer
+
+[2483] (d2c) India's D2C opportunity is growing
+    Dipanjan Basu from Fireside Ventures states that the direct-to-consumer opportunity in India is just beginning. The comment highlights the ongoing growth and potential within the Indian D2C sector.
+    sources: Forbes India
+
+[2485] (d2c) Huma Qureshi Launches Beauty Brand Riceē
+    Actor Huma Qureshi has launched a new beauty brand named Riceē. The brand's launch features a debut lipstick collection.
+    sources: Indian Retailer
+
+[2486] (textiles) India targets $100 billion textile exports by FY31
+    A report by BCG and CII highlights the apparel opportunity for India as the country targets $100 billion in textile exports by fiscal year 2031. The initiative focuses on the growing potential within the textiles and exports sector.
+    sources: Apparel Views
+
+[2487] (textiles) Bharat Tex and Première Vision SA Sign MoU for Textile Collaboration
+    The Bharat Tex Trade Federation and Première Vision SA have signed a strategic MoU to strengthen textile and fashion collaboration between India and France.
+    sources: www.pib.gov.in
+
+[2488] (textiles) Trump's tariff threats and decline in textile exports
+    Trump has made fresh tariff threats. Meanwhile, textile exports to the US are down 25 percent in 9 months.
+    sources: Business Standard
+
+[2491] (textiles) TANTU concludes seminar on Indian Textile and Apparel Industry
+    TANTU successfully concluded a seminar focused on the Indian Textile and Apparel Industry under present geopolitical conditions.
+    sources: Apparel Views
+
+[2493] (textiles) Eastman Exports to invest ₹266 crore in Chittoor units
+    Eastman Exports plans to invest ₹266 crore in three garment units located in Chittoor. The investment aims to expand its manufacturing operations in the region.
+    sources: Apparel Views
+
+[2495] (textiles) Zara and H&M shift orders to India in textile boom
+    Zara and H&M are shifting their orders to India as part of a textile boom valued at Rs 2,360 crore. This development highlights changes in sourcing patterns for major global brands within the Indian textile sector.
+    sources: The Avenue Mail
+
+[2498] (textiles) Bangladesh unrest shifts fashion orders to India
+    Recent unrest in Bangladesh is prompting global fashion brands to shift their orders to India. This geopolitical shift impacts the textiles and export sector in India.
+    sources: Free Press Kashmir
+
+[2499] (textiles) UK and EU trade pacts could double Ludhiana textile exports
+    Proposed trade pacts with the UK and EU have the potential to double Ludhiana's textile exports, which currently stand at 900 crore rupees. This development highlights the impact of international trade agreements on regional textile manufacturing and export volumes.
+    sources: The Times of India
+
+[2501] (textiles) India Emerges As Beneficiary As Buyers Diversify From Bangladesh
+    India has emerged as the biggest beneficiary as international buyers diversify their garment sourcing away from Bangladesh. This shift impacts the textiles and export sector within the country.
+    sources: BW Businessworld
+
+[2502] (textiles) Luwa to showcase at India ITME 2026
+    Luwa plans to showcase energy-efficient air systems at the India ITME 2026 event. The company will highlight its offerings in the textile and machinery sector.
+    sources: Fibre2Fashion
+
+[2503] (textiles) Textile stocks surge with Kitex and Gokaldas soaring
+    Textile stocks saw a significant surge as shares of Kitex Garments and Gokaldas Exports soared by up to 9%. The movement reflects recent market activity within the textile sector.
+    sources: FlipItMoney
+
+[2504] (textiles) Udupi handloom centres decline from 3,000 to 70
+    Udupi handloom centres have declined from 3,000 to 70 as women step in. The text notes this significant drop in the number of centres.
+    sources: News Karnataka
+
 [2433] (d2c) Kapiva expands omnichannel presence and targets Rs 1,000 Cr revenue
     Kapiva is expanding its omnichannel presence with the target of reaching Rs 1,000 Cr in revenue. The snippet outlines the brand's growth and financial targets.
     sources: Indian Retailer
@@ -8,7 +132,7 @@
 
 [2438] (retail) Birkenstock expands India retail footprint with five new stores
     Birkenstock is expanding its retail footprint in India by opening five new stores. This move increases the brand's presence in the Indian retail market.
-    sources: ET Retail
+    sources: ET Retail, ET Retail
 
 [2440] (retail) Smytten Expands Offline Retail in Tier 2 and Tier 3 Markets
     Smytten is accelerating its offline retail expansion with a specific focus on Tier 2 and Tier 3 markets. The move highlights the brand's strategic growth beyond major metropolitan areas.
@@ -132,7 +256,7 @@
 
 [2403] (textiles) Global brands look beyond Bangladesh amid unrest
     Global brands like Zara and H&M are looking beyond Bangladesh due to unrest. The situation raises questions about why India could become a major alternative.
-    sources: Moneycontrol.com
+    sources: Moneycontrol.com, Moneycontrol.com
 
 [2404] (textiles) RMG work orders shifted from Bangladesh to other countries
     Ready-made garment work orders have been shifted from Bangladesh to other countries, according to BGMEA. The shift highlights changes in manufacturing and export patterns within the region.
