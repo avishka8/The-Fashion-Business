@@ -1,3 +1,59 @@
+[2433] (d2c) Kapiva expands omnichannel presence and targets Rs 1,000 Cr revenue
+    Kapiva is expanding its omnichannel presence with the target of reaching Rs 1,000 Cr in revenue. The snippet outlines the brand's growth and financial targets.
+    sources: Indian Retailer
+
+[2437] (retail) New Balance opens second store in Jaipur
+    New Balance has opened its second store in Jaipur. The new store features a new retail concept and is located at Pacific Mall.
+    sources: IFAB MEDIA
+
+[2438] (retail) Birkenstock expands India retail footprint with five new stores
+    Birkenstock is expanding its retail footprint in India by opening five new stores. This move increases the brand's presence in the Indian retail market.
+    sources: ET Retail
+
+[2440] (retail) Smytten Expands Offline Retail in Tier 2 and Tier 3 Markets
+    Smytten is accelerating its offline retail expansion with a specific focus on Tier 2 and Tier 3 markets. The move highlights the brand's strategic growth beyond major metropolitan areas.
+    sources: IFAB MEDIA
+
+[2441] (retail) Cantabil Retail India opens 10 new showrooms, reaching 709 stores
+    Cantabil Retail India opened 10 new showrooms in November 2026. This expansion brings the company's total store count to 709.
+    sources: Sahi
+
+[2442] (retail) IReC X Labels 2026 to Convene Retail and Brand Leaders
+    The upcoming event titled IReC X Labels 2026 is positioned as India's Great Global Retail Reset. It is set to bring together various retail and brand leaders.
+    sources: Indian Retailer
+
+[2443] (d2c) D2C brands invest crores in physical stores as costs rise
+    Customer costs are up by as much as 35 percent. Direct-to-consumer brands are putting crores into physical stores.
+    sources: Storyboard18
+
+[2444] (d2c) India sees 63% jump in D2C spending during Black Friday
+    India experienced a 63 percent jump in D2C spending during the Black Friday shopping spree. Meanwhile, online sales in the US reached $13.1 billion during the same period.
+    sources: Livemint
+
+[2445] (d2c) D2C brands utilize Black Friday sales to clear inventory and boost demand
+    Direct-to-consumer brands are utilizing Black Friday sales as a strategy to clear out festive inventory and stimulate consumer demand. This retail approach helps businesses manage their stock levels following the festive season.
+    sources: The Economic Times
+
+[2446] (retail) Top 10 Best Checkout Optimisation Platforms In India In 2027
+    This article discusses the top 10 best checkout optimisation platforms in India in the year 2027. It focuses on digital retail infrastructure and transaction efficiency.
+    sources: Inventiva
+
+[2450] (textiles) Bangladesh labour unrest may benefit Indian apparel makers
+    Labour unrest in Bangladesh may provide benefits to Indian apparel makers. Investors are tracking nine textile stocks in relation to this situation.
+    sources: Zee Business
+
+[2451] (textiles) Can Indian apparel firms cash in on Bangladesh's order losses?
+    Bangladesh has lost $254 million in apparel orders. The text questions whether Indian companies such as Gokaldas Exports, Pearl Global, and KPR Mill can benefit from this loss.
+    sources: NDTV Profit
+
+[2452] (textiles) US tariff proposal exposes Indian textiles and apparel
+    A US tariff proposal exempts Indian smartphones, pharmaceuticals, and steel. However, it leaves Indian textiles and apparel exposed to tariffs.
+    sources: India.com
+
+[2453] (textiles) Tangail Saree: India-Bangladesh GI Dispute
+    The Tangail saree handloom tradition has become the centre of a Geographical Indication dispute between India and Bangladesh. The article discusses how this cultural textile heritage is linked to policy and trade recognition.
+    sources: CNBC TV18
+
 [2418] (funding) Jarwal Group Launches INR 5 Crore Strategic Funding Round
     Jarwal Group has launched an INR 5 crore strategic funding round. The capital is aimed at scaling over 25 consumer brands across India.
     sources: FinancialContent
