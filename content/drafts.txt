@@ -1,3 +1,59 @@
+[2511] (funding) Secret Alchemist raises $6 million in funding
+    Secret Alchemist has raised $6 million in a funding round. The investment round was led by Unilever Ventures and DSG Consumer Partners.
+    sources: MediaNews4U, BW Disrupt, ET Retail
+
+[2516] (funding) Nikhil Kamath invests in beauty brand indē wild
+    Diipa Buller-Khosla discusses the global ambitions of beauty brand indē wild without compromising its Indian roots. The announcement follows an investment in the brand by Nikhil Kamath.
+    sources: Storyboard18
+
+[2517] (funding) VedaNova Raises $200,000 in Pre-Seed Funding
+    VedaNova has successfully raised $200,000 in a pre-seed funding round. The investment values the company at $3 million.
+    sources: Indian Startup Times
+
+[2518] (funding) Fashion brand QUA raises Rs.7-Cr
+    Fashion brand QUA has raised Rs.7-Cr. The snippet provides information regarding the funding of the fashion brand QUA.
+    sources: Venture Intelligence News
+
+[2519] (funding) GIVA secures ₹90 crore in BlackSoil funding
+    GIVA has secured ₹90 crore in funding from BlackSoil. The capital will be used to support the company's retail expansion plans.
+    sources: The Retail Jeweller India
+
+[2522] (textiles) Arvind's Four Decades in Fashion and Retail
+    Arvind has undergone four decades of reinvention to build a ₹6,300 crore fashion and retail business. The company's journey highlights its strategic evolution in the Indian market.
+    sources: India Retailing
+
+[2523] (retail) New Balance Unveils New Retail Concept Store in Jaipur
+    New Balance has unveiled a new retail concept store in Jaipur. The store introduces the brand's latest retail design to consumers in the city.
+    sources: Indian Retailer
+
+[2524] (retail) AAPE By A Bathing Ape Enters India With First Store
+    AAPE BY A BATHING APE has entered the Indian market. The brand opened its first standalone store located at Ambience Mall in Vasant Kunj, Delhi.
+    sources: Passionate In Marketing
+
+[2525] (retail) Reliance struggles to revive Shein in India
+    Ambani's Reliance is facing difficulties in reviving the business fortunes of Shein in the Indian market. The snippet highlights the ongoing challenges faced by Reliance regarding the brand's operations.
+    sources: ET Retail
+
+[2527] (brand-moves) Ashneer Grover comments on Indian brands expanding overseas
+    Ashneer Grover stated that Indian brands expanding overseas might indicate a lack of growth within the domestic market. He also expressed support for Prada's recent move involving Kolhapuri sandals.
+    sources: Storyboard18
+
+[2528] (retail) Anna-Karin Karlsson expands in India through Dayal Opticals
+    Luxury eyewear brand Anna-Karin Karlsson is expanding its presence in India in partnership with Dayal Opticals. The retailer is targeting a 25 percent growth through this move.
+    sources: ET Retail
+
+[2532] (textiles) Kitex Garments Explains Share Volume Spurt And Tariff Impact
+    Kitex Garments has explained its recent share volume spurt. The company cited its 80 percent reliance on US exports and the impact of tariffs.
+    sources: Sahi
+
+[2535] (textiles) Textile exporters ramp up capacity and bet on FTAs
+    Textile exporters are increasing their capacity and relying on Free Trade Agreements to diversify their markets. This strategy aims to expand their reach into new international territories.
+    sources: The Financial Express
+
+[2538] (policy) Punjab textile industry eyes value chain upgrade via new policy
+    Punjab's textile industry is looking to move up the value chain. This shift is expected to be supported by a new industrial policy.
+    sources: Livemint
+
 [2457] (funding) QUA raises Rs 7 crore in first external funding round
     QUA has raised Rs 7 crore in its first external funding round. The investment round was led by Spotlight Strategic Partners.
     sources: ET Retail, Indian Startup Times, Entrackr, Siliconindia, ET Retail
@@ -104,7 +160,7 @@
 
 [2499] (textiles) UK and EU trade pacts could double Ludhiana textile exports
     Proposed trade pacts with the UK and EU have the potential to double Ludhiana's textile exports, which currently stand at 900 crore rupees. This development highlights the impact of international trade agreements on regional textile manufacturing and export volumes.
-    sources: The Times of India
+    sources: The Times of India, Maritime Gateway
 
 [2501] (textiles) India Emerges As Beneficiary As Buyers Diversify From Bangladesh
     India has emerged as the biggest beneficiary as international buyers diversify their garment sourcing away from Bangladesh. This shift impacts the textiles and export sector within the country.
@@ -116,11 +172,11 @@
 
 [2503] (textiles) Textile stocks surge with Kitex and Gokaldas soaring
     Textile stocks saw a significant surge as shares of Kitex Garments and Gokaldas Exports soared by up to 9%. The movement reflects recent market activity within the textile sector.
-    sources: FlipItMoney
+    sources: FlipItMoney, The Economic Times
 
 [2504] (textiles) Udupi handloom centres decline from 3,000 to 70
     Udupi handloom centres have declined from 3,000 to 70 as women step in. The text notes this significant drop in the number of centres.
-    sources: News Karnataka
+    sources: News Karnataka, News Karnataka
 
 [2433] (d2c) Kapiva expands omnichannel presence and targets Rs 1,000 Cr revenue
     Kapiva is expanding its omnichannel presence with the target of reaching Rs 1,000 Cr in revenue. The snippet outlines the brand's growth and financial targets.
@@ -164,7 +220,7 @@
 
 [2450] (textiles) Bangladesh labour unrest may benefit Indian apparel makers
     Labour unrest in Bangladesh may provide benefits to Indian apparel makers. Investors are tracking nine textile stocks in relation to this situation.
-    sources: Zee Business
+    sources: Zee Business, Zee Business
 
 [2451] (textiles) Can Indian apparel firms cash in on Bangladesh's order losses?
     Bangladesh has lost $254 million in apparel orders. The text questions whether Indian companies such as Gokaldas Exports, Pearl Global, and KPR Mill can benefit from this loss.
