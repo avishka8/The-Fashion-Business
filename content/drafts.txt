@@ -1,3 +1,67 @@
+[2543] (funding) Women's label QUA raises seed funding
+    Women's apparel label QUA has raised a seed round of $761K. The funding round was led by Spotlight.
+    sources: Dealroom
+
+[2547] (retail) U.S. Polo Assn. Targets $1B Sales in India
+    U.S. Polo Assn. has announced a target of reaching $1 billion in retail sales in India. The brand also aims to expand its presence to 1,000 mono-brand stores across the country in the coming years.
+    sources: JCN Newswire
+
+[2548] (retail) Brooks Brothers relocates Mumbai store at Phoenix Palladium
+    Brooks Brothers has relocated its Mumbai store at Phoenix Palladium. The new location features a redesigned retail experience.
+    sources: IFAB MEDIA
+
+[2550] (retail) Nicobar Expands Retail Presence With New Mumbai Store
+    Nicobar has opened its fifth store in Mumbai, further expanding its retail presence in the Juhu area. The new location marks the latest physical retail expansion for the brand.
+    sources: IFAB MEDIA
+
+[2551] (retail) ECCO Steps Up India Expansion in Premium Retail Markets
+    Footwear brand ECCO is expanding its presence in India by stepping up its operations in key premium retail markets. The brand aims to strengthen its footprint in the country through this strategic retail growth.
+    sources: IFAB MEDIA
+
+[2554] (retail) Chapter2Drip Opens New Streetwear Store in Jaipur
+    Chapter2Drip has expanded its presence into Jaipur by opening a new streetwear store at Pacific Mall. The launch marks a new retail addition for the brand in the region.
+    sources: Indian Retailer
+
+[2555] (retail) Casio opens first exclusive store in Surat
+    Casio has opened its first exclusive store in Surat, strengthening its retail presence in Gujarat. The new store launch is part of the brand's retail expansion strategy in the region.
+    sources: IFAB MEDIA
+
+[2556] (retail) Bonito Designs Expands Hyderabad Footprint
+    Bonito Designs has expanded its footprint in Hyderabad by launching a flagship experience centre in Gachibowli. The new facility aims to enhance the brand's retail presence in the region.
+    sources: Indian Retailer
+
+[2558] (d2c) Rathna Apparels launches NOOLAR in the D2C clothing sector
+    Rathna Apparels has unveiled NOOLAR as its new move in the D2C clothing space. The development marks an expansion into direct-to-consumer apparel.
+    sources: Oneindia
+
+[2559] (textiles) Global brands shift orders from Bangladesh to India
+    Global brands are shifting hundreds of millions of dollars in orders from Bangladesh to India. This change in sourcing comes amid ongoing unrest in Bangladesh.
+    sources: ET Retail
+
+[2560] (retail) Myntra Announces 25th EORS for Upcoming Festive Season
+    Myntra is launching its 25th End of Reason Sale, offering over nine million styles. The event coincides with gathering demand for the wedding, winter, and festive seasons.
+    sources: Daily Excelsior
+
+[2562] (textiles) India's $16.3 billion exports face growth challenges
+    India's exports reached $16.3 billion. The sector is currently facing questions about what is holding back a decade of growth.
+    sources: Fibre2Fashion
+
+[2563] (textiles) India-US trade talks and textile exporters
+    India-US trade talks present challenges for India's textile exporters that extend beyond tariffs. The text discusses the broader issues faced by the textile export sector in relation to these trade discussions.
+    sources: The Times of India, Observer Voice
+
+[2564] (textiles) US trade deal risks competitiveness of Indian textile exporters
+    According to GTRI, a US trade deal may leave Indian textile exporters less competitive than 52 other economies. The report highlights potential challenges for the Indian textile sector under the proposed trade arrangements.
+    sources: ANI News
+
+[2567] (textiles) Trump's tariff proposal and India's position in the US market
+    Donald Trump's potential 17 percent tariff adjustment may still leave India trailing behind numerous rivals in the US market. The text addresses trade policy implications for Indian exports without including celebrity or style content.
+    sources: The Economic Times
+
+[2568] (textiles) Why a 17% US Tariff Still Prices Out Indian Garment Makers
+    Indian garment makers continue to face pricing challenges in the US market despite a specific tariff rate. The text examines the ongoing barriers affecting Indian textile and apparel exports to the United States.
+    sources: KalingaTV
+
 [2511] (funding) Secret Alchemist raises $6 million in funding
     Secret Alchemist has raised $6 million in a funding round. The investment round was led by Unilever Ventures and DSG Consumer Partners.
     sources: MediaNews4U, BW Disrupt, ET Retail
@@ -144,7 +208,7 @@
 
 [2491] (textiles) TANTU concludes seminar on Indian Textile and Apparel Industry
     TANTU successfully concluded a seminar focused on the Indian Textile and Apparel Industry under present geopolitical conditions.
-    sources: Apparel Views
+    sources: Apparel Views, Apparel Views
 
 [2493] (textiles) Eastman Exports to invest ₹266 crore in Chittoor units
     Eastman Exports plans to invest ₹266 crore in three garment units located in Chittoor. The investment aims to expand its manufacturing operations in the region.
