@@ -1,3 +1,35 @@
+[2624] (funding) Blur India Cosmetics raises seed funding led by The Chennai Angels
+    Blur India Cosmetics has secured seed funding. The investment round was led by The Chennai Angels.
+    sources: IFAB MEDIA
+
+[2625] (funding) Consumer and retail firms raise over Rs 703 crore
+    Consumer, retail, and manufacturing firms have raised over Rs 703 crore in a weekly funding round. The recap highlights capital raised across these sectors.
+    sources: ET Retail
+
+[2627] (funding) Onpoint raises fresh funding
+    Onpoint has raised fresh friends-and-family funding. The capital will be used to accelerate growth and expand its rewards ecosystem.
+    sources: Odisha Diary
+
+[2629] (retail) BCBG Enters India's Offline Retail Market With Three Stores
+    BCBG has entered the Indian offline retail market by opening three stores. The launch marks the brand's physical retail presence in the country.
+    sources: Indian Retailer
+
+[2631] (retail) Duroflex Expands NCR Retail Network With New Greater Noida Store
+    Duroflex has expanded its retail network in the NCR region by opening a new store in Greater Noida. The development is part of the brand's retail expansion strategy.
+    sources: Indian Retailer
+
+[2633] (brand-moves) Can Indian brands capitalise on Pantone’s Aqua Splash?
+    This article discusses whether Indian brands can capitalise on Pantone’s Aqua Splash color trend. It explores the transition from color selection to commercial application in the market.
+    sources: Exchange4Media
+
+[2634] (textiles) North India cotton yarn gains as Bangladesh eases import curbs
+    North India's cotton yarn is seeing gains as Bangladesh has eased its import curbs. This development impacts the textiles and exports sector in the region.
+    sources: Fibre2Fashion
+
+[2635] (textiles) NABARD Showcases Rural Artisans at Mumbai Expo
+    NABARD is showcasing rural artisans, handloom, and GI products at the MahaBharat International Trade Expo 2026 in Mumbai. The initiative highlights traditional crafts and textiles from rural areas.
+    sources: www.pib.gov.in
+
 [2598] (funding) QUA raises Rs 7 crore in first external funding round
     QUA has raised Rs 7 crore in its first external funding round. The investment was led by Spotlight Strategic Partners.
     sources: ET Retail
@@ -68,7 +100,7 @@
 
 [2578] (retail) Apparel Group and Marquee Brands introduce BCBG retail stores in India
     Apparel Group and Marquee Brands are introducing BCBG's first retail stores in India. The initiative marks the entry of the brand's physical retail presence into the Indian market.
-    sources: TheWire.in, Yahoo Finance
+    sources: TheWire.in, Yahoo Finance, PR Newswire
 
 [2580] (retail) Shokz Expands Offline Retail with Bengaluru Experience Stores
     Shokz has strengthened its offline retail presence by opening experience stores in Bengaluru. The expansion focuses on growing the brand's physical footprint in the region.
