@@ -1,3 +1,27 @@
+[2665] (retail) Brooks Brothers opens store in Phoenix Palladium, Mumbai
+    Brooks Brothers has opened a new store location in Phoenix Palladium, Mumbai. The opening marks a retail expansion for the brand in India.
+    sources: Indian Retailer
+
+[2666] (retail) ECCO India Expands Retail Presence With Three New Stores
+    ECCO India has opened three new stores in Mumbai, Gurugram, and Jaipur. The brand has set a target to expand its retail footprint to 25 outlets by the year 2027.
+    sources: Apparel Resources
+
+[2667] (brand-moves) Apple Strengthens India Marketing Leadership
+    Apple has strengthened its India marketing leadership by appointing Gunjit Jain. The move is part of the company's organizational updates in the region.
+    sources: Indian Retailer
+
+[2671] (retail) Myntra opens Bhubaneswar distribution centre
+    Myntra has opened a new distribution centre in Bhubaneswar. The facility is aimed at cutting delivery timelines across eastern India.
+    sources: ET Retail
+
+[2674] (policy) India's CITI seeks extension of cotton import duty waiver
+    India's CITI is seeking an extension of the duty waiver on cotton imports. The snippet outlines the request made by the organization regarding import duties on cotton.
+    sources: Fibre2Fashion
+
+[2679] (textiles) Kitex Garments Volume Surge Clarification
+    Kitex Garments issued a clarification regarding a volume surge on the NSE. The text provides details about this market activity for December 2026.
+    sources: Kalkine India
+
 [2653] (retail) Fabletics Opens Second Store in Mumbai
     Activewear brand Fabletics has opened its second retail store in Mumbai. The brand continues its retail expansion in the region with this new location.
     sources: Indian Retailer
@@ -92,7 +116,7 @@
 
 [2615] (textiles) Can India capture Bangladesh's order disruption?
     Bangladesh faces a $254 million order disruption, raising questions about whether India can capture the resulting shift in textile trade. The text discusses the potential impact on the market without providing further details.
-    sources: Fibre2Fashion
+    sources: Fibre2Fashion, Fibre2Fashion, Fibre2Fashion
 
 [2616] (textiles) India's Textile Export Ambition Faces US Tariff Wall
     India's textile export ambitions are facing a tariff wall in the US market, according to GTRI. The text highlights challenges regarding tariffs for Indian textile exports to the United States.
@@ -148,7 +172,7 @@
 
 [2583] (brand-moves) Iconix targets growth and brand expansion in India
     Iconix targets 24 percent growth in India. The company plans to introduce two brands annually over the next five years.
-    sources: ET Retail
+    sources: ET Retail, ET Retail
 
 [2590] (policy) US Tariff Deal May Leave Indian Garments Costlier
     The text indicates that a 17 percent US tariff deal may cause Indian garments to become costlier. No additional details or companies are mentioned in the provided snippet.
@@ -168,7 +192,7 @@
 
 [2547] (retail) U.S. Polo Assn. Targets $1B Sales in India
     U.S. Polo Assn. has announced a target of reaching $1 billion in retail sales in India. The brand also aims to expand its presence to 1,000 mono-brand stores across the country in the coming years.
-    sources: JCN Newswire, Newswire
+    sources: JCN Newswire, Newswire, Demócrata
 
 [2548] (retail) Brooks Brothers relocates Mumbai store at Phoenix Palladium
     Brooks Brothers has relocated its Mumbai store at Phoenix Palladium. The new location features a redesigned retail experience.
@@ -196,7 +220,7 @@
 
 [2558] (d2c) Rathna Apparels launches NOOLAR in the D2C clothing sector
     Rathna Apparels has unveiled NOOLAR as its new move in the D2C clothing space. The development marks an expansion into direct-to-consumer apparel.
-    sources: Oneindia
+    sources: Oneindia, The Daily Jagran
 
 [2559] (textiles) Global brands shift orders from Bangladesh to India
     Global brands are shifting hundreds of millions of dollars in orders from Bangladesh to India. This change in sourcing comes amid ongoing unrest in Bangladesh.
