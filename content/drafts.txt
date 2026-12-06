@@ -1,3 +1,7 @@
+[2653] (retail) Fabletics Opens Second Store in Mumbai
+    Activewear brand Fabletics has opened its second retail store in Mumbai. The brand continues its retail expansion in the region with this new location.
+    sources: Indian Retailer
+
 [2639] (retail) Jockey International Opens New Store in Mumbai
     Jockey International has opened a new retail store in Mumbai. The expansion increases the brand's presence in the Indian market.
     sources: Indian Retailer
@@ -76,7 +80,7 @@
 
 [2610] (retail) Massimo Dutti opens new Gurugram store
     Massimo Dutti has strengthened its retail presence in Gurugram by opening a new 300 square metre store. The expansion highlights the brand's continued focus on physical retail growth.
-    sources: IFAB MEDIA
+    sources: IFAB MEDIA, IFAB MEDIA
 
 [2612] (retail) Myntra launches 25th End of Reason Sale
     Myntra has launched its 25th End of Reason Sale featuring nine million styles. The event includes new brand launches and faster delivery.
@@ -152,7 +156,7 @@
 
 [2591] (textiles) Trusted from India key to $350 bn textile ambition
     The text discusses the ambition to reach a $350 billion textile market for India. It highlights the importance of the 'Trusted from India' initiative in achieving this goal.
-    sources: Fibre2Fashion, Fibre2Fashion
+    sources: Fibre2Fashion, Fibre2Fashion, Fibre2Fashion
 
 [2594] (textiles) Salem silk weavers struggle with changing market demand
     Salem silk weavers are facing difficulties as they try to adapt to changing market demand. The text highlights the struggles of these weavers within the textile sector.
