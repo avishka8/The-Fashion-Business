@@ -1,3 +1,31 @@
+[2689] (funding) Indian Startups Raised About $219 Mn This Week
+    Indian startups raised approximately $219 million this week. The funding round included companies such as Astrobase and Secret Alchemist.
+    sources: Inc42
+
+[2691] (brand-moves) Steve Madden partners with Gully Labs for sneaker collection
+    Steve Madden has partnered with Gully Labs to launch a limited edition sneaker collection. The collaboration brings together the footwear brands for a special product release.
+    sources: Indian Television Dot Com
+
+[2693] (retail) Fabletics opens second India store in Mumbai
+    Activewear brand Fabletics has opened its second store in India. The new retail location is situated at Jio World Drive in Mumbai.
+    sources: ET Retail
+
+[2695] (retail) India Kids Apparel Market Size, Share Statistics Report 2035
+    This text provides statistics and details regarding the size and share of the India kids apparel market through the year 2035. No specific brand names or funding figures were mentioned in the provided snippet.
+    sources: IMARC Group
+
+[2696] (retail) U.S. Polo Assn. targets $1 billion in retail sales in India
+    U.S. Polo Assn. has announced plans to target $1 billion in retail sales across India. The brand also aims to open 1,000 mono-brand stores in the country in the coming years.
+    sources: The Oklahoman
+
+[2701] (policy) CITI seeks extension of cotton import duty waiver
+    The Confederation of Indian Textile Industry (CITI) is seeking an extension of the cotton import duty waiver. This request comes amid a persistent domestic supply-demand gap.
+    sources: Apparel Views
+
+[2702] (textiles) Bangladesh garment orders move to India
+    Garment orders are shifting from Bangladesh to India. Zara and H&M made a switch worth $254 million.
+    sources: Industry Odisha
+
 [2684] (d2c) MORLAI Aims to Build Multi-Category Fashion Brand in India
     MORLAI has announced its plans to build a multi-category fashion brand in India. The brand is setting its sights on expanding its presence within the Indian market.
     sources: Issuewire
@@ -28,7 +56,7 @@
 
 [2679] (textiles) Kitex Garments Volume Surge Clarification
     Kitex Garments issued a clarification regarding a volume surge on the NSE. The text provides details about this market activity for December 2026.
-    sources: Kalkine India
+    sources: Kalkine India, Kalkine India
 
 [2653] (retail) Fabletics Opens Second Store in Mumbai
     Activewear brand Fabletics has opened its second retail store in Mumbai. The brand continues its retail expansion in the region with this new location.
@@ -124,7 +152,7 @@
 
 [2615] (textiles) Can India capture Bangladesh's order disruption?
     Bangladesh faces a $254 million order disruption, raising questions about whether India can capture the resulting shift in textile trade. The text discusses the potential impact on the market without providing further details.
-    sources: Fibre2Fashion, Fibre2Fashion, Fibre2Fashion
+    sources: Fibre2Fashion, Fibre2Fashion, Fibre2Fashion, Fibre2Fashion
 
 [2616] (textiles) India's Textile Export Ambition Faces US Tariff Wall
     India's textile export ambitions are facing a tariff wall in the US market, according to GTRI. The text highlights challenges regarding tariffs for Indian textile exports to the United States.
