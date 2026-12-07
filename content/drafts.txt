@@ -1,3 +1,55 @@
+[2705] (funding) Lenskart backs AI startup Comify
+    Lenskart has invested in AI customer engagement startup Comify in its maiden funding round. The funding marks a new financial backing for the startup by Lenskart.
+    sources: Indian Startup Times
+
+[2711] (retail) Apparel Group and Marquee Brands launch BCBG stores in India
+    Apparel Group and Marquee Brands have launched BCBG's first retail stores in India. The announcement marks the entry of the brand's physical retail presence into the Indian market.
+    sources: India Retailing
+
+[2712] (retail) BCBG Opens First Retail Stores in India
+    BCBG has opened its first retail stores in India. The expansion marks the brand's entry into the Indian retail market.
+    sources: License Global
+
+[2713] (retail) Myntra's M-Now Records 4X Growth in Orders
+    Myntra's M-Now has recorded a 4X growth in orders. The snippet highlights the performance metric of the service without providing additional details.
+    sources: Indian Retailer
+
+[2714] (textiles) Salmoiraghi bets on compact plants for India's MMF expansion
+    Salmoiraghi is focusing on compact plants to support the expansion of man-made fibers in India. The strategy highlights technological approaches to meet growing production demands within the Indian textile sector.
+    sources: Fibre2Fashion
+
+[2716] (d2c) The D2C Ceiling: Why India's Startups Need FMCG Giants
+    The text discusses the limitations faced by D2C startups in India and their eventual need for involvement from FMCG giants. It highlights strategic considerations for ambitious brands trying to scale beyond the initial D2C model.
+    sources: Open Magazine
+
+[2718] (textiles) India's cotton imports set to hit record
+    India's cotton imports are projected to reach a record high. This surge is driven by El Nino, which has significantly reduced domestic output.
+    sources: ET Retail
+
+[2719] (textiles) Welspun expands Anjar towel manufacturing capacity
+    Welspun is expanding its towel manufacturing capacity at Anjar. The initiative targets making the facility the world's largest terry towel hub.
+    sources: ET Retail
+
+[2721] (d2c) Rathna Apparels Launches NOOLAR
+    Rathna Apparels has unveiled its new D2C clothing venture named NOOLAR. The move marks a significant development in the company's direct-to-consumer strategy.
+    sources: The Daily Jagran
+
+[2722] (textiles) Indian textile exporters expect strong 2027
+    Indian textile exporters anticipate a strong year in 2027 driven by order shifts from Bangladesh and free trade agreements (FTAs). The sector expects favorable market conditions based on these factors.
+    sources: Moneycontrol.com
+
+[2723] (textiles) Vietnam-India trade rises 27.4% YoY in Jan-Oct 2026
+    Vietnam-India trade increased by 27.4 percent year-on-year, reaching $17.1 billion in the period from January to October 2026. The data reflects the overall trade growth between the two nations during these ten months.
+    sources: Fibre2Fashion
+
+[2725] (textiles) US tariff uncertainty delays Indian textile printing investments
+    Uncertainty surrounding US tariffs is causing delays in investments related to textile printing in India, according to EFI. The situation impacts the textiles and exports sector as businesses hesitate on capital deployment.
+    sources: Fibre2Fashion
+
+[2726] (textiles) TN textile ecosystem unaffected by shifting manufacturing units
+    Manufacturing units moving to other states does not pose any major setback to Tamil Nadu's textile ecosystem. The sector remains resilient despite regional shifts in manufacturing.
+    sources: The Times of India
+
 [2689] (funding) Indian Startups Raised About $219 Mn This Week
     Indian startups raised approximately $219 million this week. The funding round included companies such as Astrobase and Secret Alchemist.
     sources: Inc42
@@ -8,7 +60,7 @@
 
 [2693] (retail) Fabletics opens second India store in Mumbai
     Activewear brand Fabletics has opened its second store in India. The new retail location is situated at Jio World Drive in Mumbai.
-    sources: ET Retail
+    sources: ET Retail, ET Retail
 
 [2695] (retail) India Kids Apparel Market Size, Share Statistics Report 2035
     This text provides statistics and details regarding the size and share of the India kids apparel market through the year 2035. No specific brand names or funding figures were mentioned in the provided snippet.
@@ -16,7 +68,7 @@
 
 [2696] (retail) U.S. Polo Assn. targets $1 billion in retail sales in India
     U.S. Polo Assn. has announced plans to target $1 billion in retail sales across India. The brand also aims to open 1,000 mono-brand stores in the country in the coming years.
-    sources: The Oklahoman
+    sources: The Oklahoman, The Detroit News
 
 [2701] (policy) CITI seeks extension of cotton import duty waiver
     The Confederation of Indian Textile Industry (CITI) is seeking an extension of the cotton import duty waiver. This request comes amid a persistent domestic supply-demand gap.
