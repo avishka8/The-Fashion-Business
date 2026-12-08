@@ -1,3 +1,59 @@
+[2730] (funding) Blur India Secures Seed Investment to Expand D2C Business
+    Blur India has secured seed investment. The funding will be used to expand its direct-to-consumer business.
+    sources: Indian Retailer
+
+[2731] (retail) French Connection Launches FC Beauty in India
+    French Connection has chosen India for the global debut of its new beauty line, FC Beauty. This marks a new retail expansion for the brand within the Indian market.
+    sources: Global Cosmetics News
+
+[2732] (funding) The Sweet Change Raises Rs 7.5 Cr
+    The Sweet Change has raised Rs 7.5 Cr in funding. The investment includes participation from Suryakumar Yadav.
+    sources: Indian Retailer
+
+[2738] (retail) Technosport Reaches 100-Store Milestone
+    Technosport has reached a milestone by opening its 100th store. No further details about the expansion or locations are provided in the text.
+    sources: Indian Retailer
+
+[2739] (retail) BCBG opens first India stores in Pune and Delhi-NCR malls
+    BCBG has opened its first stores in India. The new locations are situated in malls in Pune and Delhi-NCR.
+    sources: PropNewsTime
+
+[2741] (retail) ECCO Steps Up India Expansion
+    Footwear brand ECCO is expanding its presence in India by entering key premium retail markets. The move aims to strengthen the brand's footprint in the country.
+    sources: IFAB MEDIA
+
+[2742] (brand-moves) RANNR Eyes Growth in India's Sports and Athleisure Footwear Market
+    RANNR is eyeing growth in the sports and athleisure footwear market in India. No further details about the brand's strategy or operations were provided in the text.
+    sources: Indian Retailer
+
+[2743] (brand-moves) Metro Brands appoints Varun Sharma business head of Crocs
+    Metro Brands has appointed Varun Sharma as the business head of Crocs. The announcement details leadership changes within the retail and brand ecosystem.
+    sources: Indian Television Dot Com
+
+[2745] (textiles) Textile inflation and garment margins in India
+    Textile inflation is reported at four times the rate of apparel. The text questions whether India's garment margins can hold under these conditions.
+    sources: Fibre2Fashion, Fibre2Fashion
+
+[2748] (textiles) Budget 2027: Textile export incentive scheme likely to get 5-year extension
+    A textile export incentive scheme is likely to receive a 5-year extension in Budget 2027. The proposed extension comes with an outlay of Rs 30,000 crore.
+    sources: Moneycontrol.com
+
+[2749] (textiles) Tamil Nadu defends textile edge
+    Tamil Nadu is working to defend its competitive edge in the textile sector amid rising competition from other states. The report highlights the state's efforts to maintain its position in the textile industry.
+    sources: Fibre2Fashion
+
+[2751] (policy) India-EU FTA: 7 Compliance Rules for Exporters
+    The India-EU FTA introduces seven compliance rules that could impact Indian exporters. Exporters need to be aware of these potential pitfalls.
+    sources: Apparel Resources
+
+[2752] (textiles) Tamil Nadu is India's top integrated textile manufacturing hub
+    According to SIMA, Tamil Nadu continues to maintain its position as the most established integrated textile manufacturing hub in India. The state remains a key center for the textile and manufacturing sector.
+    sources: The Covai Mail
+
+[2753] (textiles) India's cotton sheet and terry towel exports to US weaken
+    India's exports of cotton sheets and terry towels to the United States have weakened according to a report. During this period, China has gained market share in these categories.
+    sources: ET Retail
+
 [2705] (funding) Lenskart backs AI startup Comify
     Lenskart has invested in AI customer engagement startup Comify in its maiden funding round. The funding marks a new financial backing for the startup by Lenskart.
     sources: Indian Startup Times
@@ -36,7 +92,7 @@
 
 [2722] (textiles) Indian textile exporters expect strong 2027
     Indian textile exporters anticipate a strong year in 2027 driven by order shifts from Bangladesh and free trade agreements (FTAs). The sector expects favorable market conditions based on these factors.
-    sources: Moneycontrol.com
+    sources: Moneycontrol.com, Moneycontrol.com
 
 [2723] (textiles) Vietnam-India trade rises 27.4% YoY in Jan-Oct 2026
     Vietnam-India trade increased by 27.4 percent year-on-year, reaching $17.1 billion in the period from January to October 2026. The data reflects the overall trade growth between the two nations during these ten months.
@@ -60,7 +116,7 @@
 
 [2693] (retail) Fabletics opens second India store in Mumbai
     Activewear brand Fabletics has opened its second store in India. The new retail location is situated at Jio World Drive in Mumbai.
-    sources: ET Retail, ET Retail
+    sources: ET Retail, ET Retail, India Retailing
 
 [2695] (retail) India Kids Apparel Market Size, Share Statistics Report 2035
     This text provides statistics and details regarding the size and share of the India kids apparel market through the year 2035. No specific brand names or funding figures were mentioned in the provided snippet.
