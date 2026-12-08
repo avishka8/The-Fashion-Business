@@ -1,3 +1,31 @@
+[2757] (d2c) Women's Innerwear Brand Adira Targets Rs 30 Cr ARR-Led Growth
+    Women's innerwear brand Adira is targeting growth led by an annual recurring revenue (ARR) of Rs 30 crore. The brand operates within the innerwear segment.
+    sources: Indian Retailer
+
+[2758] (funding) Blur India Cosmetics raises seed funding
+    Blur India Cosmetics has raised funds in a seed round. The investment round was led by The Chennai Angels.
+    sources: ET Retail
+
+[2760] (retail) The Raymond Shop Opens New Store at Outlet Mall of India
+    The Raymond Shop has opened a new store at the Outlet Mall of India. The snippet announces this retail expansion.
+    sources: Indian Retailer
+
+[2761] (retail) ECCO Expands Retail Network with Stores in Mumbai, Gurugram and Jaipur
+    Footwear brand ECCO is expanding its retail presence in India. The brand has opened new stores in Mumbai, Gurugram, and Jaipur.
+    sources: Indian Retailer
+
+[2763] (retail) Fossil opens new store at Sky City Mall in Mumbai
+    Fossil has strengthened its retail presence in Mumbai by opening a new store at Sky City Mall. The expansion focuses on growing the brand's physical retail footprint in the region.
+    sources: IFAB MEDIA
+
+[2764] (d2c) The Cost and Requirements for a D2C Brand Opening Its First Offline Store
+    This article discusses the financial costs and requirements involved when a D2C brand decides to transition offline by opening its first physical retail store. It explores what it takes for digital-first brands to establish a brick-and-mortar presence.
+    sources: Local Samosa
+
+[2768] (textiles) Minister Pabitra Margherita Inaugurates Master Creation-2
+    Minister of State for Textiles Shri Pabitra Margherita inaugurated Master Creation-2 and launched National Handicrafts Week. The event showcased 116 National Awardee artisans.
+    sources: www.pib.gov.in
+
 [2730] (funding) Blur India Secures Seed Investment to Expand D2C Business
     Blur India has secured seed investment. The funding will be used to expand its direct-to-consumer business.
     sources: Indian Retailer
@@ -32,7 +60,7 @@
 
 [2745] (textiles) Textile inflation and garment margins in India
     Textile inflation is reported at four times the rate of apparel. The text questions whether India's garment margins can hold under these conditions.
-    sources: Fibre2Fashion, Fibre2Fashion
+    sources: Fibre2Fashion, Fibre2Fashion, Fibre2Fashion
 
 [2748] (textiles) Budget 2027: Textile export incentive scheme likely to get 5-year extension
     A textile export incentive scheme is likely to receive a 5-year extension in Budget 2027. The proposed extension comes with an outlay of Rs 30,000 crore.
@@ -68,7 +96,7 @@
 
 [2713] (retail) Myntra's M-Now Records 4X Growth in Orders
     Myntra's M-Now has recorded a 4X growth in orders. The snippet highlights the performance metric of the service without providing additional details.
-    sources: Indian Retailer
+    sources: Indian Retailer, Indian Retailer
 
 [2714] (textiles) Salmoiraghi bets on compact plants for India's MMF expansion
     Salmoiraghi is focusing on compact plants to support the expansion of man-made fibers in India. The strategy highlights technological approaches to meet growing production demands within the Indian textile sector.
@@ -96,7 +124,7 @@
 
 [2723] (textiles) Vietnam-India trade rises 27.4% YoY in Jan-Oct 2026
     Vietnam-India trade increased by 27.4 percent year-on-year, reaching $17.1 billion in the period from January to October 2026. The data reflects the overall trade growth between the two nations during these ten months.
-    sources: Fibre2Fashion
+    sources: Fibre2Fashion, Fibre2Fashion
 
 [2725] (textiles) US tariff uncertainty delays Indian textile printing investments
     Uncertainty surrounding US tariffs is causing delays in investments related to textile printing in India, according to EFI. The situation impacts the textiles and exports sector as businesses hesitate on capital deployment.
@@ -112,7 +140,7 @@
 
 [2691] (brand-moves) Steve Madden partners with Gully Labs for sneaker collection
     Steve Madden has partnered with Gully Labs to launch a limited edition sneaker collection. The collaboration brings together the footwear brands for a special product release.
-    sources: Indian Television Dot Com
+    sources: Indian Television Dot Com, Storyboard18
 
 [2693] (retail) Fabletics opens second India store in Mumbai
     Activewear brand Fabletics has opened its second store in India. The new retail location is situated at Jio World Drive in Mumbai.
