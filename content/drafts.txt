@@ -1,3 +1,23 @@
+[2769] (funding) Warmup Ventures Partially Exits Boba Bhai
+    Warmup Ventures has achieved a partial exit from Boba Bhai. The transaction delivered a 6.3x return for Fund I investors.
+    sources: bwdisrupt
+
+[2770] (funding) Basil raises Rs 60 Cr in Series A round
+    Basil has successfully raised Rs 60 Cr in a Series A funding round. The investment round was led by Vertex Ventures.
+    sources: YourStory.com
+
+[2772] (funding) HiCCUP raises $42m for omnichannel brand sales
+    HiCCUP has raised $42 million in funding. The company helps brands sell their products through marketplaces, retailers, and social commerce channels across more than 30 countries.
+    sources: Retail Technology Innovation Hub
+
+[2775] (d2c) Ember Cookware targets Rs 200 Crore in FY28 with offline expansion
+    Ember Cookware is aiming for Rs 200 crore in revenue by fiscal year 2028. The company is also planning an expansion into offline retail.
+    sources: Indian Retailer
+
+[2778] (fashion-week) Zee Fashion Week 2026 announced for December in Delhi
+    Zee Fashion Week 2026 has been scheduled for December in Delhi. The event is associated with Zee Media and Mydream TV USA.
+    sources: Facebook
+
 [2757] (d2c) Women's Innerwear Brand Adira Targets Rs 30 Cr ARR-Led Growth
     Women's innerwear brand Adira is targeting growth led by an annual recurring revenue (ARR) of Rs 30 crore. The brand operates within the innerwear segment.
     sources: Indian Retailer
@@ -24,7 +44,7 @@
 
 [2768] (textiles) Minister Pabitra Margherita Inaugurates Master Creation-2
     Minister of State for Textiles Shri Pabitra Margherita inaugurated Master Creation-2 and launched National Handicrafts Week. The event showcased 116 National Awardee artisans.
-    sources: www.pib.gov.in
+    sources: www.pib.gov.in, www.pib.gov.in
 
 [2730] (funding) Blur India Secures Seed Investment to Expand D2C Business
     Blur India has secured seed investment. The funding will be used to expand its direct-to-consumer business.
@@ -112,7 +132,7 @@
 
 [2719] (textiles) Welspun expands Anjar towel manufacturing capacity
     Welspun is expanding its towel manufacturing capacity at Anjar. The initiative targets making the facility the world's largest terry towel hub.
-    sources: ET Retail
+    sources: ET Retail, ET Retail
 
 [2721] (d2c) Rathna Apparels Launches NOOLAR
     Rathna Apparels has unveiled its new D2C clothing venture named NOOLAR. The move marks a significant development in the company's direct-to-consumer strategy.
