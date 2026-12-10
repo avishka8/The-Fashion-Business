@@ -1,3 +1,59 @@
+[2780] (funding) Basil Secures Rs 60 Cr from Vertex Ventures
+    Kids' lifestyle brand Basil has secured Rs 60 crore in funding from Vertex Ventures. The investment will support the brand's growth and operations.
+    sources: Indian Retailer
+
+[2782] (funding) Cleora raises pre-seed funding
+    Jewellery startup Cleora has raised ₹2 crore in a pre-seed funding round. The funding will support the startup's growth and business operations in India.
+    sources: The Times of India
+
+[2784] (retail) Charles Tyrwhitt Opens New Store in Navi Mumbai
+    Charles Tyrwhitt has expanded its physical retail presence by opening a new store in Navi Mumbai. The brand continues to grow its footprint through retail store openings in India.
+    sources: Indian Retailer
+
+[2785] (retail) Birkenstock opens five new stores in India
+    Footwear brand Birkenstock has expanded its retail presence in India by opening five new stores. The expansion includes entry into new markets such as Rajkot and Mohali.
+    sources: Indian Retailer
+
+[2786] (retail) Mokobara Opens New Flagship Store in Bengaluru's Jayanagar
+    Mokobara has opened a new flagship store located in Jayanagar, Bengaluru. The new retail location expands the brand's physical presence in the city.
+    sources: Indian Retailer
+
+[2787] (retail) Arrow Opens World’s Largest Store In Bengaluru
+    Arrow has opened its largest store globally in Bengaluru. The new retail location spans 8,800 square feet.
+    sources: IFAB MEDIA
+
+[2788] (funding) Sanju Samson joins Jacques Lemans India as equity partner
+    Sanju Samson has joined Jacques Lemans India as an equity partner in a venture valued at €20.17 million. The announcement marks a strategic brand move for the company.
+    sources: ET Retail
+
+[2794] (textiles) India weighs textile export tax rebate extension
+    India is considering a ₹30,000 crore extension of textile export tax rebates. This policy initiative focuses on supporting the textile export sector.
+    sources: Maritime Gateway
+
+[2796] (textiles) Can Trump's tariffs shift US textile market share from China to India?
+    China is eating into India's textile market share in America. The text questions whether Donald Trump's proposed tariffs can turn the tables for Indian exporters.
+    sources: The Economic Times
+
+[2797] (textiles) Trusted from India key to textile ambition
+    India has a $350 billion textile ambition. The strategy relies on being trusted from India.
+    sources: Fibre2Fashion
+
+[2801] (textiles) India ITME 2026 Focuses on Textile Modernisation
+    India ITME 2026 has officially kicked off. The event places its primary focus on the modernisation of the textile sector.
+    sources: Fibre2Fashion
+
+[2802] (textiles) Festive demand drives 15% rise in handicrafts and carpet export orders
+    Export orders for handicrafts and carpets have experienced a 15% increase, driven by festive demand. This growth reflects positive momentum in the sector.
+    sources: The Economic Times
+
+[2803] (textiles) India's 95 lakh bale cotton shortfall and import duty impact
+    India faces a 95 lakh bale cotton shortfall. The situation raises questions regarding the impact of the 11% import duty on the sector.
+    sources: Fibre2Fashion
+
+[2805] (textiles) Textile stocks including Trident, Kitex, Gokaldas and KPR rally
+    Shares of textile companies such as Trident, Kitex, Gokaldas, and KPR saw rallies of up to 8 percent. The text notes that these stocks rallied for specific reasons related to the market movement.
+    sources: Business Standard
+
 [2769] (funding) Warmup Ventures Partially Exits Boba Bhai
     Warmup Ventures has achieved a partial exit from Boba Bhai. The transaction delivered a 6.3x return for Fund I investors.
     sources: bwdisrupt
@@ -24,7 +80,7 @@
 
 [2758] (funding) Blur India Cosmetics raises seed funding
     Blur India Cosmetics has raised funds in a seed round. The investment round was led by The Chennai Angels.
-    sources: ET Retail
+    sources: ET Retail, ET Retail
 
 [2760] (retail) The Raymond Shop Opens New Store at Outlet Mall of India
     The Raymond Shop has opened a new store at the Outlet Mall of India. The snippet announces this retail expansion.
@@ -96,11 +152,11 @@
 
 [2752] (textiles) Tamil Nadu is India's top integrated textile manufacturing hub
     According to SIMA, Tamil Nadu continues to maintain its position as the most established integrated textile manufacturing hub in India. The state remains a key center for the textile and manufacturing sector.
-    sources: The Covai Mail
+    sources: The Covai Mail, Apparel Views
 
 [2753] (textiles) India's cotton sheet and terry towel exports to US weaken
     India's exports of cotton sheets and terry towels to the United States have weakened according to a report. During this period, China has gained market share in these categories.
-    sources: ET Retail
+    sources: ET Retail, ET Retail
 
 [2705] (funding) Lenskart backs AI startup Comify
     Lenskart has invested in AI customer engagement startup Comify in its maiden funding round. The funding marks a new financial backing for the startup by Lenskart.
