@@ -1,3 +1,111 @@
+[2809] (funding) The Healthy Binge raises ₹7.5 crore in seed funding
+    The Healthy Binge has raised ₹7.5 crore in a seed funding round. The investment was led by Avacado LLC.
+    sources: India Retailing
+
+[2812] (funding) Claypond Capital leads ₹250 crore funding in Frido
+    Claypond Capital has led a funding round of ₹250 crore in Frido. The investment was backed by Ranjan Pai's firm.
+    sources: Business Standard
+
+[2814] (funding) Oolka raises $45 mn series B funding led by Bessemer Venture Partners
+    Oolka has raised $45 million in a Series B funding round. The investment was led by Bessemer Venture Partners.
+    sources: ET Entrepreneur
+
+[2815] (funding) What India's Top Investors Want D2C Founders to Know
+    This article discusses what India's top investors want D2C founders to know regarding raising capital. It guides founders on whether they are truly ready to secure investment.
+    sources: Indian Retailer
+
+[2816] (retail) Apple to open first Hyderabad store at Lake Shore-Y Junction Mall
+    Apple is set to open its first store in Hyderabad. The new retail location will be situated at the Lake Shore-Y Junction Mall.
+    sources: India Retailing
+
+[2817] (funding) Niine Eyes Rs 200 Cr Fundraise for Expansion
+    Niine is planning to raise Rs 200 crore through a fundraise. The capital will be utilized to expand its manufacturing and distribution operations.
+    sources: Indian Retailer
+
+[2818] (d2c) Kidbea Reports H1 Growth and Launches Tech Platforms
+    Kidbea has recorded strong H1 growth and introduced four in-house technology platforms. The company focuses on expanding its operations through these new technological advancements.
+    sources: Indian Retailer
+
+[2820] (funding) Basil raises ₹60 crore in Series A funding
+    Basil has raised ₹60 crore in a Series A funding round led by Vertex Ventures. The funds will be used to expand its kids’ lifestyle portfolio.
+    sources: D2c Insider Pulse
+
+[2821] (funding) P-TAL Raises ₹15.78 Crore in Funding
+    P-TAL has raised ₹15.78 crore in an extended Pre-Series A funding round. The investment values the company at an estimated ₹210 crore.
+    sources: D2c Insider Pulse
+
+[2822] (textiles) Amazon aims for 10% of India textile and apparel exports by 2030
+    Amazon is targeting a 10 percent share of India's annual textile and apparel retail exports by the year 2030. The initiative focuses on the export sector within the Indian market.
+    sources: Business Standard, IFAB MEDIA, The Financial Express, Deccan Herald, ET Retail
+
+[2824] (textiles) Amazon launches initiatives to boost exports from India
+    Amazon has unveiled new initiatives aimed at boosting exports from India. The announcement focuses on supporting Indian export growth through targeted programs.
+    sources: Telangana Today
+
+[2825] (retail) Lulu Group launches retail destination in Bengaluru
+    Lulu Group has launched an 85,000 square foot neighbourhood retail destination named Lulu Neeladri in Bengaluru's Electronic City.
+    sources: India Retailing
+
+[2826] (textiles) Amazon Targets 10 Percent of India Textile Exports by 2030
+    Amazon has announced a target regarding textile exports from India. The company aims to capture ten percent of India's textile exports by the year 2030.
+    sources: Indian Retailer
+
+[2827] (retail) Knya Appoints Nishit Salian to Drive Digital and Retail Expansion
+    Knya has appointed Nishit Salian to lead its digital and retail expansion efforts. The executive will focus on driving growth for the brand across digital and physical retail channels.
+    sources: Indian Retailer
+
+[2828] (retail) Timex World opens first store in Salem
+    Timex World has opened its first store in Salem. This expansion strengthens the brand's retail presence in South India.
+    sources: IFAB MEDIA
+
+[2829] (retail) Lulu Neeladri Opens at Electronic City Phase 1
+    Lulu Neeladri has opened a new location at Electronic City Phase 1. The store offers groceries, fashion, and family entertainment under one roof.
+    sources: ANI News
+
+[2830] (retail) Fossil Opens New Store at Sky City Mall in Mumbai
+    Fossil has opened a new store at Sky City Mall in Mumbai. The brand continues to expand its retail presence in India.
+    sources: Indian Retailer
+
+[2832] (retail) Neopolis Brands brings Carpisa to India with 100-store plan
+    Neopolis Brands is bringing the Italian brand Carpisa to India. The partnership aims to open 100 stores in the country over the next 10 years.
+    sources: Indian Retailer
+
+[2836] (d2c) Plum & Pixel on the Real Cost of Building a D2C Brand in India
+    An article titled Plum & Pixel discusses the real cost of building a D2C brand in India. The text provides no further details beyond the title and snippet.
+    sources: Nagpur Today
+
+[2839] (retail) Banana Club Opens Six New Stores Across India
+    Banana Club has opened six new stores across India. The expansion increases the brand's retail presence in the Indian market.
+    sources: Big News Network.com
+
+[2841] (textiles) Amazon sets 2030 goal for textile and apparel exports
+    Amazon has established a target for the year 2030 regarding textile and apparel exports from India. The initiative focuses on the country's export sector.
+    sources: t2ONLINE
+
+[2842] (textiles) Amazon aims to contribute 10% to India's textile export target by 2030
+    Amazon has set a goal to contribute 10 percent to India's $100 billion textile export target by the year 2030. The initiative focuses on the Indian textile export sector.
+    sources: ANI News
+
+[2846] (textiles) Higher realisations to drive RMG revenue growth
+    A report indicates that higher realisations are expected to drive a 12 to 14 percent revenue growth for readymade garment makers. This growth highlights positive business trends within the apparel manufacturing sector.
+    sources: ET Retail
+
+[2847] (textiles) North India cotton yarn steady amid rising cotton prices
+    Cotton yarn prices in North India remained steady. Meanwhile, rising cotton prices supported market sentiment.
+    sources: Fibre2Fashion
+
+[2848] (textiles) Italian textile machinery makers eye India growth
+    Italian textile machinery makers are looking at growth opportunities in India. This potential growth is associated with an EU FTA.
+    sources: Fibre2Fashion
+
+[2849] (textiles) Amazon targets $80 billion in exports by 2030
+    Amazon has set an export target of $80 billion by the year 2030. The company is placing a significant focus on the textile sector in India as part of this strategy.
+    sources: CNBC TV18
+
+[2850] (textiles) North East's GI Boom Leaves Weavers Unprotected
+    The text discusses the Geographical Indication (GI) boom in the North East region and examines why it leaves local weavers unprotected. It highlights issues related to tags and the protection of traditional textile makers.
+    sources: Live Law
+
 [2780] (funding) Basil Secures Rs 60 Cr from Vertex Ventures
     Kids' lifestyle brand Basil has secured Rs 60 crore in funding from Vertex Ventures. The investment will support the brand's growth and operations.
     sources: Indian Retailer
@@ -80,7 +188,7 @@
 
 [2758] (funding) Blur India Cosmetics raises seed funding
     Blur India Cosmetics has raised funds in a seed round. The investment round was led by The Chennai Angels.
-    sources: ET Retail, ET Retail
+    sources: ET Retail, ET Retail, D2c Insider Pulse, IFAB MEDIA
 
 [2760] (retail) The Raymond Shop Opens New Store at Outlet Mall of India
     The Raymond Shop has opened a new store at the Outlet Mall of India. The snippet announces this retail expansion.
@@ -100,7 +208,7 @@
 
 [2768] (textiles) Minister Pabitra Margherita Inaugurates Master Creation-2
     Minister of State for Textiles Shri Pabitra Margherita inaugurated Master Creation-2 and launched National Handicrafts Week. The event showcased 116 National Awardee artisans.
-    sources: www.pib.gov.in, www.pib.gov.in
+    sources: www.pib.gov.in, www.pib.gov.in, www.pib.gov.in
 
 [2730] (funding) Blur India Secures Seed Investment to Expand D2C Business
     Blur India has secured seed investment. The funding will be used to expand its direct-to-consumer business.
