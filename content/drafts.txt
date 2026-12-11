@@ -1,3 +1,55 @@
+[2854] (funding) Consumer Health Startup Frido Raises $26.9 Million
+    Consumer health startup Frido has raised $26.9 million. The funds will be used to expand its manufacturing and retail presence.
+    sources: Indian Retailer
+
+[2855] (funding) Loss-Making Indian Brands Attract Strong Investor Conviction
+    Ten loss-making Indian brands are successfully winning strong investor conviction despite currently not making a profit. The text highlights investor confidence in these companies within the Indian market.
+    sources: India Retailing
+
+[2859] (d2c) ADISA Lifestyles Expands Market Presence
+    ADISA Lifestyles has strengthened its market presence through expansion across e-commerce, quick commerce, and international markets. The brand aims to broaden its reach across these various channels.
+    sources: ANI News
+
+[2860] (textiles) Amazon announces AI, export and rail logistics initiatives
+    Amazon has announced new initiatives focusing on artificial intelligence, exports, and rail logistics at Smbhav 2026. The announcement highlights developments in technology and supply chain operations.
+    sources: ANI News
+
+[2861] (d2c) ADISA Lifestyles expands its fashion product portfolio
+    ADISA Lifestyles evolved from a handbag business in 2007 into a growing fashion brand. The company continues to expand its product portfolio.
+    sources: ANI News
+
+[2863] (textiles) Wazir Advisors survey highlights Indian textile machinery demand
+    A survey by Wazir Advisors indicates strong demand and expansion momentum within India's textile machinery industry. The findings point to positive growth trends in this sector.
+    sources: IFAB MEDIA
+
+[2864] (brand-moves) Varun Sharma appointed Business Head for Crocs at Metro Brands
+    Varun Sharma has been appointed as the Business Head for Crocs at Metro Brands. No further details were provided in the text regarding the appointment.
+    sources: https://hrtoday.in/
+
+[2865] (textiles) Amazon Targets 10% Of India's Textile And Apparel Exports By 2030
+    Amazon has set a target to capture 10 percent of India's textile and apparel exports by the year 2030. The company remains bullish on reaching an $80 billion export goal alongside a push into artificial intelligence.
+    sources: Times Now
+
+[2866] (retail) Powering India's Global Fashion Wave
+    Distributors are bringing international brands to the Indian market. The text discusses the role of these distributors in powering India's global fashion wave.
+    sources: MENAFN.com
+
+[2867] (textiles) Arvind Ltd incorporates two new subsidiaries in Dec 2026
+    Arvind Ltd has incorporated two new subsidiaries in December 2026. Further details regarding the subsidiaries were not provided.
+    sources: scanx.trade
+
+[2872] (textiles) Textile Stocks Rally Up To 33% In A Month
+    Textile stocks including Kitex, Gokaldas Exports, Indo Count, and Welspun Living have gained up to 33 percent over the course of a month. The rally reflects positive movement in the sector's stock performance.
+    sources: Kotak Neo
+
+[2874] (textiles) US trade deal may impact Indian textile exporters' competitiveness
+    According to GTRI, a potential US trade deal could leave Indian textile exporters less competitive compared to 52 other economies. The report highlights potential challenges for the Indian textile export sector in the US market.
+    sources: ET Manufacturing
+
+[2876] (textiles) S.P. Apparels Activates New ISIN Ahead of Share Split
+    S.P. Apparels has activated a new ISIN ahead of its upcoming share split. The company's shares are designated on the NSE with the ticker SPAL and a new face value of Rs 2.
+    sources: Kalkine Media
+
 [2809] (funding) The Healthy Binge raises ₹7.5 crore in seed funding
     The Healthy Binge has raised ₹7.5 crore in a seed funding round. The investment was led by Avacado LLC.
     sources: India Retailing
@@ -8,7 +60,7 @@
 
 [2814] (funding) Oolka raises $45 mn series B funding led by Bessemer Venture Partners
     Oolka has raised $45 million in a Series B funding round. The investment was led by Bessemer Venture Partners.
-    sources: ET Entrepreneur
+    sources: ET Entrepreneur, ET Entrepreneur
 
 [2815] (funding) What India's Top Investors Want D2C Founders to Know
     This article discusses what India's top investors want D2C founders to know regarding raising capital. It guides founders on whether they are truly ready to secure investment.
@@ -20,7 +72,7 @@
 
 [2817] (funding) Niine Eyes Rs 200 Cr Fundraise for Expansion
     Niine is planning to raise Rs 200 crore through a fundraise. The capital will be utilized to expand its manufacturing and distribution operations.
-    sources: Indian Retailer
+    sources: Indian Retailer, Indian Retailer
 
 [2818] (d2c) Kidbea Reports H1 Growth and Launches Tech Platforms
     Kidbea has recorded strong H1 growth and introduced four in-house technology platforms. The company focuses on expanding its operations through these new technological advancements.
@@ -36,7 +88,7 @@
 
 [2822] (textiles) Amazon aims for 10% of India textile and apparel exports by 2030
     Amazon is targeting a 10 percent share of India's annual textile and apparel retail exports by the year 2030. The initiative focuses on the export sector within the Indian market.
-    sources: Business Standard, IFAB MEDIA, The Financial Express, Deccan Herald, ET Retail
+    sources: Business Standard, IFAB MEDIA, The Financial Express, Deccan Herald, ET Retail, IFAB MEDIA, The Times of India
 
 [2824] (textiles) Amazon launches initiatives to boost exports from India
     Amazon has unveiled new initiatives aimed at boosting exports from India. The announcement focuses on supporting Indian export growth through targeted programs.
@@ -76,7 +128,7 @@
 
 [2839] (retail) Banana Club Opens Six New Stores Across India
     Banana Club has opened six new stores across India. The expansion increases the brand's retail presence in the Indian market.
-    sources: Big News Network.com
+    sources: Big News Network.com, Dailyhunt
 
 [2841] (textiles) Amazon sets 2030 goal for textile and apparel exports
     Amazon has established a target for the year 2030 regarding textile and apparel exports from India. The initiative focuses on the country's export sector.
@@ -84,7 +136,7 @@
 
 [2842] (textiles) Amazon aims to contribute 10% to India's textile export target by 2030
     Amazon has set a goal to contribute 10 percent to India's $100 billion textile export target by the year 2030. The initiative focuses on the Indian textile export sector.
-    sources: ANI News
+    sources: ANI News, ANI News
 
 [2846] (textiles) Higher realisations to drive RMG revenue growth
     A report indicates that higher realisations are expected to drive a 12 to 14 percent revenue growth for readymade garment makers. This growth highlights positive business trends within the apparel manufacturing sector.
