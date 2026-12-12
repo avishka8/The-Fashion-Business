@@ -1,3 +1,59 @@
+[2877] (retail) Scaling retail businesses in India: from funding to profitability
+    The text discusses what is required to scale retail businesses in India, focusing on the transition from funding to profitability. It highlights the strategic elements involved in the growth of retail operations.
+    sources: Indian Retailer
+
+[2878] (funding) Frido raises ₹250 crore in funding
+    Frido has raised ₹250 crore from Claypond Capital and OrbiMed. The funding comes as the company's revenue run rate reaches ₹600 crore.
+    sources: Storyboard18
+
+[2880] (funding) Basil Secures Rs 60 Crore To Expand Children’s Retail Lines
+    Basil has secured Rs 60 crore to expand its children's retail lines. The funding will be used for retail expansion.
+    sources: Retail News Asia
+
+[2883] (retail) Dockers Launches Official E-commerce Platform in India
+    Dockers has made its digital debut in India by launching its official e-commerce platform. This move expands the brand's retail presence in the Indian market through digital channels.
+    sources: IFAB MEDIA
+
+[2884] (retail) The Mom Store Expands Retail Footprint in South India
+    The Mom Store has expanded its retail footprint in South India by opening new stores in Hyderabad and Bengaluru. This move strengthens the brand's physical retail presence in the region.
+    sources: Indian Retailer
+
+[2885] (d2c) How D2C Fashion is Bringing Women's Ethnic Wear Closer to Shoppers
+    The article discusses how direct-to-consumer fashion is bringing women's ethnic wear closer to shoppers. It explores changes in the ethnic wear retail space through the D2C model.
+    sources: Indian Retailer
+
+[2886] (retail) Myntra's Growth Vision on Retail Partnerships and Tech
+    Venu Nair discusses Myntra's growth vision focusing on partnerships and technology for the future of fashion retail. The discussion highlights strategic approaches to expanding the retail platform's presence in the market.
+    sources: Indian Retailer
+
+[2887] (retail) Clovia Opens Four New Franchise Stores in Hyderabad
+    Clovia has expanded its retail presence by opening four new franchise stores in Hyderabad. This move is part of the brand's offline retail expansion strategy.
+    sources: Indian Retailer
+
+[2889] (retail) EISENBERG Paris Enters India With Baccarose
+    French luxury beauty brand EISENBERG Paris has entered the Indian market through a partnership with Baccarose. The collaboration brings the brand's offerings to consumers in India.
+    sources: Indian Retailer
+
+[2890] (retail) Amazon India Expands Exports, Rail Logistics and AI
+    Amazon India is expanding its focus on exports, rail logistics, and artificial intelligence. The initiative aims to enhance the company's operational capabilities in the region.
+    sources: IndiaWest
+
+[2891] (d2c) Wirality Wins Performance Marketing Mandate for Go Colors
+    Wirality has won the performance marketing mandate for Go Colors. The partnership involves managing performance marketing initiatives for the brand.
+    sources: afaqs!
+
+[2894] (textiles) Tariffs, tensions and trade: India's T&A industry fights back
+    India's textiles and apparel industry is facing challenges related to tariffs and trade tensions. The sector is actively fighting back against these pressures.
+    sources: Fibre2Fashion
+
+[2899] (textiles) Amazon India aims for 10% of textile exports by 2030
+    Amazon India has announced a target to capture 10 percent of India's textile exports by 2030. The company is also expanding its AI capabilities and rail logistics push, as revealed at Smbhav 2026.
+    sources: Apparel Views
+
+[2902] (textiles) India's technical textiles market projected to reach USD 25 bn
+    A minister stated that India's technical textiles market is expected to reach USD 25 billion by 2031. The official also sought global joint ventures for the sector.
+    sources: The Economic Times
+
 [2854] (funding) Consumer Health Startup Frido Raises $26.9 Million
     Consumer health startup Frido has raised $26.9 million. The funds will be used to expand its manufacturing and retail presence.
     sources: Indian Retailer
@@ -88,7 +144,7 @@
 
 [2822] (textiles) Amazon aims for 10% of India textile and apparel exports by 2030
     Amazon is targeting a 10 percent share of India's annual textile and apparel retail exports by the year 2030. The initiative focuses on the export sector within the Indian market.
-    sources: Business Standard, IFAB MEDIA, The Financial Express, Deccan Herald, ET Retail, IFAB MEDIA, The Times of India
+    sources: Business Standard, IFAB MEDIA, The Financial Express, Deccan Herald, ET Retail, IFAB MEDIA, The Times of India, The Economic Times
 
 [2824] (textiles) Amazon launches initiatives to boost exports from India
     Amazon has unveiled new initiatives aimed at boosting exports from India. The announcement focuses on supporting Indian export growth through targeted programs.
@@ -136,7 +192,7 @@
 
 [2842] (textiles) Amazon aims to contribute 10% to India's textile export target by 2030
     Amazon has set a goal to contribute 10 percent to India's $100 billion textile export target by the year 2030. The initiative focuses on the Indian textile export sector.
-    sources: ANI News, ANI News
+    sources: ANI News, ANI News, https://www.indiagazette.com/
 
 [2846] (textiles) Higher realisations to drive RMG revenue growth
     A report indicates that higher realisations are expected to drive a 12 to 14 percent revenue growth for readymade garment makers. This growth highlights positive business trends within the apparel manufacturing sector.
@@ -152,7 +208,7 @@
 
 [2849] (textiles) Amazon targets $80 billion in exports by 2030
     Amazon has set an export target of $80 billion by the year 2030. The company is placing a significant focus on the textile sector in India as part of this strategy.
-    sources: CNBC TV18
+    sources: CNBC TV18, CNBC TV18
 
 [2850] (textiles) North East's GI Boom Leaves Weavers Unprotected
     The text discusses the Geographical Indication (GI) boom in the North East region and examines why it leaves local weavers unprotected. It highlights issues related to tags and the protection of traditional textile makers.
