@@ -1,3 +1,31 @@
+[2935] (policy) India-Canada CEPA may boost apparel exports
+    The proposed India-Canada CEPA could potentially lift apparel exports by 25 percent. It aims to open up a $13-billion Canadian market for the industry.
+    sources: BusinessLine
+
+[2936] (policy) India-Canada trade deal may boost textile exports
+    An India-Canada trade deal has the potential to boost textile exports. This development could aid the target of reaching $100 billion.
+    sources: Business Standard
+
+[2937] (policy) India-Canada CEPA to support textile export goal
+    CITI states that the India-Canada CEPA will support India's ambition to reach $100 billion in textile exports by 2030.
+    sources: ET Government, The Economic Times, ET Manufacturing
+
+[2940] (policy) Apparel, auto components to gain most from India-Canada FTA
+    Apparel and auto components are expected to be the biggest beneficiaries of tariff cuts resulting from an India-Canada Free Trade Agreement, according to GTRI. The analysis highlights potential gains for these specific sectors under the trade pact.
+    sources: ANI News
+
+[2941] (policy) India-Canada Trade Agreement to Boost Textiles and Exports
+    An India-Canada trade agreement is set to boost textiles, jewellery, footwear, and industrial exports. The agreement focuses on trade development in these specific sectors.
+    sources: NDTV Profit
+
+[2942] (textiles) India-Canada trade deal: Textile exporters eye bigger share
+    Indian textile exporters are eyeing a bigger share of Canada's sixteen billion dollar market through the India-Canada trade deal.
+    sources: The Financial Express
+
+[2943] (textiles) India's export opportunity in Canada's market
+    India holds a export foothold in Canada's large market. The text highlights export opportunities between the two regions.
+    sources: The Statesman
+
 [2903] (retail) Miraggio targets Rs 800 crore revenue by FY31 and plans stores
     Miraggio aims to achieve Rs 800 crore in revenue by FY31. The brand plans to open over 110 stores as part of its expansion beyond handbags.
     sources: Storyboard18
@@ -172,7 +200,7 @@
 
 [2812] (funding) Claypond Capital leads ₹250 crore funding in Frido
     Claypond Capital has led a funding round of ₹250 crore in Frido. The investment was backed by Ranjan Pai's firm.
-    sources: Business Standard
+    sources: Business Standard, Business Standard
 
 [2814] (funding) Oolka raises $45 mn series B funding led by Bessemer Venture Partners
     Oolka has raised $45 million in a Series B funding round. The investment was led by Bessemer Venture Partners.
