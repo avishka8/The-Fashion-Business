@@ -1,10 +1,70 @@
+[2903] (retail) Miraggio targets Rs 800 crore revenue by FY31 and plans stores
+    Miraggio aims to achieve Rs 800 crore in revenue by FY31. The brand plans to open over 110 stores as part of its expansion beyond handbags.
+    sources: Storyboard18
+
+[2905] (retail) Marks & Spencer opens 87th store in India
+    Marks & Spencer has launched its 87th store in India. The new location is situated in Surat.
+    sources: India Retailing
+
+[2906] (d2c) HyugaLife plans physical stores and expands product offerings
+    HyugaLife has announced plans to scale its business significantly while expanding beyond supplements. The company is also planning to open 10 physical stores as part of its retail expansion.
+    sources: ET Retail
+
+[2907] (funding) Naymish secures Rs 2.25 crore investment
+    Naymish founder Tuhina secured an investment of Rs 2.25 crore at a valuation of Rs 11.25 crore on Pitch To Get Rich Season 2.
+    sources: Moneycontrol.com
+
+[2913] (retail) Dockers makes India debut with e-commerce launch
+    Dockers has made its India debut with an e-commerce launch. Thomas Scott will drive the brand's retail expansion in the country.
+    sources: ET Retail
+
+[2914] (retail) SKIMS Debuts in India With Its First Retail Outlet in Mumbai
+    SKIMS has debuted in India by launching its first retail outlet in Mumbai. The brand entered the Indian market through this physical retail store opening.
+    sources: Indian Retailer
+
+[2915] (retail) Dockers Launches Official E-commerce Website in India
+    Dockers has launched its official e-commerce website in India. This move marks the beginning of the brand's digital-first expansion in the country.
+    sources: Indian Retailer
+
+[2916] (retail) Lulu Group opens neighbourhood mall in Bengaluru
+    Lulu Group has opened an 85,000 square foot neighbourhood mall in Bengaluru's Electronic City. The new development has created 1,500 jobs.
+    sources: ET Retail
+
+[2917] (retail) KIKO Milano opens new store in Visakhapatnam
+    KIKO Milano has entered Visakhapatnam by opening a new store at Inorbit Mall. The expansion adds to the brand's retail presence in India.
+    sources: Indian Retailer
+
+[2919] (retail) Baazar Style Retail subsidiary secures land for logistics hub
+    A subsidiary of Baazar Style Retail has secured an 18.29-acre land allotment. The land will be used for a logistics hub.
+    sources: scanx.trade
+
+[2920] (textiles) Amazon Announces New Initiatives for India
+    Amazon has announced new initiatives aimed at advancing India's AI vision, accelerating exports, and expanding rail-based logistics. These measures are part of the company's strengthened commitment to a Viksit Bharat.
+    sources: Indian Startup Times
+
+[2921] (retail) Myntra-Kantar report on fashion trends in East and North India
+    A Myntra-Kantar report indicates that East India is the most open to fashion trends while North India leads in adoption. The text does not provide further details regarding the findings.
+    sources: ET Retail
+
+[2929] (policy) India-UK CETA in Force with Zero-Duty Access for Apparel
+    The India-UK CETA is now in force, providing zero-duty access for Indian apparel. This development gives Indian apparel a strong competitive edge in the market.
+    sources: Fashion United
+
+[2931] (textiles) Kashmiri carpet weaver Rafiq Sofi receives National Award
+    Kashmiri carpet weaver Rafiq Sofi has been honored with a National Award. The text reports on the recognition of the weaver for his work in Kashmiri carpets.
+    sources: The Tribune
+
+[2932] (fashion-week) SAVOY PARIS announced as Official Luggage Partner for Zee Media Fashion Week 2026
+    SAVOY PARIS - In India by VIP has been named the Official Luggage Partner for Zee Media Fashion Week 2026. The event is scheduled to take place on December 19-20, 2026, at The Grand, Vasant Kunj, New Delhi.
+    sources: Facebook
+
 [2877] (retail) Scaling retail businesses in India: from funding to profitability
     The text discusses what is required to scale retail businesses in India, focusing on the transition from funding to profitability. It highlights the strategic elements involved in the growth of retail operations.
     sources: Indian Retailer
 
 [2878] (funding) Frido raises ₹250 crore in funding
     Frido has raised ₹250 crore from Claypond Capital and OrbiMed. The funding comes as the company's revenue run rate reaches ₹600 crore.
-    sources: Storyboard18
+    sources: Storyboard18, India Retailing
 
 [2880] (funding) Basil Secures Rs 60 Crore To Expand Children’s Retail Lines
     Basil has secured Rs 60 crore to expand its children's retail lines. The funding will be used for retail expansion.
