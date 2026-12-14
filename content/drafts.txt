@@ -1,3 +1,43 @@
+[2946] (funding) Startups face a major funding burnout
+    Startups are currently experiencing a significant funding burnout. The text highlights this ongoing financial challenge within the startup ecosystem.
+    sources: India Today
+
+[2947] (funding) Indian Startups Raised About $410 Mn This Week
+    Indian startups have raised approximately $410 million this week. Companies mentioned include Navi and Raphe mPhibr.
+    sources: Inc42
+
+[2950] (textiles) Amazon to Take Indian Textile Exports to Global Markets Under New Model
+    Amazon is launching a new model to help take Indian textile exports to global markets. The initiative focuses on expanding the reach of Indian textile exporters internationally.
+    sources: The Wave Andaman
+
+[2951] (retail) The Paradox Of India’s Lab-Grown Diamond Boom
+    The snippet introduces a discussion on the paradox surrounding the lab-grown diamond boom in India. No further details, brands, or numbers are provided in the source text.
+    sources: Inc42
+
+[2952] (policy) GJEPC targets USD 2 bn in gems and jewellery exports under trade pact
+    The GJEPC is eyeing USD 2 billion in gems and jewellery exports over the next three years following the India-Canada trade pact. The export projection is linked to trade agreement developments.
+    sources: ET Retail
+
+[2953] (textiles) Textile and apparel sector welcomes zero duty access to Canada
+    The textile and apparel sector has welcomed zero duty access to Canada. This development impacts trade and business operations within the industry.
+    sources: The Hindu
+
+[2954] (textiles) Apparel council calls Canada deal boost for Indian exports
+    An apparel council has stated that a Canada deal will provide a boost for Indian exports. The text highlights the impact of the trade agreement on the Indian apparel and export sector.
+    sources: The New Indian Express
+
+[2955] (textiles) Gokaldas Exports and the Canadian Textile Market
+    Gokaldas Exports highlights that CEPA is set to unlock the $15.89 billion Canadian textile market. The trade agreement offers new opportunities for growth in the textile sector.
+    sources: Sahi
+
+[2957] (textiles) Gokaldas, Indo Count and Arvind shares zoom on India-Canada trade deal
+    Shares of Gokaldas, Indo Count, and Arvind surged by up to 8 percent following developments related to an India-Canada trade deal. The text highlights the stock movement of these specific textile companies in the context of trade policy news.
+    sources: Business Standard
+
+[2959] (textiles) India secures zero-duty access to Canada's textile market
+    India has gained zero-duty access to Canada's $14 billion textile market, according to the Managing Director of Pearl Global. This development was highlighted in relation to the textile and exports sector.
+    sources: CNBC TV18
+
 [2935] (policy) India-Canada CEPA may boost apparel exports
     The proposed India-Canada CEPA could potentially lift apparel exports by 25 percent. It aims to open up a $13-billion Canadian market for the industry.
     sources: BusinessLine
@@ -8,7 +48,7 @@
 
 [2937] (policy) India-Canada CEPA to support textile export goal
     CITI states that the India-Canada CEPA will support India's ambition to reach $100 billion in textile exports by 2030.
-    sources: ET Government, The Economic Times, ET Manufacturing
+    sources: ET Government, The Economic Times, ET Manufacturing, ET Manufacturing
 
 [2940] (policy) Apparel, auto components to gain most from India-Canada FTA
     Apparel and auto components are expected to be the biggest beneficiaries of tariff cuts resulting from an India-Canada Free Trade Agreement, according to GTRI. The analysis highlights potential gains for these specific sectors under the trade pact.
@@ -28,7 +68,7 @@
 
 [2903] (retail) Miraggio targets Rs 800 crore revenue by FY31 and plans stores
     Miraggio aims to achieve Rs 800 crore in revenue by FY31. The brand plans to open over 110 stores as part of its expansion beyond handbags.
-    sources: Storyboard18
+    sources: Storyboard18, Storyboard18
 
 [2905] (retail) Marks & Spencer opens 87th store in India
     Marks & Spencer has launched its 87th store in India. The new location is situated in Surat.
