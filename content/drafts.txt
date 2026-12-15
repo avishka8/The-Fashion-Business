@@ -1,3 +1,87 @@
+[2963] (d2c) 31 Labels Focuses on Curated Fashion Discovery
+    Founder Anushka Gupta discusses the vision behind 31 Labels, aiming to build a curated fashion destination where discovery matters more than overwhelming choice.
+    sources: Indian Startup Times
+
+[2967] (retail) SKIMS opens first store in India
+    American brand SKIMS has opened its first store in India. The brand is associated with billionaire Kim Kardashian.
+    sources: Billionaires.Africa
+
+[2968] (retail) M&S Expands Gujarat Retail Presence with New Surat Store
+    M&S is expanding its retail presence in Gujarat by opening a new store in Surat. The move marks a continuation of its retail footprint expansion in the region.
+    sources: Indian Retailer
+
+[2969] (retail) M&S expands India presence with new Surat store
+    Marks & Spencer has expanded its presence in India by opening a new store in Surat. The new retail location measures 11,000 square feet.
+    sources: FashionNetwork - The World's Fashion Business News
+
+[2970] (textiles) Amazon expands India operations targeting textile exports
+    Amazon is increasing its focus on India through plans involving artificial intelligence, trade, and rail expansion. The company is targeting ten percent of textile exports in four areas.
+    sources: The Economic Times
+
+[2971] (retail) SKIMS Opens First India Store at Jio World Drive in Mumbai
+    SKIMS has opened its first store in India. The new retail location is situated at Jio World Drive in Mumbai.
+    sources: Indian Retailer
+
+[2972] (retail) DiaRose plans 15-20 stores across India and franchise partnerships
+    DiaRose plans to open 15 to 20 stores across India over the next two years. The brand is also exploring franchise partnerships for its expansion.
+    sources: ET Retail
+
+[2973] (retail) Kraus Jeans Plans 45 Stores and Beyond Denim
+    Kraus Jeans is targeting a total of 45 stores. The brand also plans a push beyond denim.
+    sources: BW Businessworld
+
+[2976] (d2c) Customer Retention Becomes Key Growth Lever for India's D2C Brands
+    Customer retention is emerging as the next major growth lever for direct-to-consumer brands in India. Brands are increasingly focusing on retaining customers to drive their business growth.
+    sources: ET BrandEquity
+
+[2979] (brand-moves) The House of Rare enters premium perfume segment
+    The House of Rare is expanding its product offerings by entering the premium perfume segment. The brand is venturing into this new category to grow its business.
+    sources: ET Retail
+
+[2980] (retail) Agilitas to open 50 stores and bring HOKA to India
+    Virat Kohli-backed Agilitas plans to open 50 stores in the next fiscal year. The company is also bringing athletic footwear brand HOKA to India.
+    sources: ET Retail
+
+[2981] (textiles) Pearl Global targets threefold growth in Canadian garment exports
+    Pallab Banerjee of Pearl Global discusses plans for a threefold increase in garment exports to Canada. The focus is on expanding the company's business within the Canadian market.
+    sources: CNBC TV18
+
+[2982] (policy) Guide to reading the Union Budget 2027
+    This guide provides an overview of how to read the Union Budget 2027. It explains key terms, numbers, and announcements.
+    sources: The Economic Times
+
+[2983] (textiles) Surat textile industry to benefit from India-US trade deal
+    Industry representatives state that the Surat textile industry stands to benefit from the India-US trade deal. No further details regarding the agreement or its implementation were provided in the text.
+    sources: ANI News
+
+[2984] (textiles) India-US conclude interim trade deal with gains for textile sector
+    India and the US have concluded an interim trade deal. The agreement includes gains for the textile sector.
+    sources: Fibre2Fashion
+
+[2985] (textiles) SIMA highlights Canada CEPA opportunities for Indian textile exporters
+    The Southern India Mills' Association stated that Indian textile exporters have increased opportunities in Canada due to the CEPA. The agreement is expected to benefit the textile sector.
+    sources: The Hindu
+
+[2986] (textiles) India-US trade deal to benefit textiles and exports
+    An upcoming India-US trade deal is set to benefit Indian exports, specifically in sectors like textiles, gems, and marine products. Meanwhile, key imports from the US will include energy, aircraft, and GPUs.
+    sources: The Times of India
+
+[2987] (policy) India-Canada CEPA to aid apparel exporters
+    The India-Canada Comprehensive Economic Partnership Agreement is expected to open new growth avenues for Indian apparel exporters. This development was highlighted by the AEPC based on the provided text.
+    sources: Apparel Views
+
+[2988] (textiles) India-US trade deal potential tariff relief for textiles
+    An India-US trade deal is being discussed regarding potential tariff relief. The agreement could impact sectors including textiles in Tiruppur and diamonds in Surat.
+    sources: Firstpost
+
+[2989] (policy) India-US trade deal FAQs and sector impacts
+    This text discusses an India-US trade deal, addressing what gets cheaper, which sectors gain an edge, and the goal of a $500 billion trade target. No specific fashion brands are mentioned in the snippet.
+    sources: The Economic Times
+
+[2990] (textiles) Minister Pabitra Margherita Launches National Handicrafts Week
+    Minister of State for Textiles Shri Pabitra Margherita inaugurated Master Creation-2 and launched National Handicrafts Week. The event showcases 116 National Awardee artisans.
+    sources: Press Information Bureau
+
 [2946] (funding) Startups face a major funding burnout
     Startups are currently experiencing a significant funding burnout. The text highlights this ongoing financial challenge within the startup ecosystem.
     sources: India Today
