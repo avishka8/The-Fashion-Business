@@ -1,6 +1,98 @@
+[3039] (funding) Indian Startup Funding Drops 49% As Consumer Brands Secure Selective Backing
+    Indian startup funding has experienced a 49% drop. Consumer brands are securing selective backing during this period.
+    sources: Retail News Asia
+
+[3041] (retail) Globus Targets Rs 150 Crore Revenue As Quick Commerce Scales
+    Globus is targeting a revenue of Rs 150 crore. This growth is driven by the scaling of quick commerce.
+    sources: Retail News Asia
+
+[3043] (retail) RiverSoft Targets 3x Quick-Commerce Sales
+    RiverSoft has expanded its presence to Swiggy Instamart and BigBasket. The company is targeting a three times increase in its quick-commerce sales through this expansion.
+    sources: Indian Retailer
+
+[3044] (retail) Gaurik Group to Expand DC Shoes Retail Footprint Across India
+    The Gaurik Group is planning to expand the retail footprint of DC Shoes across India. The expansion focuses on increasing the presence of the brand in the Indian market.
+    sources: TheWire.in
+
+[3046] (retail) Lavie plans store expansion through 2027
+    Lavie plans to add 11 stores in 2026. The brand aims to reach over 100 outlets by 2027.
+    sources: ET Retail
+
+[3047] (retail) SNITCH Opens New Store in Varanasi
+    Men's apparel brand SNITCH has announced the opening of a new retail store in Varanasi. The expansion marks the brand's latest brick-and-mortar storefront launch in the country.
+    sources: Indian Retailer
+
+[3049] (retail) HOKA Enters India Via Exclusive Partnership With Agilitas Sports
+    HOKA has entered the Indian market through an exclusive partnership with Agilitas Sports. The collaboration brings the footwear brand to consumers in India.
+    sources: Indian Retailer
+
+[3050] (retail) Marks & Spencer opens new store in Jaipur
+    Marks & Spencer has opened an 11,112 sq. ft. store at Pacific Mall in Jaipur. With this new opening, the brand's total store count in India has reached 86.
+    sources: IFAB MEDIA
+
+[3051] (retail) Frido expands offline presence with 15 new stores
+    Frido is expanding its offline retail presence by opening 15 new stores across five cities. The expansion marks a strategic move in the brand's retail growth.
+    sources: ET Retail
+
+[3052] (retail) Sunglass Hut Opens Its 100th Store In India
+    Sunglass Hut has opened its 100th store in India. This expansion strengthens the brand's premium eyewear retail presence in the country.
+    sources: IFAB MEDIA
+
+[3054] (d2c) AAFT Online democratizes fashion design education in India
+    AAFT Online has transitioned from a home studio to a D2C brand focusing on fashion design education. The initiative aims to democratize learning opportunities for fashion design across India.
+    sources: Media Hindustan
+
+[3055] (textiles) India's textile and apparel exports rise in November
+    India's textile and apparel exports experienced an increase of 10.23% in the month of November. The growth highlights positive movement in the country's textile and apparel export sector.
+    sources: Fibre2Fashion
+
+[3056] (textiles) How the India-EU FTA To Reshape Indian Textile & Apparel Exports
+    The snippet discusses how the India-EU Free Trade Agreement is set to reshape Indian textile and apparel exports. No additional facts or details are provided in the source text.
+    sources: Textile Excellence
+
+[3057] (textiles) India-US Trade Deal to Revive Textile Market in 2027
+    An India-US trade deal is setting the stage for a textile market revival in 2027. The revival is expected to be supported by favourable tariff reforms.
+    sources: ChemAnalyst
+
+[3058] (textiles) India-US trade deal and garment exports
+    An analysis explores the potential impact of an India-US trade deal on the garment export sector. It discusses how Bangladesh might still maintain an advantage over India in this industry.
+    sources: Business Standard
+
+[3059] (textiles) US trade pact could shift apparel sourcing towards India
+    A potential US trade pact could shift apparel sourcing towards India. The text notes that this trade agreement may impact the sourcing dynamics of the apparel industry.
+    sources: Fibre2Fashion
+
+[3060] (policy) AEPC welcomes India-US Interim Trade Agreement
+    The AEPC has welcomed the India-US Interim Trade Agreement. It sees significant opportunities for Indian textile and apparel exports arising from the agreement.
+    sources: Apparel Views
+
+[3061] (policy) India and US Conclude Trade Talks
+    India and the US have concluded trade talks. The discussions took place amidst Bangladesh's dominance in textiles.
+    sources: The CSR Journal
+
+[3062] (textiles) Budget 2027: How ₹30,000 Crore Could Boost India’s Textile Exports
+    The text discusses how a potential allocation of ₹30,000 crore in Budget 2027 could impact India's textile exports. No further details or specific facts are provided in the snippet.
+    sources: Alice Blue
+
+[3064] (textiles) Rafiq Sofi receives National Handicrafts Award
+    Rafiq Sofi has been conferred with the National Handicrafts Award in New Delhi. The award recognizes achievements in the handicrafts sector.
+    sources: Brighter Kashmir
+
+[3065] (fashion-week) Lakmé Fashion Week x FDCI unveils March 2027 Mumbai showcase dates
+    Lakmé Fashion Week and FDCI have announced the dates and venue for their upcoming March 2027 showcase in Mumbai. The announcement sets the schedule for the prominent fashion-week commerce event.
+    sources: t2ONLINE
+
+[3066] (fashion-week) Rosy and Manpriya Ahluwalia join Zee Media Fashion Week 2026
+    Fashion designers Rosy Ahluwalia and Manpriya Ahluwalia are participating in Zee Media Fashion Week 2026. The event is scheduled for December 19-20, 2026, at The Grand in Vasant Kunj, New Delhi.
+    sources: Facebook
+
+[3067] (fashion-week) Zee Media Fashion Week 2026 Announced for New Delhi
+    Zee Media Fashion Week 2026 is scheduled to take place on 19-20 December 2026 in New Delhi. The event is directed by Vahbiz Mehta and features partnerships with MyDream Global, Rai Films, and DANJ.
+    sources: Facebook
+
 [3038] (retail) Sunglass Hut opens 100th store in India with expansion plans
     Sunglass Hut has opened its 100th store in India. The brand also announced plans for further expansion in 2027.
-    sources: ET Retail
+    sources: ET Retail, India Retailing
 
 [2993] (funding) Solara Raises Rs 250 Cr From Faering Capital
     Solara has raised Rs 250 crore from Faering Capital in its first institutional funding round. The investment marks a significant financial development for the company.
@@ -28,7 +120,7 @@
 
 [3007] (retail) Agilitas Sports launches multi-brand performance retail format THE:KIT
     Agilitas Sports has launched a multi-brand performance retail format named THE:KIT. The new retail format will bring the brand Hoka to India.
-    sources: India Retailing
+    sources: India Retailing, India Retailing
 
 [3008] (retail) Mr. D.I.Y. India expansion plans
     Mr. D.I.Y. has announced its expansion plans for the Indian market. The company focuses on growing its retail footprint in the region.
