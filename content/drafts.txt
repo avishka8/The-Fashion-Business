@@ -1,3 +1,27 @@
+[3073] (policy) India and EU sign landmark FTA
+    India and the EU have inked a landmark Free Trade Agreement. The agreement aims to cut tariffs and expand market access.
+    sources: Fibre2Fashion
+
+[3074] (retail) Delhi-born streetwear brand HZY to exhibit at Indian Sneaker Festival 2026
+    Delhi-born streetwear brand HZY is scheduled to exhibit at the Indian Sneaker Festival 2026. The event will take place in Gurugram.
+    sources: ANI News
+
+[3077] (policy) SIMA applauds India's Triple Trade breakthrough with Canada, US & EU
+    SIMA has expressed approval for India's recent trade breakthroughs involving Canada, the US, and the EU. The organization acknowledged the significance of these trade developments.
+    sources: The Textile Magazine
+
+[3079] (textiles) India, Pakistan and Bangladesh eye Europe in trade deals
+    Trade deals involving India, Pakistan, and Bangladesh raise questions about Europe becoming a battleground for these exporting nations. The snippet highlights potential major shifts in international trade for textile-exporting countries.
+    sources: Outlook India
+
+[3080] (textiles) Textiles and leather get level playing field
+    Textiles and leather are set to receive a level playing field within a $400-billion market. The short snippet indicates policy or market adjustments impacting these sectors.
+    sources: The Financial Express
+
+[3082] (fashion-week) Zee Media Fashion Week scheduled for December 2026
+    Fashion designer Rina Dhaka announced the upcoming Zee Media Fashion Week, scheduled for 19–20 December 2026 at The Grand in Vasant Kunj, New Delhi. The event is associated with MyDream Global, co-partnered by Rai Films, and supported by talent partner DAN Entertainment Inc.
+    sources: Facebook
+
 [3039] (funding) Indian Startup Funding Drops 49% As Consumer Brands Secure Selective Backing
     Indian startup funding has experienced a 49% drop. Consumer brands are securing selective backing during this period.
     sources: Retail News Asia
@@ -12,7 +36,7 @@
 
 [3044] (retail) Gaurik Group to Expand DC Shoes Retail Footprint Across India
     The Gaurik Group is planning to expand the retail footprint of DC Shoes across India. The expansion focuses on increasing the presence of the brand in the Indian market.
-    sources: TheWire.in
+    sources: TheWire.in, ET Retail
 
 [3046] (retail) Lavie plans store expansion through 2027
     Lavie plans to add 11 stores in 2026. The brand aims to reach over 100 outlets by 2027.
@@ -92,7 +116,7 @@
 
 [3038] (retail) Sunglass Hut opens 100th store in India with expansion plans
     Sunglass Hut has opened its 100th store in India. The brand also announced plans for further expansion in 2027.
-    sources: ET Retail, India Retailing
+    sources: ET Retail, India Retailing, India Retailing
 
 [2993] (funding) Solara Raises Rs 250 Cr From Faering Capital
     Solara has raised Rs 250 crore from Faering Capital in its first institutional funding round. The investment marks a significant financial development for the company.
@@ -232,7 +256,7 @@
 
 [2976] (d2c) Customer Retention Becomes Key Growth Lever for India's D2C Brands
     Customer retention is emerging as the next major growth lever for direct-to-consumer brands in India. Brands are increasingly focusing on retaining customers to drive their business growth.
-    sources: ET BrandEquity
+    sources: ET BrandEquity, The Tribune
 
 [2979] (brand-moves) The House of Rare enters premium perfume segment
     The House of Rare is expanding its product offerings by entering the premium perfume segment. The brand is venturing into this new category to grow its business.
