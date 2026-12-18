@@ -1,3 +1,39 @@
+[3119] (funding) Drip Club Enters India’s Men’s Fashion Market with $9 Mn Seed Funding
+    Drip Club has entered India's men's fashion market by securing $9 million in seed funding. The capital will support its operations and growth in the region.
+    sources: Indian Retailer, Indian Retailer
+
+[3121] (retail) Banana Club Opens 6 New Stores in India
+    Banana Club has opened six new stores in India. The expansion highlights the brand's retail growth in the region.
+    sources: Indian Retailer
+
+[3122] (funding) Jewelbox raises $3.9 million in funding
+    Lab-grown diamond startup Jewelbox has raised $3.9 million in a funding round. The investment round was led by Physis Capital.
+    sources: The Economic Times
+
+[3125] (retail) DC Shoes Enters India Retail Market with Jaipur Store
+    DC Shoes has entered the India retail market by opening a new store in Jaipur. The launch marks the brand's physical retail debut in the country.
+    sources: Indian Retailer
+
+[3127] (retail) Myntra Adds CIDER to International Portfolio
+    Myntra has added international fashion brand CIDER to its portfolio. The move expands its offering of global brands to customers.
+    sources: Indian Retailer
+
+[3130] (retail) Cider launches on Myntra in India with 3,000 styles
+    Fashion brand Cider has entered the Indian market by launching on the Myntra platform. The debut features an initial offering of 3,000 different styles.
+    sources: Retail News Asia
+
+[3132] (textiles) Amazon targets 10% of India's textile and apparel exports by 2030
+    Amazon has set a target to capture 10% of India's textile and apparel exports by the year 2030. This initiative focuses on the Indian export market within the textile and apparel sector.
+    sources: ET BrandEquity
+
+[3133] (textiles) India-US trade deal announcement welcomed by CITI
+    The Confederation of Indian Textile Industry (CITI) has described the India-US trade deal announcement as an advance New Year gift for the country's textile and apparel industry. The trade development impacts the Indian textile and apparel sector according to the announcement.
+    sources: Apparel Views
+
+[3135] (textiles) Woven heritage at risk
+    The provided text discusses the risk facing woven heritage. No additional details, facts, numbers, or names are included in the source text.
+    sources: New Age BD
+
 [3083] (funding) Men's Fashion Startup Drip Club Raises $9 Mn
     Men's fashion startup Drip Club has raised $9 million in funding at a valuation of $30 million. The text provides details on the funding amount and valuation of the startup.
     sources: Inc42
@@ -16,7 +52,7 @@
 
 [3088] (funding) Jewelbox raises $3.9 mn series A funding
     Jewelbox has raised $3.9 million in a series A funding round. The investment round was led by Physis Capital.
-    sources: ET Entrepreneur
+    sources: ET Entrepreneur, ET Retail
 
 [3089] (textiles) India's gem and jewellery exports to EU may reach USD 5 bn
     India's gem and jewellery exports to the European Union could nearly double to USD 5 billion in three years following a Free Trade Agreement, according to the GJEPC. The projection highlights potential growth for Indian exporters in the EU market.
@@ -44,7 +80,7 @@
 
 [3100] (retail) Dockers Launches Official Website in Indian E-commerce Market
     Dockers has entered the Indian e-commerce market by launching its official website. This move expands the brand's retail presence in the country.
-    sources: Indian Retailer
+    sources: Indian Retailer, Indian Retailer
 
 [3101] (textiles) Dr Achi Pradeep Kumar Raghunath Takes Pasuth Globally
     Dr Achi Pradeep Kumar Raghunath is working to take Pasuth's traditional textiles to global markets. The text highlights this international expansion effort for the brand's traditional textile offerings.
@@ -128,11 +164,11 @@
 
 [3043] (retail) RiverSoft Targets 3x Quick-Commerce Sales
     RiverSoft has expanded its presence to Swiggy Instamart and BigBasket. The company is targeting a three times increase in its quick-commerce sales through this expansion.
-    sources: Indian Retailer
+    sources: Indian Retailer, Indian Retailer
 
 [3044] (retail) Gaurik Group to Expand DC Shoes Retail Footprint Across India
     The Gaurik Group is planning to expand the retail footprint of DC Shoes across India. The expansion focuses on increasing the presence of the brand in the Indian market.
-    sources: TheWire.in, ET Retail, The Week
+    sources: TheWire.in, ET Retail, The Week, The Week
 
 [3046] (retail) Lavie plans store expansion through 2027
     Lavie plans to add 11 stores in 2026. The brand aims to reach over 100 outlets by 2027.
@@ -196,7 +232,7 @@
 
 [3064] (textiles) Rafiq Sofi receives National Handicrafts Award
     Rafiq Sofi has been conferred with the National Handicrafts Award in New Delhi. The award recognizes achievements in the handicrafts sector.
-    sources: Brighter Kashmir
+    sources: Brighter Kashmir, Brighter Kashmir
 
 [3065] (fashion-week) Lakmé Fashion Week x FDCI unveils March 2027 Mumbai showcase dates
     Lakmé Fashion Week and FDCI have announced the dates and venue for their upcoming March 2027 showcase in Mumbai. The announcement sets the schedule for the prominent fashion-week commerce event.
