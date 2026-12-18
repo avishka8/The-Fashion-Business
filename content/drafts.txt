@@ -1,3 +1,23 @@
+[3140] (funding) India's Startup Economy Faces Financing Test From Seed To Scale
+    India's startup economy faces its next test in financing the journey from seed to scale. The text discusses the challenges startups encounter as they progress beyond initial funding stages.
+    sources: BW Disrupt
+
+[3142] (d2c) Nykaa Acquires Deepika Padukone’s Skincare Label 82 East
+    Nykaa has acquired the skincare label 82 East, which is associated with Deepika Padukone. The snippet does not contain further details regarding the transaction.
+    sources: The Business of Fashion
+
+[3143] (funding) Ex-Peak XV Trio Raise $335M for Mettle Capital
+    An ex-Peak XV trio has raised $335 million for Mettle Capital. The text also mentions meeting the unicorns of 2026.
+    sources: YourStory.com
+
+[3144] (policy) India warns Myntra over foreign investment rules
+    India has warned Myntra regarding potential penalties for allegedly using a dummy company to circumvent foreign-investment regulations. The warning addresses compliance issues related to foreign investment rules in the country's retail sector.
+    sources: Deccan Herald
+
+[3146] (textiles) Kashmiri Artisans in 2026
+    The text discusses how Kashmiri artisans reached new markets from Srinagar to New Delhi and beyond in the year 2026. However, the provided snippet contains no further details or data regarding this development.
+    sources: Hindusthan Samachar English
+
 [3119] (funding) Drip Club Enters India’s Men’s Fashion Market with $9 Mn Seed Funding
     Drip Club has entered India's men's fashion market by securing $9 million in seed funding. The capital will support its operations and growth in the region.
     sources: Indian Retailer, Indian Retailer
@@ -44,7 +64,7 @@
 
 [3085] (funding) How Indian startups are battling a funding burnout
     Indian startups are currently dealing with a funding burnout. The text discusses the strategies and challenges faced during this period.
-    sources: India Today
+    sources: India Today, India Today
 
 [3087] (retail) SNITCH Reaches 150-Store Retail Milestone
     Men's fashion brand SNITCH has reached a milestone of 150 stores. The company transitioned from a digital challenger to a nationwide fashion retail enterprise.
@@ -168,7 +188,7 @@
 
 [3044] (retail) Gaurik Group to Expand DC Shoes Retail Footprint Across India
     The Gaurik Group is planning to expand the retail footprint of DC Shoes across India. The expansion focuses on increasing the presence of the brand in the Indian market.
-    sources: TheWire.in, ET Retail, The Week, The Week
+    sources: TheWire.in, ET Retail, The Week, The Week, ANI News
 
 [3046] (retail) Lavie plans store expansion through 2027
     Lavie plans to add 11 stores in 2026. The brand aims to reach over 100 outlets by 2027.
@@ -252,7 +272,7 @@
 
 [2993] (funding) Solara Raises Rs 250 Cr From Faering Capital
     Solara has raised Rs 250 crore from Faering Capital in its first institutional funding round. The investment marks a significant financial development for the company.
-    sources: BW Disrupt, ET Retail
+    sources: BW Disrupt, ET Retail, The Times of India
 
 [2995] (funding) Indian sneaker brand CHK secures Rs 30 crore funding on Pitch To Rich
     Indian sneaker brand CHK secured a Rs 30 crore deal on the show Pitch To Rich Season 2, setting a record on the program.
