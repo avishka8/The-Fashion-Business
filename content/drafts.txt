@@ -1,3 +1,43 @@
+[3147] (funding) Drip Club Secures US $9 Million to Expand Fashion App
+    Drip Club has secured US $9 million in funding. The capital will be used to expand its invite-only fashion app.
+    sources: Apparel Resources
+
+[3149] (funding) L Catterton to lead Series C funding in Prozo
+    L Catterton is set to lead a $36 million Series C funding round in Prozo. The investment highlights ongoing financial developments in the Indian business sector.
+    sources: DealStreetAsia
+
+[3150] (funding) Logistics startup Prozo raises Rs 330 crore in funding round
+    Logistics startup Prozo has raised Rs 330 crore in a funding round. The investment round was led by L Catterton.
+    sources: The Economic Times
+
+[3151] (retail) Dockers launches official e-commerce website in India
+    Dockers has launched its official e-commerce website in India. This move expands the brand's digital retail presence in the Indian market.
+    sources: India Retailing
+
+[3152] (retail) Jaipur Kurti expands retail network with new Noida store
+    Jaipur Kurti has expanded its retail network by opening a new store in Noida. The opening marks a new addition to the brand's physical retail footprint.
+    sources: Indian Retailer
+
+[3153] (retail) Jaipur Kurti expands retail footprint with six new stores
+    Jaipur Kurti has added six new stores over a two-month period. The brand has set a target to expand its outlet count to 50 by March 2027.
+    sources: ET Retail
+
+[3154] (retail) Timex Group India Opens New Watch Retail Destination in Delhi
+    Timex Group India has expanded its retail footprint by opening a new watch retail destination in Delhi. The development highlights the brand's ongoing retail expansion within the Indian market.
+    sources: Indian Retailer
+
+[3157] (retail) Ludic Opens First Standalone Retail Store in Anjuna
+    Ludic has opened its first standalone retail store, named Goa Slider Club, located in Anjuna. The new establishment marks a retail expansion for the brand.
+    sources: IFAB MEDIA
+
+[3159] (funding) Tuco Kids Eyes $8 Million Fundraise
+    Children's care brand Tuco Kids is looking to raise $8 million in funding. The report outlines the funding target for the children's care brand.
+    sources: Indian Retailer
+
+[3160] (d2c) Meta Ad prices up 14%: Impact on fashion D2C strategy
+    Meta ad prices have increased by 14 percent, raising questions about whether fashion brands will reconsider their direct-to-consumer strategy. The rise in advertising costs directly impacts marketing expenses for brands operating online.
+    sources: Fibre2Fashion
+
 [3140] (funding) India's Startup Economy Faces Financing Test From Seed To Scale
     India's startup economy faces its next test in financing the journey from seed to scale. The text discusses the challenges startups encounter as they progress beyond initial funding stages.
     sources: BW Disrupt
@@ -160,7 +200,7 @@
 
 [3077] (policy) SIMA applauds India's Triple Trade breakthrough with Canada, US & EU
     SIMA has expressed approval for India's recent trade breakthroughs involving Canada, the US, and the EU. The organization acknowledged the significance of these trade developments.
-    sources: The Textile Magazine
+    sources: The Textile Magazine, Apparel Views
 
 [3079] (textiles) India, Pakistan and Bangladesh eye Europe in trade deals
     Trade deals involving India, Pakistan, and Bangladesh raise questions about Europe becoming a battleground for these exporting nations. The snippet highlights potential major shifts in international trade for textile-exporting countries.
