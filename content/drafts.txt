@@ -1,3 +1,39 @@
+[3166] (funding) 10 Women-Led Startups Attract Major Investor Funding in India in 2026
+    Ten women-led startups in India have successfully attracted major investor funding in 2026. The text highlights this significant investment milestone for women-led enterprises.
+    sources: SiliconIndia
+
+[3168] (policy) CMAI Urges Union Budget 2027 Impetus for Apparel
+    CMAI has urged the Union Budget 2027 to provide fresh impetus to India's apparel manufacturing and domestic market growth. The appeal focuses on supporting the domestic apparel sector through the upcoming budget.
+    sources: Apparel Views
+
+[3169] (retail) Ludic opens first physical store in Goa
+    Footwear brand Ludic has opened its first physical store in Goa. The company sold 65,000 pairs of sliders after launching the category.
+    sources: ET Retail
+
+[3172] (d2c) Can D2C brands afford to cut out the middlemen?
+    This article discusses whether direct-to-consumer brands can afford to bypass traditional middlemen. It explores the business and economic implications of this strategy for modern brands.
+    sources: Storyboard18
+
+[3173] (d2c) Littlebox aims for ₹1,000 crore revenue and offline expansion
+    Littlebox is strengthening its Gen Z fashion-tech strategy with plans to reach ₹1,000 crore in revenue. The company is also eyeing an offline entry with a target of 50 stores.
+    sources: India Retailing
+
+[3176] (retail) SNITCH Opens 150th Store in Bengaluru
+    SNITCH has opened its 150th store in Bengaluru. The company is setting its sights on building a broader fashion and lifestyle brand.
+    sources: D2c Insider Pulse
+
+[3177] (textiles) Indian textile councils target $100 billion exports by 2030
+    Indian textile councils have set a goal to achieve $100 billion in exports by the year 2030. The initiative focuses on the growth and expansion of the country's textile sector.
+    sources: Fibre2Fashion
+
+[3179] (policy) Odisha Textile Policy: Weaving subsidies into payslips
+    The snippet introduces the Odisha Textile Policy, focusing on the integration of subsidies into payslips. No additional details are provided in the text.
+    sources: Industry Odisha
+
+[3180] (textiles) Dy CM inaugurates 5th J&K Buyer–Seller Meet
+    The Deputy Chief Minister inaugurated the fifth J&K Buyer-Seller Meet. The event focuses on boosting handloom, wool, and textile markets.
+    sources: The Kashmir Horizon
+
 [3147] (funding) Drip Club Secures US $9 Million to Expand Fashion App
     Drip Club has secured US $9 million in funding. The capital will be used to expand its invite-only fashion app.
     sources: Apparel Resources
@@ -184,7 +220,7 @@
 
 [3113] (textiles) India-US trade ambition tests manufacturing competitiveness
     An India-US trade ambition of $500 billion puts India's manufacturing competitiveness to the test. The text highlights this trade goal and its implications for domestic manufacturing.
-    sources: The Economic Times
+    sources: The Economic Times, The Economic Times
 
 [3115] (policy) Yogi Adityanath’s Glocalisation Model Makes UP India’s GI Leader
     Uttar Pradesh has become India's Geographical Indication (GI) leader under Yogi Adityanath's glocalisation model. The article discusses this policy-driven growth in local product recognition and manufacturing.
@@ -232,7 +268,7 @@
 
 [3046] (retail) Lavie plans store expansion through 2027
     Lavie plans to add 11 stores in 2026. The brand aims to reach over 100 outlets by 2027.
-    sources: ET Retail
+    sources: ET Retail, India Retailing
 
 [3047] (retail) SNITCH Opens New Store in Varanasi
     Men's apparel brand SNITCH has announced the opening of a new retail store in Varanasi. The expansion marks the brand's latest brick-and-mortar storefront launch in the country.
