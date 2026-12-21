@@ -1,3 +1,43 @@
+[3213] (brand-moves) Sanjay Nigam discusses Indian fashion business on Pitch To Get Rich
+    Sanjay Nigam discusses the business of Indian fashion in the second season of Pitch To Get Rich. The content focuses on the commercial aspects of the fashion industry.
+    sources: Pinkvilla
+
+[3215] (funding) Kharesiya Brands Raises Rs 20 Crore in Maiden Funding
+    Kharesiya Brands has raised Rs 20 crore in its maiden funding round. The funding marks a significant financial development for the company.
+    sources: https://ascendants.in/
+
+[3218] (other-business) Axis and Quant Mutual Fund reduce exposure in smallcap stocks
+    Axis and Quant Mutual Fund are among seven fund houses that reduced their exposure in 21 smallcap stocks during November. The report details mutual fund portfolio adjustments in smallcap stocks.
+    sources: The Economic Times
+
+[3219] (retail) GUESS Opens 36th Store In India With Srinagar Debut
+    GUESS has expanded its retail presence in India by opening its 36th store, which also marks its debut in Srinagar.
+    sources: IFAB MEDIA
+
+[3220] (retail) GUESS Opens 36th Store in India at The Edition Mall Srinagar
+    GUESS has opened its 36th store in India. The new location is situated at The Edition Mall in Srinagar.
+    sources: Indian Retailer
+
+[3221] (retail) Marks & Spencer opens third store in Jaipur
+    Marks & Spencer has opened its third store in Jaipur. The new store is located at Pacific Mall.
+    sources: India Retailing
+
+[3222] (retail) Nexus Whitefield Expands Retail Portfolio with Just In Time
+    Nexus Whitefield has expanded its retail portfolio with the addition of a new Just In Time store. The opening enhances the shopping options available at the retail center.
+    sources: Indian Retailer
+
+[3224] (retail) GÄRRTEN expands backpack portfolio with two Italian leather models
+    GÄRRTEN has expanded its backpack portfolio by introducing two new Italian leather models. These additions broaden the brand's current product offerings in the market.
+    sources: Indian Retailer
+
+[3229] (policy) India-EU FTA: What textile and apparel leaders think
+    The text discusses perspectives from top Indian textile and apparel leaders regarding the India-EU Free Trade Agreement. It highlights the industry outlook on trade policies between India and the European Union.
+    sources: Fibre2Fashion
+
+[3230] (textiles) India-EU FTA key for textile export vision
+    CITI states that the India-EU FTA is pivotal for achieving a $100 billion textile export vision. The organization emphasizes that enterprise readiness is crucial for this goal.
+    sources: Moneycontrol.com
+
 [3211] (retail) Delhi-born streetwear brand HZY to exhibit at Indian Sneaker Festival 2026
     Delhi-born streetwear brand HZY is scheduled to exhibit at the Indian Sneaker Festival 2026 in Gurugram. The event marks an upcoming retail and exhibition showcase for the brand.
     sources: Big News Network.com
@@ -36,7 +76,7 @@
 
 [3188] (retail) Inc.5 Shoes Opens New Outlet in Pune
     Inc.5 Shoes has crossed a milestone of 100 stores with the opening of a new outlet in Pune. The expansion marks the footwear brand's continued physical retail growth.
-    sources: Indian Retailer
+    sources: Indian Retailer, Indian Retailer
 
 [3190] (retail) AMARIS targets Rs 1,000 crore revenue and store expansion
     Luxury jewellery brand AMARIS has announced plans to scale its operations beyond Delhi. The brand is targeting Rs 1,000 crore in revenue by FY32 and plans to open 40 stores.
