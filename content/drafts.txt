@@ -1,3 +1,47 @@
+[3259] (brand-moves) Regional Preferences Reshape India's Fashion Market
+    Regional preferences are reshaping India's fashion market by influencing trend adoption and spending patterns. The text highlights how these regional differences impact the broader fashion landscape in the country.
+    sources: Indian Retailer
+
+[3261] (retail) Chapter2Drip Launches New 'Adda' Concept Store in Bengaluru
+    Chapter2Drip has launched a new 'Adda' concept store in Bengaluru. The opening introduces the brand's new retail space to customers in the city.
+    sources: Indian Retailer
+
+[3263] (brand-moves) Nykaa To Take Control Of Deepika Padukone's Beauty Brand In Rs 40.4 Crore Deal
+    Nykaa is set to take control of Deepika Padukone's beauty brand in a deal valued at Rs 40.4 crore. The transaction involves a significant financial arrangement for brand control.
+    sources: NDTV
+
+[3264] (retail) Anastasia Beverly Hills founder visits India and plans retail expansion
+    Anastasia Beverly Hills founder Anastasia Soare has visited India for the first time. The company plans to double its retail presence in the country.
+    sources: Indian Retailer
+
+[3266] (retail) V-Bazaar opens 17 stores and creates 665 jobs
+    V-Bazaar has expanded its retail presence by opening 17 new stores across five states. This expansion has resulted in the addition of 665 jobs to the company.
+    sources: ET Retail
+
+[3267] (retail) BASICS Opens New Store In Palarivattom, Kochi
+    BASICS has opened a new store in Palarivattom. This launch strengthens the brand's retail presence in Kochi.
+    sources: IFAB MEDIA
+
+[3271] (textiles) India's trade breakthroughs and textile competitiveness
+    Recent trade breakthroughs in India have shifted focus toward the country's textile competitiveness. The development highlights the ongoing strategic advancements within the Indian textile and trade sector.
+    sources: Fibre2Fashion
+
+[3273] (textiles) Tiruppur exporters welcome India-US interim bilateral agreement
+    Tiruppur exporters have welcomed the interim bilateral agreement established between India and the US. The text notes this response from the textile exporting hub regarding the trade development.
+    sources: The New Indian Express
+
+[3274] (policy) India-EU FTA to boost textiles and apparel exports
+    Textiles and apparel, along with other sectors, are set to receive a major export boost under the India-EU Free Trade Agreement. The policy development impacts the Indian textile and export industry significantly.
+    sources: ET Retail
+
+[3275] (textiles) EU trade deal benefits Indian labour-intensive exports
+    An EU trade deal provides a 17% edge for labour-intensive exports from India. The agreement supports the growth of Indian export sectors within the European market.
+    sources: Livemint
+
+[3276] (textiles) India-EU FTA: Textile exporters eye doubling market share in Europe
+    Textile exporters in India are looking at the India-EU FTA as an opportunity to double their market share in Europe. The text discusses the potential impact of the trade agreement on the textile and export sector.
+    sources: Moneycontrol.com
+
 [3237] (funding) Kharesiya Brands raises Rs 20 crore in first institutional funding round
     Kharesiya Brands has raised Rs 20 crore in its first institutional funding round. The company is eyeing an initial public offering (IPO) by the 2030-31 financial year.
     sources: ET Retail
@@ -8,7 +52,7 @@
 
 [3239] (funding) Bergner India raises Rs 250 Cr from A91 Partners
     Bergner India has secured funding amounting to Rs 250 Cr from A91 Partners. The investment will support the company's business operations in India.
-    sources: YourStory.com
+    sources: YourStory.com, The Economic Times
 
 [3240] (d2c) UPI overtakes cash on delivery on India's D2C websites
     For the first time, UPI has surpassed cash on delivery on direct-to-consumer websites in India. The shift highlights changing payment preferences among online shoppers in the country's D2C sector.
@@ -16,7 +60,7 @@
 
 [3241] (funding) Traya raises 500 crore in Series C funding from Verlinvest
     Haircare brand Traya has raised ₹500 crore from Verlinvest in a Series C funding round. The transaction includes a 70% secondary deal, positioning the brand for further expansion.
-    sources: Storyboard18
+    sources: Storyboard18, Storyboard18
 
 [3246] (funding) Hair Health Startup Traya Raises Rs 500 Cr
     Hair health startup Traya has raised Rs 500 Cr in funding. The company also reported a revenue of Rs 585 Cr.
@@ -128,7 +172,7 @@
 
 [3201] (policy) US-India interim trade deal opens doors for Indian cotton garments
     A US-India interim trade deal creates new opportunities for Indian cotton garments. The agreement opens doors for exports in this sector.
-    sources: Fibre2Fashion
+    sources: Fibre2Fashion, Fibre2Fashion
 
 [3202] (textiles) India-EU trade pact opens textile market for Indian exporters
     An India-EU trade pact has opened up a US$293 billion textile market for Indian exporters. The agreement creates new opportunities within the textile and export sector.
