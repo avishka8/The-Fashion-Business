@@ -1,3 +1,59 @@
+[3237] (funding) Kharesiya Brands raises Rs 20 crore in first institutional funding round
+    Kharesiya Brands has raised Rs 20 crore in its first institutional funding round. The company is eyeing an initial public offering (IPO) by the 2030-31 financial year.
+    sources: ET Retail
+
+[3238] (funding) Kharesiya Brands Secures Rs 20 Cr Funding, Targets IPO By 2030-31
+    Kharesiya Brands has secured Rs 20 crore in funding. The company also announced its target to launch an IPO by the 2030-31 fiscal year.
+    sources: BW Disrupt
+
+[3239] (funding) Bergner India raises Rs 250 Cr from A91 Partners
+    Bergner India has secured funding amounting to Rs 250 Cr from A91 Partners. The investment will support the company's business operations in India.
+    sources: YourStory.com
+
+[3240] (d2c) UPI overtakes cash on delivery on India's D2C websites
+    For the first time, UPI has surpassed cash on delivery on direct-to-consumer websites in India. The shift highlights changing payment preferences among online shoppers in the country's D2C sector.
+    sources: The Economic Times, CXOToday.com
+
+[3241] (funding) Traya raises 500 crore in Series C funding from Verlinvest
+    Haircare brand Traya has raised ₹500 crore from Verlinvest in a Series C funding round. The transaction includes a 70% secondary deal, positioning the brand for further expansion.
+    sources: Storyboard18
+
+[3246] (funding) Hair Health Startup Traya Raises Rs 500 Cr
+    Hair health startup Traya has raised Rs 500 Cr in funding. The company also reported a revenue of Rs 585 Cr.
+    sources: Indian Retailer
+
+[3248] (brand-moves) LAFANGEH Emerges in India's Clothing Industry
+    LAFANGEH has emerged as a promising force in India's clothing brand-building industry. The text provides this overview without detailing further numbers or names.
+    sources: The Tribune
+
+[3251] (retail) Abhinav Pathak on Escape Plan’s Retail Expansion
+    Abhinav Pathak discusses the retail expansion plans for Escape Plan. The text provides insight into the brand's growth and retail strategy.
+    sources: Indian Retailer
+
+[3252] (textiles) India-US Deal: 3 Ways Textile Exporters Stand to Gain
+    An India-US trade deal offers three ways for Indian textile exporters to stand to gain business advantages. The development impacts the export sector and trade policies between the two countries.
+    sources: Apparel Resources
+
+[3253] (textiles) India's textile industry needs key reforms
+    The text states that India's textile industry requires key reforms to unlock gains from free trade agreements (FTAs). No additional details are provided in the snippet.
+    sources: Fibre2Fashion
+
+[3254] (textiles) India-US trade pact to boost textile exports and jobs
+    FIEO and CII state that an India-US trade pact will provide a boost to textile exports and create jobs. The agreement is viewed positively by trade organizations for the Indian textile sector.
+    sources: Fibre2Fashion
+
+[3255] (textiles) US and Canada trade deals open doors for Indian textiles
+    Trade deals with the US and Canada open doors for Indian textiles. However, cotton shortages threaten these potential gains.
+    sources: The Financial Express
+
+[3256] (textiles) Hewa targets USD 100 billion in India-US textile exports
+    Hewa aims for USD 100 billion in textile exports over three years following an India-US trade breakthrough. The organization has called for global competitiveness and policy stability to support this growth.
+    sources: https://www.indiagazette.com/
+
+[3257] (textiles) Lower US Tariffs May Boost Indian Textile Exports
+    A report indicates that lower US tariffs could potentially boost Indian textile exports and attract more global sourcing orders. The development relates to trade policy impacts on the Indian textile sector.
+    sources: KNN India
+
 [3234] (retail) Shoppers Stop Expands In Noida With New Format
     Shoppers Stop has expanded its presence in Noida. The company introduced a new experiential retail format at Central Ikon.
     sources: IFAB MEDIA
@@ -16,7 +72,7 @@
 
 [3219] (retail) GUESS Opens 36th Store In India With Srinagar Debut
     GUESS has expanded its retail presence in India by opening its 36th store, which also marks its debut in Srinagar.
-    sources: IFAB MEDIA
+    sources: IFAB MEDIA, IFAB MEDIA
 
 [3220] (retail) GUESS Opens 36th Store in India at The Edition Mall Srinagar
     GUESS has opened its 36th store in India. The new location is situated at The Edition Mall in Srinagar.
@@ -28,7 +84,7 @@
 
 [3222] (retail) Nexus Whitefield Expands Retail Portfolio with Just In Time
     Nexus Whitefield has expanded its retail portfolio with the addition of a new Just In Time store. The opening enhances the shopping options available at the retail center.
-    sources: Indian Retailer
+    sources: Indian Retailer, Indian Retailer
 
 [3224] (retail) GÄRRTEN expands backpack portfolio with two Italian leather models
     GÄRRTEN has expanded its backpack portfolio by introducing two new Italian leather models. These additions broaden the brand's current product offerings in the market.
