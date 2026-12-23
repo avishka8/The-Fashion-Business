@@ -1,3 +1,27 @@
+[3278] (funding) A91 Partners Invests ₹250 Crore in Bergner India
+    A91 Partners has made an investment of ₹250 crore in Bergner India. The transaction represents a significant funding development within the specified business sector in India.
+    sources: ET Entrepreneur
+
+[3279] (retail) Gaurik Group Plans 20 DC Shoes Stores in India by 2029
+    The Gaurik Group has announced plans to establish 20 DC Shoes stores across India by the year 2029. This expansion focuses on growing the brand's retail presence in the Indian market.
+    sources: Indian Retailer
+
+[3283] (textiles) India's terry linen exports surge despite Mexico tariffs
+    India's terry linen exports are surging even though Mexico maintains 35% tariffs. The text explores the reasons behind this export growth despite the tariff barriers.
+    sources: Fibre2Fashion
+
+[3284] (textiles) India textile exports may reach $50-55 billion in 2-3 years
+    ICICI Securities projects that India's textile exports could increase to $50-55 billion within 2-3 years. This growth is expected to be driven by free trade agreements (FTAs) that boost market access.
+    sources: CNBC TV18
+
+[3286] (policy) Indian textiles to get zero-duty access to EU markets
+    Indian textiles, leather, footwear, toys and sports goods are set to receive zero-duty access to European markets under the India-EU Free Trade Agreement. This development impacts export-oriented sectors in India trading with Europe.
+    sources: ANI News
+
+[3287] (policy) India-EU FTA to boost exports of textiles, apparel and leather
+    The proposed India-EU Free Trade Agreement is set to boost exports of textiles, apparel, leather, and other sectors. This trade policy development impacts the Indian textile and export industry.
+    sources: Deccan Chronicle
+
 [3259] (brand-moves) Regional Preferences Reshape India's Fashion Market
     Regional preferences are reshaping India's fashion market by influencing trend adoption and spending patterns. The text highlights how these regional differences impact the broader fashion landscape in the country.
     sources: Indian Retailer
@@ -20,7 +44,7 @@
 
 [3267] (retail) BASICS Opens New Store In Palarivattom, Kochi
     BASICS has opened a new store in Palarivattom. This launch strengthens the brand's retail presence in Kochi.
-    sources: IFAB MEDIA
+    sources: IFAB MEDIA, IFAB MEDIA
 
 [3271] (textiles) India's trade breakthroughs and textile competitiveness
     Recent trade breakthroughs in India have shifted focus toward the country's textile competitiveness. The development highlights the ongoing strategic advancements within the Indian textile and trade sector.
