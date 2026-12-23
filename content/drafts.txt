@@ -1,3 +1,63 @@
+[3288] (funding) HOCCO secures ₹460 crore in funding round
+    HOCCO has successfully raised ₹460 crore in a new funding round. The investment was led by Sofina.
+    sources: ET Entrepreneur
+
+[3289] (funding) Unilever Ventures invests Rs 15 Cr in Mainrōse
+    Unilever Ventures has invested Rs 15 crore in the fragrance-first brand Mainrōse. The funding involves the fragrance-first brand and Unilever Ventures.
+    sources: Indian Retailer
+
+[3291] (retail) Victoria's Secret expands in India with Chennai launch
+    Victoria's Secret is increasing its expansion in high-growth markets. As part of this push, the brand has launched in Chennai.
+    sources: FashionNetwork - The World's Fashion Business News
+
+[3292] (retail) Shoppers Stop opens fifth store in Noida, taking tally to 120
+    Shoppers Stop has opened its fifth store in Noida. With this new launch, the company's total store count has reached 120.
+    sources: Fibre2Fashion
+
+[3293] (retail) Apparel Group opens Victoria’s Secret store in Chennai
+    Apparel Group has opened a full-assortment Victoria’s Secret store in Chennai. The new location offers the brand's complete range of products.
+    sources: Retail4growth
+
+[3294] (d2c) The Pant Project aims to expand its share in India's wardrobe
+    The Pant Project is looking to capture a larger share of the wardrobe market in India. The text provides limited information regarding this business strategy.
+    sources: ET Entrepreneur
+
+[3295] (retail) M&S Opens New Store at Pacific Mall, Jaipur
+    M&S has opened a new store at Pacific Mall in Jaipur. The expansion adds to the brand's retail presence in the location.
+    sources: Indian Retailer
+
+[3296] (retail) Victoria's Secret opens first full-assortment store in Chennai
+    Victoria's Secret has opened its first full-assortment store in Chennai. The new retail location is situated at Phoenix Marketcity.
+    sources: IFAB MEDIA
+
+[3297] (retail) Carter’s Enters Indian Retail Market in Bengaluru
+    Carter's has entered the Indian retail market with the launch of its first three exclusive stores in Bengaluru. The expansion marks the brand's physical retail debut in the country.
+    sources: IFAB MEDIA
+
+[3298] (retail) SNITCH Opens 150th Store in Bengaluru
+    Men's brand SNITCH has opened its 150th store in Bengaluru. The brand has added 50 new outlets in under a year.
+    sources: Indian Retailer
+
+[3299] (funding) Zouk Raises Rs 75 Cr from Tata Capital
+    D2C lifestyle brand Zouk has raised Rs 75 crore in funding from Tata Capital. The investment will support the brand's business growth.
+    sources: Indian Retailer
+
+[3300] (textiles) China PTY duty verdict deferred to May 2027
+    The verdict on China PTY duty has been deferred to May 2027. The text questions whether Indian mills can wait for this decision.
+    sources: Fibre2Fashion
+
+[3302] (textiles) Indian textile councils target $100 billion exports by 2030
+    Indian textile councils have set a target to reach $100 billion in exports by the year 2030. This initiative focuses on the growth and expansion of the country's textile sector.
+    sources: Fibre2Fashion
+
+[3306] (textiles) India ships $8 bn to EU market: textile stocks benefit from FTA
+    India ships $8 billion to the $293 billion EU market. Jefferies has listed key textile stocks that are expected to benefit from the FTA.
+    sources: The Financial Express
+
+[3307] (policy) NITMA Urges Cotton Duty Removal To Boost Textile Exports
+    NITMA has urged for the removal of the cotton duty in order to boost textile exports. The appeal focuses on trade policy and the export sector.
+    sources: Apparel Views
+
 [3278] (funding) A91 Partners Invests ₹250 Crore in Bergner India
     A91 Partners has made an investment of ₹250 crore in Bergner India. The transaction represents a significant funding development within the specified business sector in India.
     sources: ET Entrepreneur
@@ -80,7 +140,7 @@
 
 [3240] (d2c) UPI overtakes cash on delivery on India's D2C websites
     For the first time, UPI has surpassed cash on delivery on direct-to-consumer websites in India. The shift highlights changing payment preferences among online shoppers in the country's D2C sector.
-    sources: The Economic Times, CXOToday.com
+    sources: The Economic Times, CXOToday.com, ET BrandEquity
 
 [3241] (funding) Traya raises 500 crore in Series C funding from Verlinvest
     Haircare brand Traya has raised ₹500 crore from Verlinvest in a Series C funding round. The transaction includes a 70% secondary deal, positioning the brand for further expansion.
@@ -104,7 +164,7 @@
 
 [3253] (textiles) India's textile industry needs key reforms
     The text states that India's textile industry requires key reforms to unlock gains from free trade agreements (FTAs). No additional details are provided in the snippet.
-    sources: Fibre2Fashion
+    sources: Fibre2Fashion, Fibre2Fashion
 
 [3254] (textiles) India-US trade pact to boost textile exports and jobs
     FIEO and CII state that an India-US trade pact will provide a boost to textile exports and create jobs. The agreement is viewed positively by trade organizations for the Indian textile sector.
@@ -164,7 +224,7 @@
 
 [3230] (textiles) India-EU FTA key for textile export vision
     CITI states that the India-EU FTA is pivotal for achieving a $100 billion textile export vision. The organization emphasizes that enterprise readiness is crucial for this goal.
-    sources: Moneycontrol.com
+    sources: Moneycontrol.com, Moneycontrol.com
 
 [3211] (retail) Delhi-born streetwear brand HZY to exhibit at Indian Sneaker Festival 2026
     Delhi-born streetwear brand HZY is scheduled to exhibit at the Indian Sneaker Festival 2026 in Gurugram. The event marks an upcoming retail and exhibition showcase for the brand.
