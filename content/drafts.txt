@@ -1,6 +1,50 @@
+[3312] (retail) SNITCH Opens 151 st Store in Noida
+    SNITCH has opened its 151st store in Noida. The text provides no further details regarding the expansion or business operations.
+    sources: Indian Retailer
+
+[3314] (retail) Carter’s Opens First Three Exclusive Stores in India
+    Carter’s has opened its first three exclusive stores in India. The expansion marks the brand's retail entry into the Indian market.
+    sources: Passionate In Marketing
+
+[3316] (d2c) UPI beats COD for the first time in D2C
+    According to a GoKwik report, UPI has surpassed cash on delivery for the first time in the direct-to-consumer sector. This shift is accompanied by an 83% surge in orders from Tier 3 regions.
+    sources: Storyboard18
+
+[3321] (policy) India and EU sign landmark free trade agreement
+    India and the EU have signed a landmark free trade agreement. The agreement eliminates duties on textiles, apparel, and leather.
+    sources: FashionUnited
+
+[3322] (textiles) India's trade deals could double textile and jewellery exports
+    Industry projections indicate that upcoming trade deals between India and the US, EU, and Canada have the potential to double exports in the textile and jewellery sectors. The agreements are anticipated to significantly boost international trade for these Indian industries.
+    sources: ET Retail
+
+[3323] (textiles) US trade deal and Section 301 duties impact on Indian exporters
+    A US trade deal may offer limited relief to Indian exporters as 53 percent of exports face Section 301 duties. The snippet highlights the challenges Indian textile and export businesses face regarding these specific tariffs.
+    sources: Livemint
+
+[3324] (textiles) India-EU FTA signed with zero-duty market access for apparel
+    The India-EU FTA has been signed, providing zero-duty market access for Indian apparel exports. The Apparel Export Promotion Council (AEPC) has hailed this development.
+    sources: Apparel Views
+
+[3325] (policy) Trade agreements to give India preferential access to global economy
+    Piyush Goyal stated that a hat-trick of trade agreements will provide India preferential access to nearly 50 percent of the global economy. The announcement highlights international trade policy developments impacting the broader economy.
+    sources: ANI News
+
+[3326] (textiles) FTAs and India-US Deal to Propel Textile Sector
+    Free Trade Agreements and an India-US interim deal are expected to propel the textile sector to the next level, according to the Tiruppur exporters' body.
+    sources: ETV Bharat
+
+[3327] (policy) India-US trade deal raises export hopes
+    An India-US trade deal has raised hopes for exports. However, the potential gains depend heavily on proper implementation.
+    sources: Livemint
+
+[3328] (policy) India-EU trade deal opens $6.5 trillion market across six sectors
+    An India-EU trade deal is described as the mother of all deals, opening a $6.5 trillion market for 50 stocks across six sectors. The text highlights the vast market potential resulting from the trade agreement between India and the EU.
+    sources: The Economic Times
+
 [3288] (funding) HOCCO secures ₹460 crore in funding round
     HOCCO has successfully raised ₹460 crore in a new funding round. The investment was led by Sofina.
-    sources: ET Entrepreneur
+    sources: ET Entrepreneur, ET Entrepreneur
 
 [3289] (funding) Unilever Ventures invests Rs 15 Cr in Mainrōse
     Unilever Ventures has invested Rs 15 crore in the fragrance-first brand Mainrōse. The funding involves the fragrance-first brand and Unilever Ventures.
@@ -28,7 +72,7 @@
 
 [3296] (retail) Victoria's Secret opens first full-assortment store in Chennai
     Victoria's Secret has opened its first full-assortment store in Chennai. The new retail location is situated at Phoenix Marketcity.
-    sources: IFAB MEDIA
+    sources: IFAB MEDIA, IFAB MEDIA
 
 [3297] (retail) Carter’s Enters Indian Retail Market in Bengaluru
     Carter's has entered the Indian retail market with the launch of its first three exclusive stores in Bengaluru. The expansion marks the brand's physical retail debut in the country.
@@ -100,7 +144,7 @@
 
 [3266] (retail) V-Bazaar opens 17 stores and creates 665 jobs
     V-Bazaar has expanded its retail presence by opening 17 new stores across five states. This expansion has resulted in the addition of 665 jobs to the company.
-    sources: ET Retail
+    sources: ET Retail, Indian Retailer
 
 [3267] (retail) BASICS Opens New Store In Palarivattom, Kochi
     BASICS has opened a new store in Palarivattom. This launch strengthens the brand's retail presence in Kochi.
@@ -116,7 +160,7 @@
 
 [3274] (policy) India-EU FTA to boost textiles and apparel exports
     Textiles and apparel, along with other sectors, are set to receive a major export boost under the India-EU Free Trade Agreement. The policy development impacts the Indian textile and export industry significantly.
-    sources: ET Retail
+    sources: ET Retail, Deccan Herald
 
 [3275] (textiles) EU trade deal benefits Indian labour-intensive exports
     An EU trade deal provides a 17% edge for labour-intensive exports from India. The agreement supports the growth of Indian export sectors within the European market.
@@ -140,7 +184,7 @@
 
 [3240] (d2c) UPI overtakes cash on delivery on India's D2C websites
     For the first time, UPI has surpassed cash on delivery on direct-to-consumer websites in India. The shift highlights changing payment preferences among online shoppers in the country's D2C sector.
-    sources: The Economic Times, CXOToday.com, ET BrandEquity
+    sources: The Economic Times, CXOToday.com, ET BrandEquity, Indian Television Dot Com
 
 [3241] (funding) Traya raises 500 crore in Series C funding from Verlinvest
     Haircare brand Traya has raised ₹500 crore from Verlinvest in a Series C funding round. The transaction includes a 70% secondary deal, positioning the brand for further expansion.
