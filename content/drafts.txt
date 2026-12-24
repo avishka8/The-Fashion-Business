@@ -1,3 +1,31 @@
+[3341] (funding) Five Lasercut secures Rs 20 Cr funding
+    Five Lasercut has raised Rs 20 crore from a fund led by Negen Capital. The investment will support the company's business operations.
+    sources: Manufacturing Today India
+
+[3343] (retail) Carter's Announces India Retail Launch in Bengaluru
+    Carter's has announced its India retail launch with the opening of three exclusive stores in Bengaluru. The brand is known as America's number one baby and kids clothing brand.
+    sources: ANI News
+
+[3344] (retail) Banana Club expands retail footprint with new store in Surat
+    Banana Club has expanded its retail footprint with the launch of a new store in Surat. With this latest opening, the brand's total store network has increased to 28 locations.
+    sources: IFAB MEDIA
+
+[3346] (retail) Bacca Bucci Opens First Exclusive Retail Store in Jaipur
+    Footwear and streetwear brand Bacca Bucci has opened its first exclusive retail store in Jaipur. The new store marks an expansion of the brand's physical retail footprint in India.
+    sources: Indian Retailer
+
+[3347] (retail) Carter’s enters India with 3 stores in Bengaluru
+    Carter’s has made its foray into India by launching three exclusive stores in Bengaluru. The brand expansion marks its entry into the Indian retail market.
+    sources: BizzBuzz
+
+[3352] (policy) India's US exports may face additional 17% tariff
+    According to the Global Trade Research Initiative (GTRI), around 53% of India's exports to the US could face an additional 17% tariff. The report highlights potential trade impacts affecting Indian exporters.
+    sources: Fibre2Fashion
+
+[3353] (textiles) Quarterly reviews to track textile growth aiming for $350B by 2030
+    The ministry is implementing quarterly reviews to track textile growth as it targets a $350 billion market by the year 2030.
+    sources: The Economic Times
+
 [3333] (d2c) D2C brands prepare for profitability by 2027
     Direct-to-consumer brands are shifting their focus from customer acquisition to profitability as they prepare for the year 2027. This transition highlights the evolving business strategies within the D2C sector.
     sources: Indian Retailer
@@ -24,7 +52,7 @@
 
 [3314] (retail) Carter’s Opens First Three Exclusive Stores in India
     Carter’s has opened its first three exclusive stores in India. The expansion marks the brand's retail entry into the Indian market.
-    sources: Passionate In Marketing
+    sources: Passionate In Marketing, Retail4growth
 
 [3316] (d2c) UPI beats COD for the first time in D2C
     According to a GoKwik report, UPI has surpassed cash on delivery for the first time in the direct-to-consumer sector. This shift is accompanied by an 83% surge in orders from Tier 3 regions.
@@ -160,7 +188,7 @@
 
 [3264] (retail) Anastasia Beverly Hills founder visits India and plans retail expansion
     Anastasia Beverly Hills founder Anastasia Soare has visited India for the first time. The company plans to double its retail presence in the country.
-    sources: Indian Retailer
+    sources: Indian Retailer, Indian Retailer
 
 [3266] (retail) V-Bazaar opens 17 stores and creates 665 jobs
     V-Bazaar has expanded its retail presence by opening 17 new stores across five states. This expansion has resulted in the addition of 665 jobs to the company.
