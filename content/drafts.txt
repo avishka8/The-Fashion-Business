@@ -1,3 +1,23 @@
+[3333] (d2c) D2C brands prepare for profitability by 2027
+    Direct-to-consumer brands are shifting their focus from customer acquisition to profitability as they prepare for the year 2027. This transition highlights the evolving business strategies within the D2C sector.
+    sources: Indian Retailer
+
+[3334] (textiles) Textile exporters seek policy stability for trade pacts
+    Textile exporters are seeking policy stability in order to capitalise on trade pacts. The industry aims to leverage these agreements through consistent regulatory support.
+    sources: The Hindu
+
+[3335] (textiles) Textiles Ministry sets up coordination committee for USD 100 bn exports
+    The Textiles Ministry has established a coordination committee with the target of achieving USD 100 billion in exports by 2030. No further details were provided in the text.
+    sources: ET Retail
+
+[3336] (textiles) About 40% of India's exports may be exempt from US tariffs
+    According to GTRI, about 40% of India's exports may be exempted from additional US tariffs. Meanwhile, 53% of exports may face a 17% duty.
+    sources: ET Manufacturing
+
+[3340] (textiles) Filatex India sees demand rise, guides 15% volume growth
+    Filatex India expects textile demand to rise following the India-EU trade deal. The company has guided for a 15% volume growth.
+    sources: CNBC TV18
+
 [3312] (retail) SNITCH Opens 151 st Store in Noida
     SNITCH has opened its 151st store in Noida. The text provides no further details regarding the expansion or business operations.
     sources: Indian Retailer
@@ -60,11 +80,11 @@
 
 [3293] (retail) Apparel Group opens Victoria’s Secret store in Chennai
     Apparel Group has opened a full-assortment Victoria’s Secret store in Chennai. The new location offers the brand's complete range of products.
-    sources: Retail4growth
+    sources: Retail4growth, SMEStreet
 
 [3294] (d2c) The Pant Project aims to expand its share in India's wardrobe
     The Pant Project is looking to capture a larger share of the wardrobe market in India. The text provides limited information regarding this business strategy.
-    sources: ET Entrepreneur
+    sources: ET Entrepreneur, ET Entrepreneur
 
 [3295] (retail) M&S Opens New Store at Pacific Mall, Jaipur
     M&S has opened a new store at Pacific Mall in Jaipur. The expansion adds to the brand's retail presence in the location.
@@ -160,7 +180,7 @@
 
 [3274] (policy) India-EU FTA to boost textiles and apparel exports
     Textiles and apparel, along with other sectors, are set to receive a major export boost under the India-EU Free Trade Agreement. The policy development impacts the Indian textile and export industry significantly.
-    sources: ET Retail, Deccan Herald
+    sources: ET Retail, Deccan Herald, ET BrandEquity
 
 [3275] (textiles) EU trade deal benefits Indian labour-intensive exports
     An EU trade deal provides a 17% edge for labour-intensive exports from India. The agreement supports the growth of Indian export sectors within the European market.
