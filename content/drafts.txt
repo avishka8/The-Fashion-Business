@@ -1,10 +1,58 @@
+[3358] (funding) Traya raises Rs 500 crore in Series C
+    Traya has raised Rs 500 crore in a Series C funding round. The investment was led by Verlinvest to expand its offline network.
+    sources: ET Retail
+
+[3359] (d2c) LEGXI crosses Rs 1.75 crore revenue in first year
+    LEGXI, backed by Arshdeep Singh, has crossed Rs 1.75 crore in revenue during its first year of operations. The brand has also built a 10,000-member collector base.
+    sources: ET Retail
+
+[3360] (retail) The Souled Store opens a new outlet in Nikol, Ahmedabad
+    The Souled Store has expanded its retail footprint by opening a new store in Nikol, Ahmedabad. The announcement details the launch of this latest physical retail location.
+    sources: Indian Retailer
+
+[3361] (funding) Mainrōse Raises Rs 15 Crore in Seed Funding
+    Mainrōse has raised Rs 15 crore in seed funding. The funding round was led by Unilever Ventures.
+    sources: Indian Startup Times, https://ascendants.in/
+
+[3364] (retail) Kimirica Adds New Store to Its Retail Network in New Delhi
+    Kimirica has expanded its retail network by adding a new store in New Delhi. The announcement highlights the brand's continued retail presence expansion in the region.
+    sources: Indian Retailer
+
+[3366] (funding) Zouk raises Rs 75 crore in Series C funding
+    Direct-to-consumer brand Zouk has raised Rs 75 crore in a Series C funding round. The investment round was led by Tata Capital.
+    sources: SiliconIndia
+
+[3367] (policy) Trade deals and UN lifeline drive twin export push
+    Bangladesh receives a UN lifeline while India seals new trade deals. These developments form a twin export push for the region.
+    sources: Livemint
+
+[3368] (textiles) India-EU trade deal and textile exporters
+    The text discusses the potential for Indian textile exporters to gain an edge over Pakistan through an India-EU trade deal. It provides a headline and snippet exploring this international trade and policy scenario.
+    sources: The Financial Express
+
+[3369] (textiles) India's RMG exports grow 11.9% in Sept-Nov 2026-27
+    India's ready-made garment exports registered an average growth of 11.9% during the period of September to November 2026-27. The snippet highlights the export performance of the sector during these months without detailing further reasons or entities.
+    sources: Apparel Views
+
+[3372] (textiles) India's textile exports projected to reach $50-55 billion by 2029
+    According to ICICI, India's textile exports are expected to reach between $50 and $55 billion by the year 2029. The projection highlights the future growth of the country's textile sector.
+    sources: Inshorts
+
+[3373] (policy) India-US trade deal impacts Indian exports with tariffs and duties
+    A GTRI report states that an India-US trade deal offers tariff relief to 40 percent of Indian exports. However, 53 percent of exports continue to face Section 301 duties.
+    sources: The Economic Times
+
+[3375] (policy) Trade Deals Offer Opportunities for India and Tamil Nadu
+    Trade deals with the US and EU offer great opportunities for India and Tamil Nadu. R Ganapathy noted the potential benefits of these trade agreements.
+    sources: ETV Bharat
+
 [3341] (funding) Five Lasercut secures Rs 20 Cr funding
     Five Lasercut has raised Rs 20 crore from a fund led by Negen Capital. The investment will support the company's business operations.
     sources: Manufacturing Today India
 
 [3343] (retail) Carter's Announces India Retail Launch in Bengaluru
     Carter's has announced its India retail launch with the opening of three exclusive stores in Bengaluru. The brand is known as America's number one baby and kids clothing brand.
-    sources: ANI News
+    sources: ANI News, TheWire.in, Dailyhunt
 
 [3344] (retail) Banana Club expands retail footprint with new store in Surat
     Banana Club has expanded its retail footprint with the launch of a new store in Surat. With this latest opening, the brand's total store network has increased to 28 locations.
@@ -20,7 +68,7 @@
 
 [3352] (policy) India's US exports may face additional 17% tariff
     According to the Global Trade Research Initiative (GTRI), around 53% of India's exports to the US could face an additional 17% tariff. The report highlights potential trade impacts affecting Indian exporters.
-    sources: Fibre2Fashion
+    sources: Fibre2Fashion, IFAB MEDIA
 
 [3353] (textiles) Quarterly reviews to track textile growth aiming for $350B by 2030
     The ministry is implementing quarterly reviews to track textile growth as it targets a $350 billion market by the year 2030.
@@ -60,7 +108,7 @@
 
 [3321] (policy) India and EU sign landmark free trade agreement
     India and the EU have signed a landmark free trade agreement. The agreement eliminates duties on textiles, apparel, and leather.
-    sources: FashionUnited
+    sources: FashionUnited, FashionUnited
 
 [3322] (textiles) India's trade deals could double textile and jewellery exports
     Industry projections indicate that upcoming trade deals between India and the US, EU, and Canada have the potential to double exports in the textile and jewellery sectors. The agreements are anticipated to significantly boost international trade for these Indian industries.
@@ -152,7 +200,7 @@
 
 [3278] (funding) A91 Partners Invests ₹250 Crore in Bergner India
     A91 Partners has made an investment of ₹250 crore in Bergner India. The transaction represents a significant funding development within the specified business sector in India.
-    sources: ET Entrepreneur
+    sources: ET Entrepreneur, Entrackr
 
 [3279] (retail) Gaurik Group Plans 20 DC Shoes Stores in India by 2029
     The Gaurik Group has announced plans to establish 20 DC Shoes stores across India by the year 2029. This expansion focuses on growing the brand's retail presence in the Indian market.
