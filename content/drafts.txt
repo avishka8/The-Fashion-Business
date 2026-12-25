@@ -1,3 +1,35 @@
+[3396] (funding) Savitar Enterprises raises $45 million
+    Savitar Enterprises has raised $45 million from RMB Capitalworks. The company also plans to hire 1,000 employees in India.
+    sources: The Economic Times
+
+[3397] (funding) BLS International Board Approves Fundraise of Up to INR 975 Cr
+    The board of BLS International has approved a proposal to raise funds of up to INR 975 crore. The decision was finalized during a meeting of the company's board of directors.
+    sources: Entrepreneur India
+
+[3399] (retail) US Kidswear Brand Carter’s Opens 3 India Stores
+    US kidswear brand Carter’s has opened three new stores in India. The brand also has plans to open 30 more stores in the country.
+    sources: Apparel Resources
+
+[3400] (retail) Shoppers Stop Opens Fifth Noida Store
+    Shoppers Stop has expanded its retail presence in Noida by opening its fifth store at Central Ikon. This opening marks another addition to the company's brick-and-mortar retail footprint.
+    sources: Indian Retailer
+
+[3401] (retail) Casio Opens First Exclusive Store in Ludhiana
+    Casio has opened its first exclusive store in Ludhiana. This development strengthens the brand's retail presence in Punjab.
+    sources: IFAB MEDIA
+
+[3403] (textiles) India's US Exports May Face Additional Tariffs
+    According to GTRI, 53% of India's US exports may face an additional 17% tariff under a proposed deal. Only about 40% of these exports are expected to remain exempt.
+    sources: KNN India
+
+[3404] (textiles) India's textile exports projected to reach $50-55B by 2029
+    According to ICICI, India's textile exports are projected to touch between $50 billion and $55 billion by the year 2029. This growth highlights the future expansion of the Indian textile sector.
+    sources: NewsBytes
+
+[3405] (textiles) Hidden gains in the India-EU trade deal beyond textiles and leather
+    The India-EU trade deal offers hidden gains beyond traditional sectors like textiles and leather. The text discusses the broader implications of trade agreements for Indian industries.
+    sources: The Pamphlet
+
 [3387] (brand-moves) Cellecor Names Anil Gupta as New CEO
     Cellecor has announced the appointment of Anil Gupta as its new Chief Executive Officer. The leadership change is part of the company's recent developments in retail India news.
     sources: Indian Retailer
@@ -16,7 +48,7 @@
 
 [3358] (funding) Traya raises Rs 500 crore in Series C
     Traya has raised Rs 500 crore in a Series C funding round. The investment was led by Verlinvest to expand its offline network.
-    sources: ET Retail
+    sources: ET Retail, https://ascendants.in/
 
 [3359] (d2c) LEGXI crosses Rs 1.75 crore revenue in first year
     LEGXI, backed by Arshdeep Singh, has crossed Rs 1.75 crore in revenue during its first year of operations. The brand has also built a 10,000-member collector base.
@@ -28,7 +60,7 @@
 
 [3361] (funding) Mainrōse Raises Rs 15 Crore in Seed Funding
     Mainrōse has raised Rs 15 crore in seed funding. The funding round was led by Unilever Ventures.
-    sources: Indian Startup Times, https://ascendants.in/
+    sources: Indian Startup Times, https://ascendants.in/, ET Entrepreneur
 
 [3364] (retail) Kimirica Adds New Store to Its Retail Network in New Delhi
     Kimirica has expanded its retail network by adding a new store in New Delhi. The announcement highlights the brand's continued retail presence expansion in the region.
@@ -64,7 +96,7 @@
 
 [3341] (funding) Five Lasercut secures Rs 20 Cr funding
     Five Lasercut has raised Rs 20 crore from a fund led by Negen Capital. The investment will support the company's business operations.
-    sources: Manufacturing Today India
+    sources: Manufacturing Today India, BW Disrupt
 
 [3343] (retail) Carter's Announces India Retail Launch in Bengaluru
     Carter's has announced its India retail launch with the opening of three exclusive stores in Bengaluru. The brand is known as America's number one baby and kids clothing brand.
