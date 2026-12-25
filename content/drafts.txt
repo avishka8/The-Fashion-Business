@@ -1,3 +1,19 @@
+[3410] (brand-moves) IRA Appoints Rajesh Kumar Prasad as Chief Operating Officer
+    IRA has appointed Rajesh Kumar Prasad as its new Chief Operating Officer. The announcement details the leadership change within the company.
+    sources: Indian Retailer
+
+[3411] (funding) Five Lasercut Raises Rs 20 Crore for Operations
+    Five Lasercut has raised Rs 20 crore. The funds will be used to expand its precision manufacturing operations.
+    sources: https://ascendants.in/
+
+[3415] (textiles) China drives 99% of key Indian yarn export gains
+    China is driving ninety-nine percent of key Indian yarn export gains. The text raises questions about the cost of this reliance.
+    sources: Fibre2Fashion
+
+[3416] (textiles) Can India's trade deals beat China's export dominance?
+    This piece explores whether India's trade agreements can overcome China's dominance in exports through an explanation of the tariff math. It focuses on the trade and export dynamics between India and China.
+    sources: The Financial Express
+
 [3396] (funding) Savitar Enterprises raises $45 million
     Savitar Enterprises has raised $45 million from RMB Capitalworks. The company also plans to hire 1,000 employees in India.
     sources: The Economic Times
@@ -68,7 +84,7 @@
 
 [3366] (funding) Zouk raises Rs 75 crore in Series C funding
     Direct-to-consumer brand Zouk has raised Rs 75 crore in a Series C funding round. The investment round was led by Tata Capital.
-    sources: SiliconIndia
+    sources: SiliconIndia, Indian Retailer
 
 [3367] (policy) Trade deals and UN lifeline drive twin export push
     Bangladesh receives a UN lifeline while India seals new trade deals. These developments form a twin export push for the region.
@@ -80,7 +96,7 @@
 
 [3369] (textiles) India's RMG exports grow 11.9% in Sept-Nov 2026-27
     India's ready-made garment exports registered an average growth of 11.9% during the period of September to November 2026-27. The snippet highlights the export performance of the sector during these months without detailing further reasons or entities.
-    sources: Apparel Views
+    sources: Apparel Views, Apparel Views
 
 [3372] (textiles) India's textile exports projected to reach $50-55 billion by 2029
     According to ICICI, India's textile exports are expected to reach between $50 and $55 billion by the year 2029. The projection highlights the future growth of the country's textile sector.
@@ -204,7 +220,7 @@
 
 [3293] (retail) Apparel Group opens Victoria’s Secret store in Chennai
     Apparel Group has opened a full-assortment Victoria’s Secret store in Chennai. The new location offers the brand's complete range of products.
-    sources: Retail4growth, SMEStreet
+    sources: Retail4growth, SMEStreet, Indian Retailer
 
 [3294] (d2c) The Pant Project aims to expand its share in India's wardrobe
     The Pant Project is looking to capture a larger share of the wardrobe market in India. The text provides limited information regarding this business strategy.
