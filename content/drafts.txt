@@ -1,3 +1,27 @@
+[3418] (funding) Consumer and retail brands raise over Rs 996 crore
+    Consumer and retail brands have collectively raised over Rs 996 crore in the weekly funding recap. The report details the capital raised by these companies during the week.
+    sources: ET Retail
+
+[3420] (funding) A91 Partners invests Rs 250 crore in Bergner India
+    A91 Partners has invested Rs 250 crore in Bergner India. The investment aims to support the company's expansion and manufacturing push.
+    sources: ET Retail
+
+[3424] (d2c) UPI overtakes cash on delivery on D2C websites
+    According to a GoKwik report, UPI has overtaken cash on delivery on D2C websites for the first time. The report highlights a significant shift in payment preferences within the D2C sector.
+    sources: MediaNews4U
+
+[3425] (retail) Broadway Builds Experience-Led Retail Ecosystem Across India
+    Broadway is building an experience-led retail ecosystem across India. The initiative focuses on moving beyond traditional shopping.
+    sources: Indian Retailer
+
+[3426] (textiles) India trade pacts may add $6.6 bn in exports by FY31
+    ICRA reports that India's trade pacts could potentially add $6.6 billion in exports by the fiscal year 2031. The snippet outlines the projected export growth resulting from these trade agreements.
+    sources: Fibre2Fashion
+
+[3430] (policy) India-EU FTA to boost export competitiveness: FICCI
+    FICCI states that the India-EU Free Trade Agreement will boost the export competitiveness of India. The text highlights the expected benefits of the trade agreement for Indian exports.
+    sources: Fibre2Fashion
+
 [3410] (brand-moves) IRA Appoints Rajesh Kumar Prasad as Chief Operating Officer
     IRA has appointed Rajesh Kumar Prasad as its new Chief Operating Officer. The announcement details the leadership change within the company.
     sources: Indian Retailer
@@ -152,7 +176,7 @@
 
 [3336] (textiles) About 40% of India's exports may be exempt from US tariffs
     According to GTRI, about 40% of India's exports may be exempted from additional US tariffs. Meanwhile, 53% of exports may face a 17% duty.
-    sources: ET Manufacturing
+    sources: ET Manufacturing, ET Retail
 
 [3340] (textiles) Filatex India sees demand rise, guides 15% volume growth
     Filatex India expects textile demand to rise following the India-EU trade deal. The company has guided for a 15% volume growth.
@@ -168,7 +192,7 @@
 
 [3316] (d2c) UPI beats COD for the first time in D2C
     According to a GoKwik report, UPI has surpassed cash on delivery for the first time in the direct-to-consumer sector. This shift is accompanied by an 83% surge in orders from Tier 3 regions.
-    sources: Storyboard18
+    sources: Storyboard18, Storyboard18
 
 [3321] (policy) India and EU sign landmark free trade agreement
     India and the EU have signed a landmark free trade agreement. The agreement eliminates duties on textiles, apparel, and leather.
