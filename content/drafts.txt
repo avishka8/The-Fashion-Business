@@ -1,3 +1,27 @@
+[3463] (funding) Kharesiya Brands Secures Rs 20 Cr for Portfolio Expansion
+    Kharesiya Brands has secured Rs 20 crore in funding. The capital will be used to expand its consumer brand portfolio.
+    sources: Indian Retailer
+
+[3465] (retail) Shoppers Stop Launches Annual End of Season Sale
+    Shoppers Stop has launched its annual End of Season Sale. The sale features discounts across more than 500 premium brands.
+    sources: Indian Retailer
+
+[3467] (funding) KleeNest in talks to raise Rs 28 crore from Sharrp Ventures
+    Sauce-backed home care startup KleeNest is in talks to raise ₹28 crore from Sharrp Ventures. The investment arm is the family office of Marico's founding Mariwala family.
+    sources: Instagram
+
+[3468] (retail) Myntra products now available on Sastodeal
+    Indian fashion brand Myntra has made its products available on Sastodeal. This development expands the reach of Myntra's product offerings through the Sastodeal platform.
+    sources: TechPana
+
+[3470] (funding) Puchkaman Raises Rs 1.85 Crore Seed Round
+    Puchkaman has successfully raised Rs 1.85 crore in a seed funding round. The funding details were announced in the recent snippet.
+    sources: Bharat Fast
+
+[3471] (retail) US kidswear brand Carter's enters India with three stores
+    US kidswear brand Carter's has entered the Indian market by opening three stores in Bengaluru. The brand plans to expand its footprint by targeting 30 outlets within a year.
+    sources: ET Retail
+
 [3456] (retail) Indian Consumer Challenges as Business Opportunities
     This text discusses how various challenges faced by Indian consumers can be transformed into viable business opportunities within the market. It highlights the intersection of consumer pain points and commercial strategies.
     sources: India Retailing
@@ -60,7 +84,7 @@
 
 [3424] (d2c) UPI overtakes cash on delivery on D2C websites
     According to a GoKwik report, UPI has overtaken cash on delivery on D2C websites for the first time. The report highlights a significant shift in payment preferences within the D2C sector.
-    sources: MediaNews4U
+    sources: MediaNews4U, MediaBrief
 
 [3425] (retail) Broadway Builds Experience-Led Retail Ecosystem Across India
     Broadway is building an experience-led retail ecosystem across India. The initiative focuses on moving beyond traditional shopping.
