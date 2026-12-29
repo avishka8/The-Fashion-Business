@@ -1,3 +1,71 @@
+[3529] (funding) Uppercase raises Rs 29.06 Cr in Series B funding
+    Uppercase has raised Rs 29.06 Cr in its ongoing Series B funding round. The company secured this capital as part of its ongoing financial growth.
+    sources: BW Disrupt
+
+[3530] (funding) The Souled Store attracts investment from Amara Partners
+    The Souled Store has attracted investment from Amara Partners. The snippet details this financial transaction involving the two entities.
+    sources: Indian Retailer
+
+[3531] (retail) 2026 Review: Bharat retail trends and AI integration
+    The article reviews shopping trends in Bharat for the year 2026, highlighting increased consumer spending and the role of artificial intelligence.
+    sources: ET Entrepreneur
+
+[3534] (d2c) Ankit Chona Builds Ice Cream Brand
+    Ankit Chona has built an ice cream brand named HOCCO following his journey with Havmor. The venture is valued at 2,700 crores.
+    sources: https://ascendants.in/
+
+[3535] (retail) Raymond Made to Measure Opens New Store in Pune
+    Raymond Made to Measure has expanded its retail presence by opening a new store in Pune. The announcement details the launch of the new retail location.
+    sources: Indian Retailer
+
+[3536] (retail) Shoppers Stop Q2 FY27 premium brand sales
+    Shoppers Stop recorded a 73 percent premium brand contribution to its department store sales in the second quarter of fiscal year 2027. The data highlights the performance of premium brands within the company's retail network during this period.
+    sources: ET Retail
+
+[3537] (retail) Superdry Kids Opens New Store at Pacific Mall in Jaipur
+    Superdry Kids has opened a new store at Pacific Mall in Jaipur. This launch expands the brand's retail presence in India.
+    sources: IFAB MEDIA
+
+[3538] (retail) Kiaasa Retail Opens Four New Exclusive Brand Outlets
+    Kiaasa Retail Limited has strengthened its pan-India retail presence with the opening of four new exclusive brand outlets. The expansion highlights the brand's continued retail growth in the Indian market.
+    sources: The Tribune
+
+[3539] (brand-moves) Levi's India expands wardrobe strategy for premiumisation
+    Levi's India is expanding its wardrobe strategy to cater to consumers who are seeking premiumisation and fashion diversity. This move focuses on the brand's approach to meeting evolving consumer demands in the Indian market.
+    sources: Industry Odisha
+
+[3541] (retail) Soch Launches Red Dot Sale with Up to 50% Off
+    Soch has announced its Red Dot Sale, offering discounts of up to 50 percent. The sale event is highlighted in the snippet.
+    sources: Passionate In Marketing
+
+[3542] (textiles) India's growing FTA network to boost textile and apparel exports
+    India's expanding network of Free Trade Agreements is expected to boost textile and apparel exports. The trade agreements aim to enhance market access for the sector.
+    sources: Fibre2Fashion
+
+[3543] (textiles) US trade deal to reduce tariff on Indian exports to 11.5%
+    According to the RBI, a US trade deal will cut the effective tariff on Indian exports to 11.5 percent. This development impacts Indian textile and export sectors.
+    sources: Fibre2Fashion
+
+[3544] (policy) Govt working on new National Textile Policy
+    The government is working on a new National Textile Policy. Consultations with the industry are currently underway.
+    sources: The Tribune
+
+[3547] (policy) ASSOCHAM seeks duty removal on rayon-grade wood pulp and MMF correction
+    ASSOCHAM has outlined pre-budget expectations regarding the textile sector. The chamber seeks the removal of duty on rayon-grade wood pulp and the correction of the MMF inverted duty structure.
+    sources: ET Retail
+
+[3548] (textiles) Festive Season Lifts Indian Exporters in US and Europe
+    Indian exporters experienced a boost during the festive season as textile and food products gained traction in the US and Europe. The demand reflects positive movement for the textiles sector in key international markets.
+    sources: Industry Odisha
+
+[3549] (textiles) Can India turn trade deals into an export boom?
+    The article discusses whether India can leverage trade deals to drive a major export boom, referencing a massive market valuation of Rs 1,500 lakh crore. It examines the potential impact of trade agreements on the country's export sector.
+    sources: The Times of India
+
+[3551] (textiles) UP village women turn waterway weed into handmade fashion
+    Women from a village in Uttar Pradesh are creating handmade fashion using a weed that chokes waterways. Their creations transform this invasive plant into innovative textile products.
+    sources: The Times of India
+
 [3515] (funding) D2C Travel Brand Uppercase Secures Rs 29 Crore in Funding
     D2C travel brand Uppercase has attracted Rs 29 crore in fresh funding. The capital was secured recently according to the funding alert.
     sources: Indian Retailer
@@ -88,7 +156,7 @@
 
 [3485] (textiles) India overtakes Turkiye as UK's third-largest apparel supplier
     India has surpassed Turkiye to become the third-largest supplier of apparel to the UK. This indicates a shift in the UK's apparel supply chain dynamics involving Indian manufacturers and exporters.
-    sources: Fibre2Fashion, Fibre2Fashion
+    sources: Fibre2Fashion, Fibre2Fashion, Fibre2Fashion
 
 [3486] (policy) PHMA calls for revival of dormant Textile Policy 2025-30
     The PHMA has called for the revival of the dormant Textile Policy 2025-30. The snippet highlights the appeal for policy action regarding the textile sector.
