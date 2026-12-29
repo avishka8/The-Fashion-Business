@@ -1,3 +1,35 @@
+[3515] (funding) D2C Travel Brand Uppercase Secures Rs 29 Crore in Funding
+    D2C travel brand Uppercase has attracted Rs 29 crore in fresh funding. The capital was secured recently according to the funding alert.
+    sources: Indian Retailer
+
+[3516] (funding) Indian startups build revenue without venture capital
+    During a year when Indian tech startups raised $13 billion from investors, some founders built businesses generating hundreds of crores in revenue without venture capital funding. The text specifically notes a Bengaluru couple who started such a business.
+    sources: Instagram
+
+[3518] (retail) SNITCH Opens 150th Store in Bengaluru
+    SNITCH has opened its 150th store in Bengaluru. The retail expansion marks a new milestone for the brand.
+    sources: Indian Retailer
+
+[3519] (retail) SNITCH Opens New Store in Sikar, Rajasthan
+    SNITCH has expanded its retail footprint by opening a new store in Sikar, Rajasthan. The announcement marks the latest retail expansion for the brand.
+    sources: Indian Retailer
+
+[3521] (retail) KAPSONS Opens First Flagship Store In Raipur
+    KAPSONS has opened its first flagship store in Raipur, marking the brand's entry into the Chhattisgarh market.
+    sources: IFAB MEDIA
+
+[3522] (retail) AMPM Focuses on Experiential Retail
+    AMPM is implementing a business strategy centered on experiential retail. The approach focuses on creating immersive retail experiences for consumers.
+    sources: Indian Retailer
+
+[3523] (textiles) Trade deals may aid textile sector recovery
+    Trade deals could potentially help the textile sector recover following a turbulent period in 2026. The text discusses the outlook for the textile industry in relation to trade agreements.
+    sources: Business Standard
+
+[3526] (textiles) Handlooms take centre stage in 2026 fashion wrap
+    The fashion wrap highlights handlooms taking centre stage in 2026. The text focuses on the prominence of handloom traditions.
+    sources: The New Indian Express
+
 [3489] (d2c) 10 Indian startups built Rs 100 crore businesses without VC funding
     Ten Indian startups achieved Rs 100 crore businesses without venture capital funding in 2026. The text notes these startups built their businesses successfully without external financial backing.
     sources: Indian Startup News
@@ -12,7 +44,7 @@
 
 [3498] (retail) Carter's Announces India Retail Launch in Bengaluru
     Carter's has announced its India retail launch with the opening of three exclusive stores in Bengaluru. The brand is known as America's number one baby and kids clothing brand.
-    sources: Business Standard
+    sources: Business Standard, indiagazette.com
 
 [3499] (retail) Ample Group Opens LEGO Store in Vasant Kunj
     Ample Group has opened a new LEGO store located in Vasant Kunj. The launch expands the brand's retail presence in the specified location.
@@ -20,7 +52,7 @@
 
 [3501] (retail) ALDO Reopens At Palladium Mumbai
     ALDO has reopened its store at Palladium Mumbai. The location features a refreshed retail space.
-    sources: IFAB MEDIA
+    sources: IFAB MEDIA, IFAB MEDIA
 
 [3502] (retail) Indian Retail Growth Faces Cost Squeeze In 2027
     Indian retail growth is facing a cost squeeze in the year 2027. The provided text outlines this upcoming financial pressure on the retail sector.
@@ -56,7 +88,7 @@
 
 [3485] (textiles) India overtakes Turkiye as UK's third-largest apparel supplier
     India has surpassed Turkiye to become the third-largest supplier of apparel to the UK. This indicates a shift in the UK's apparel supply chain dynamics involving Indian manufacturers and exporters.
-    sources: Fibre2Fashion
+    sources: Fibre2Fashion, Fibre2Fashion
 
 [3486] (policy) PHMA calls for revival of dormant Textile Policy 2025-30
     The PHMA has called for the revival of the dormant Textile Policy 2025-30. The snippet highlights the appeal for policy action regarding the textile sector.
@@ -148,7 +180,7 @@
 
 [3445] (policy) AEPC Chairman Meets Shri Piyush Goyal on India's Trade Hattrick
     The AEPC Chairman met and congratulated Shri Piyush Goyal regarding India's trade hattrick. During the meeting, the Chairman sought zero-duty access for Indian cotton garments in the United States.
-    sources: Apparel Views
+    sources: Apparel Views, Apparel Views
 
 [3418] (funding) Consumer and retail brands raise over Rs 996 crore
     Consumer and retail brands have collectively raised over Rs 996 crore in the weekly funding recap. The report details the capital raised by these companies during the week.
