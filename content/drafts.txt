@@ -1,3 +1,35 @@
+[3554] (retail) Jaipur Kurti Opens New Store and Targets Expansion
+    Jaipur Kurti has opened a new store in Panipat. The brand is targeting a total of 50 outlets by March 2027.
+    sources: Indian Retailer
+
+[3556] (retail) Sunglass Hut Enters India's Premium Eyewear Market
+    Sunglass Hut is tapping into India's growing premium eyewear market. The brand aims to expand its retail presence in the country.
+    sources: Indian Retailer
+
+[3557] (retail) CITIZEN opens at Phoenix Mall of Asia in Bengaluru
+    CITIZEN has opened a new store at Phoenix Mall of Asia in Bengaluru. The store features an exclusive Bulova watch collection.
+    sources: IFAB MEDIA
+
+[3558] (retail) Jaipur Kurti Expands Retail Presence With Panipat Store
+    Jaipur Kurti has expanded its retail footprint by opening a new store in Panipat. The expansion is part of the brand's ongoing efforts to increase its physical retail presence.
+    sources: Passionate In Marketing
+
+[3559] (d2c) Omnichannel Retail and D2C Brands in 2026
+    Consumer shifts and omnichannel retail played a defining role for direct-to-consumer brands in 2026. The text highlights the transition from consumer shifts to omnichannel retail strategies.
+    sources: Indian Retailer
+
+[3561] (retail) Top 10 Best Retailtech Companies In India In 2027
+    This text provides a list of the top ten retail technology companies in India for the year 2027. It serves as an overview of the leading retailtech firms operating within the Indian market.
+    sources: Inventiva
+
+[3562] (textiles) India Maps Textile Firms to Push Exports
+    India has mapped 2.62 lakh textile firms in an effort to push its exports to $100 billion. The initiative focuses on the textile and export sector to drive growth.
+    sources: Industry Odisha
+
+[3563] (textiles) Beyond the GI Tag: Kashmir Handicrafts Need Recognition
+    Kashmir's handicrafts require more than just a Geographical Indication (GI) tag for support. The text discusses the broader needs of the region's traditional craft sector.
+    sources: thekashmirimages.com
+
 [3529] (funding) Uppercase raises Rs 29.06 Cr in Series B funding
     Uppercase has raised Rs 29.06 Cr in its ongoing Series B funding round. The company secured this capital as part of its ongoing financial growth.
     sources: BW Disrupt
@@ -84,7 +116,7 @@
 
 [3521] (retail) KAPSONS Opens First Flagship Store In Raipur
     KAPSONS has opened its first flagship store in Raipur, marking the brand's entry into the Chhattisgarh market.
-    sources: IFAB MEDIA
+    sources: IFAB MEDIA, Indian Retailer, IFAB MEDIA
 
 [3522] (retail) AMPM Focuses on Experiential Retail
     AMPM is implementing a business strategy centered on experiential retail. The approach focuses on creating immersive retail experiences for consumers.
