@@ -1,3 +1,31 @@
+[3591] (retail) Banjara Trail Opens First Flagship Store in Sultanpur, Delhi
+    Banjara Trail has opened its first flagship store. The new retail location is situated in Sultanpur, Delhi.
+    sources: Indian Retailer
+
+[3592] (retail) Fabletics Brings Fashion, Fitness and Technology to India
+    Fabletics is bringing fashion, fitness, and technology together in India. The brand aims to combine these elements for the Indian market.
+    sources: Indian Retailer
+
+[3593] (retail) ASICS Reports Revenue Growth in India
+    ASICS has recorded 42.3 percent revenue growth in India in FY26. The sports brand achieved this significant financial growth within the Indian market according to the latest figures.
+    sources: Indian Retailer
+
+[3594] (retail) Kiaasa Retail Opens Four New Exclusive Brand Outlets
+    Kiaasa Retail Limited has opened four new exclusive brand outlets across India. The expansion adds to the company's retail footprint.
+    sources: Kalkine India
+
+[3595] (retail) RECODE Studios Launches Express Delivery in Three Cities
+    RECODE Studios has launched express delivery services across three cities. The brand aims to enhance its fulfillment capabilities for customers.
+    sources: Indian Retailer
+
+[3598] (policy) PHDCCI seeks zero import duty on rayon-grade wood pulp for textiles
+    The PHDCCI has requested a zero import duty on rayon-grade wood pulp in Budget 2027. The proposed measure aims to boost textile manufacturing in the sector.
+    sources: SME Futures
+
+[3599] (policy) India-EU FTA bargaining power and textile gains
+    The text discusses how bargaining power will shape India's economic gains from the proposed EU Free Trade Agreement. It focuses on the strategic positioning of India in trade negotiations affecting the sector.
+    sources: Hindustan Times
+
 [3576] (other-business) Indian startups that shut down in 2026
     The snippet discusses Indian startups that shut down in 2026 amid mounting losses and millions of users. No specific fashion brands or additional business details are provided in the text.
     sources: Business Today
@@ -140,7 +168,7 @@
 
 [3547] (policy) ASSOCHAM seeks duty removal on rayon-grade wood pulp and MMF correction
     ASSOCHAM has outlined pre-budget expectations regarding the textile sector. The chamber seeks the removal of duty on rayon-grade wood pulp and the correction of the MMF inverted duty structure.
-    sources: ET Retail
+    sources: ET Retail, ET Retail
 
 [3548] (textiles) Festive Season Lifts Indian Exporters in US and Europe
     Indian exporters experienced a boost during the festive season as textile and food products gained traction in the US and Europe. The demand reflects positive movement for the textiles sector in key international markets.
