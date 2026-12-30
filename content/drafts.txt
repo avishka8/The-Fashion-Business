@@ -1,3 +1,23 @@
+[3567] (retail) BlackBerrys Opens New Retail Store in Bihta, Patna
+    Apparel brand BlackBerrys has expanded its physical retail presence by opening a new store in Bihta, Patna. The opening adds to the brand's retail footprint in the region.
+    sources: Indian Retailer
+
+[3568] (retail) Global Brands and Distributors Driving Fashion Growth in India
+    International fashion brands are experiencing growth in the Indian market. Distributors are playing a key role in driving this expansion.
+    sources: Mena FN
+
+[3569] (retail) British Beauty Brand LUSH Enters Jaipur
+    British beauty brand LUSH has entered the Jaipur market. The expansion includes a launch at Pacific Mall.
+    sources: Indian Retailer
+
+[3572] (retail) Myntra's AI tools drive higher orders and new customers for sellers
+    Myntra's AI tools have driven 20 percent higher orders for sellers. The technology also resulted in 30 percent more new customers for sellers on the platform.
+    sources: ET Retail
+
+[3573] (textiles) A trade-up for India’s exporters, but there’s a catch
+    India's exporters face a trade-up scenario that comes with a catch. The text discusses trade developments relevant to the textiles and exports sector.
+    sources: The Economic Times
+
 [3554] (retail) Jaipur Kurti Opens New Store and Targets Expansion
     Jaipur Kurti has opened a new store in Panipat. The brand is targeting a total of 50 outlets by March 2027.
     sources: Indian Retailer
@@ -20,7 +40,7 @@
 
 [3561] (retail) Top 10 Best Retailtech Companies In India In 2027
     This text provides a list of the top ten retail technology companies in India for the year 2027. It serves as an overview of the leading retailtech firms operating within the Indian market.
-    sources: Inventiva
+    sources: Inventiva, Inventiva
 
 [3562] (textiles) India Maps Textile Firms to Push Exports
     India has mapped 2.62 lakh textile firms in an effort to push its exports to $100 billion. The initiative focuses on the textile and export sector to drive growth.
