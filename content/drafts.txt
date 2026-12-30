@@ -1,3 +1,39 @@
+[3576] (other-business) Indian startups that shut down in 2026
+    The snippet discusses Indian startups that shut down in 2026 amid mounting losses and millions of users. No specific fashion brands or additional business details are provided in the text.
+    sources: Business Today
+
+[3579] (d2c) Sorry Sugar builds zero-added-sugar beverage and dessert ecosystem
+    Sorry Sugar is building an ecosystem centered around zero-added-sugar beverages and desserts. The brand focuses on offering alternative food and drink products.
+    sources: Indian Retailer
+
+[3582] (retail) Kiaasa Retail Expands India Network With Four New Stores
+    Kiaasa Retail has expanded its retail network in India with the opening of four new stores. The expansion adds to the brand's presence in the country.
+    sources: Indian Retailer
+
+[3583] (retail) Acquisitions reshape India's retail landscape in 2026
+    Acquisitions involving major players like Reliance Retail and Nykaa are reshaping India's retail and consumer landscape in 2026. The text highlights how these strategic business moves are transforming the market.
+    sources: ET Retail
+
+[3585] (retail) one8 Enters Physical Retail With First Store in Jaipur
+    one8 has entered physical retail by opening its first store at THE: KIT in Jaipur. The move marks the brand's expansion into brick-and-mortar retail locations.
+    sources: Indian Retailer
+
+[3586] (retail) One8 Makes Global Offline Retail Debut in Jaipur
+    One8 has made its global offline retail debut at THE: KIT in Jaipur. The brand's presence is established through this retail location.
+    sources: IFAB MEDIA
+
+[3587] (textiles) India-EU FTA tariff impact on yarn and cotton
+    The text examines whether an India-EU Free Trade Agreement tariff cut of 4 percent on yarn could offset an 11 percent cotton duty. It raises questions regarding the trade and cost implications for the textile sector.
+    sources: Fibre2Fashion
+
+[3588] (textiles) Drop in India Effective Tariff Rate Boosts Textiles
+    A decrease in India's effective tariff rate is expected to provide a boost to the country's textiles and apparel sector. The policy shift could positively impact industry growth and trade dynamics.
+    sources: WWD
+
+[3589] (policy) Centre weighs replacing RoDTEP and RoSCTL export schemes
+    The Centre is rethinking the continuation of export schemes as it weighs replacing RoDTEP and RoSCTL. This policy development affects the textiles and exports sector in India.
+    sources: The Economic Times
+
 [3567] (retail) BlackBerrys Opens New Retail Store in Bihta, Patna
     Apparel brand BlackBerrys has expanded its physical retail presence by opening a new store in Bihta, Patna. The opening adds to the brand's retail footprint in the region.
     sources: Indian Retailer
@@ -20,7 +56,7 @@
 
 [3554] (retail) Jaipur Kurti Opens New Store and Targets Expansion
     Jaipur Kurti has opened a new store in Panipat. The brand is targeting a total of 50 outlets by March 2027.
-    sources: Indian Retailer
+    sources: Indian Retailer, Indian Retailer
 
 [3556] (retail) Sunglass Hut Enters India's Premium Eyewear Market
     Sunglass Hut is tapping into India's growing premium eyewear market. The brand aims to expand its retail presence in the country.
