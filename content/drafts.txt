@@ -1,3 +1,35 @@
+[3613] (funding) 19 Indian Fashion Brands That Raised Funding in 2026
+    Nineteen Indian fashion brands successfully raised funding in the year 2026. The snippet outlines investment activities within the Indian fashion sector for this period.
+    sources: Apparel Resources
+
+[3615] (retail) Reebok Opens New Store in Odisha
+    Reebok has expanded its retail footprint by opening a new store in Odisha. The development marks a new retail addition for the brand in the region.
+    sources: Indian Retailer
+
+[3616] (retail) Indian Fashion Retail Outlook FY2027
+    Industry leaders weigh in on growth, premiumisation, consumer shifts, and the road ahead for Indian fashion retail in FY2027. The outlook discusses strategic perspectives on the future of the industry.
+    sources: IFAB MEDIA
+
+[3618] (retail) Adidas Expands Retail Footprint with New Store in Gaya, Bihar
+    Adidas has opened a new retail store in Gaya, Bihar. This launch expands the brand's retail presence in the region.
+    sources: Indian Retailer
+
+[3620] (d2c) The Souled Store FY26 revenue and profit grow
+    The Souled Store announced its financial results for FY26. Revenue grew by 42.5 percent to Rs 701 crore, and profit surged during the period.
+    sources: Indian Retailer
+
+[3621] (retail) Cantabil Retail announces new store openings for December 2026
+    Cantabil Retail has announced new store openings scheduled for December 2026. The announcement details the ongoing retail expansion plans for the brand.
+    sources: Kalkine India
+
+[3622] (retail) Indian Retail Outlook 2027: Experience-Led Growth
+    The outlook discusses the shift in Indian retail from mere expansion towards experience-led growth by the year 2027. It highlights the changing strategic focus within the retail sector.
+    sources: IFAB MEDIA
+
+[3629] (policy) India targets $1 trillion in exports via FTAs
+    India is targeting one trillion dollars in exports as Prime Minister Narendra Modi encourages states to utilize Free Trade Agreements. The initiative focuses on boosting the country's export capabilities.
+    sources: Fibre2Fashion
+
 [3601] (funding) India Startup Crisis: CEO Exits and Funding Pressure
     The Indian startup sector faces a crisis marked by 23 CEO exits, the shutdown of AI startups, and growing funding pressure. The text highlights challenges within the broader startup ecosystem related to leadership and capital.
     sources: PanAsiaBiz
@@ -16,7 +48,7 @@
 
 [3608] (textiles) US cotton textiles: Can Pakistan close the gap with India?
     The text questions whether Pakistan could close a $193.5 million gap with India in the US cotton textiles market based on the provided title and snippet.
-    sources: Fibre2Fashion
+    sources: Fibre2Fashion, Fibre2Fashion
 
 [3609] (policy) India explores trade boosts through US, EU, and Canada deals
     India is looking at potential trade boosts as deals involving the US, EU, and Canada open new avenues. These international agreements present strategic opportunities for trade development.
@@ -76,7 +108,7 @@
 
 [3587] (textiles) India-EU FTA tariff impact on yarn and cotton
     The text examines whether an India-EU Free Trade Agreement tariff cut of 4 percent on yarn could offset an 11 percent cotton duty. It raises questions regarding the trade and cost implications for the textile sector.
-    sources: Fibre2Fashion
+    sources: Fibre2Fashion, Fibre2Fashion
 
 [3588] (textiles) Drop in India Effective Tariff Rate Boosts Textiles
     A decrease in India's effective tariff rate is expected to provide a boost to the country's textiles and apparel sector. The policy shift could positively impact industry growth and trade dynamics.
