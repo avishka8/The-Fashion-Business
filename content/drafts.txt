@@ -1,3 +1,27 @@
+[3601] (funding) India Startup Crisis: CEO Exits and Funding Pressure
+    The Indian startup sector faces a crisis marked by 23 CEO exits, the shutdown of AI startups, and growing funding pressure. The text highlights challenges within the broader startup ecosystem related to leadership and capital.
+    sources: PanAsiaBiz
+
+[3602] (d2c) The Souled Store crosses Rs 700 Cr revenue in FY26
+    The Souled Store has crossed Rs 700 crore in revenue for FY26. During the same period, the company's profit jumped 2.6 times.
+    sources: Entrackr
+
+[3606] (textiles) India plans unified Bharat Pavilion for textiles
+    India is planning a unified 'Bharat Pavilion' to pitch textiles to global buyers. The initiative aims to showcase the country's textile sector on an international platform.
+    sources: Livemint
+
+[3607] (textiles) India-US trade deal brings growth hopes to garment units
+    An India-US trade deal offers new growth hopes to garment units in Gurugram. The agreement impacts both auto and garment sectors in the region.
+    sources: The Tribune
+
+[3608] (textiles) US cotton textiles: Can Pakistan close the gap with India?
+    The text questions whether Pakistan could close a $193.5 million gap with India in the US cotton textiles market based on the provided title and snippet.
+    sources: Fibre2Fashion
+
+[3609] (policy) India explores trade boosts through US, EU, and Canada deals
+    India is looking at potential trade boosts as deals involving the US, EU, and Canada open new avenues. These international agreements present strategic opportunities for trade development.
+    sources: Daily Finland
+
 [3591] (retail) Banjara Trail Opens First Flagship Store in Sultanpur, Delhi
     Banjara Trail has opened its first flagship store. The new retail location is situated in Sultanpur, Delhi.
     sources: Indian Retailer
@@ -164,7 +188,7 @@
 
 [3544] (policy) Govt working on new National Textile Policy
     The government is working on a new National Textile Policy. Consultations with the industry are currently underway.
-    sources: The Tribune
+    sources: The Tribune, ANI News
 
 [3547] (policy) ASSOCHAM seeks duty removal on rayon-grade wood pulp and MMF correction
     ASSOCHAM has outlined pre-budget expectations regarding the textile sector. The chamber seeks the removal of duty on rayon-grade wood pulp and the correction of the MMF inverted duty structure.
