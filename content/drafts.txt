@@ -1,3 +1,59 @@
+[3643] (d2c) India's Next Phase of D2C Growth
+    The text discusses what India's next phase of direct-to-consumer growth will demand as startups transition into enduring enterprises. No specific companies, funding figures, or additional details are provided in the snippet.
+    sources: BW Disrupt
+
+[3645] (funding) Kharesiya Brands Raises Rs 20 Cr in Funding
+    Kharesiya Brands has raised Rs 20 crore in its first institutional funding round. The text provides the headline and snippet regarding this financial transaction.
+    sources: BW Disrupt
+
+[3646] (d2c) Bengaluru footwear startups and market trends list
+    A list of 40 footwear brands and startups in Bengaluru, India, alongside market trends for December 2026, has been compiled. The text provides a directory-style overview of footwear businesses operating in the region.
+    sources: Tracxn
+
+[3649] (d2c) Powerlook builds Rs 175 crore revenue from Borivali shop
+    Brothers Amar and Raghav Pawar built the brand Powerlook, growing from a small shop in Borivali to achieving Rs 175 crore in revenue. The text details their journey in building the business.
+    sources: https://ascendants.in/
+
+[3650] (retail) Indian Speciality Retail Sector Outlook for Dec 2026
+    This text provides an outlook for the Indian speciality retail sector for December 2026. The snippet does not contain any additional details.
+    sources: Multibagg AI, Multibagg AI
+
+[3652] (d2c) Prepaid orders overtake cash on delivery for D2C brands
+    Logistics data shows that prepaid orders have overtaken cash on delivery across India's D2C brands. The shift highlights a change in consumer payment preferences within the Indian direct-to-consumer market.
+    sources: ET BrandEquity
+
+[3653] (brand-moves) 20 Global Brands Entered India in 2026
+    Twenty global brands expanded their presence by entering the Indian market in 2026. The text notes this milestone without providing further details on the specific companies or retail strategies involved.
+    sources: India Retailing
+
+[3657] (funding) The Souled Store secures backing from Amara Partners
+    The Souled Store has drawn backing from Amara Partners. The company is currently moving toward a $75 million revenue year.
+    sources: Dealroom
+
+[3660] (policy) PHDCCI urges removal of import duty on key textile raw material
+    The PHDCCI has urged the government to remove the import duty on key textile raw material for the 2027-28 budget. This policy request impacts the textiles and exports sector in India.
+    sources: ET Retail
+
+[3661] (retail) Retail leadership changes in 2026
+    The retail sector experienced leadership changes in 2026. These shifts included CEO changes and internal elevations at companies such as Myntra and Flipkart.
+    sources: ET Retail
+
+[3664] (textiles) Duty-free cotton imports extension will boost Indian exporters
+    The extension of duty-free cotton imports will boost the competitiveness of Indian apparel exporters. This development was noted by the AEPC based on the provided text.
+    sources: Cityairnews
+
+[3665] (policy) Centre Extends Customs Duty Exemption On Cotton Imports Till June 30
+    The Centre has extended the customs duty exemption on cotton imports. The exemption will remain in effect until June 30.
+    sources: Sarkaritel.com
+
+[3666] (textiles) Q1 2027 man-made fibre outlook
+    The Q1 2027 man-made fibre outlook explores the market dynamics between polyester and viscose buyers. It examines whether polyester can successfully win over buyers of viscose.
+    sources: Fibre2Fashion
+
+[3667] (fashion-week) Zee Media Fashion Week 2026 concludes
+    Zee Media Fashion Week 2026 featured runway moments and creative displays. Sarvodaya Hospital served as the official healthcare partner for the event.
+    sources: Facebook
+
 [3636] (retail) Libas' Nisha Khatri discusses regional markets and retail
     Nisha Khatri of Libas discusses the growth of regional markets and digital-first marketing strategies in fashion retail. The text touches upon key aspects of fashion retail expansion and brand strategy.
     sources: Adgully
