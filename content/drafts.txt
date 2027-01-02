@@ -1,3 +1,15 @@
+[3684] (funding) Puchkaman raises Rs 1.85 crore in seed funding
+    Puchkaman has raised Rs 1.85 crore in a seed funding round. The investment was led by BeyondSeed.
+    sources: ET HospitalityWorld
+
+[3687] (retail) 2026 Retail Review: Bharat Shops More with AI Support
+    The review examines consumer shopping trends in Bharat for the year 2026. It highlights an increase in shopping activity alongside the growing role of artificial intelligence.
+    sources: ET Entrepreneur
+
+[3693] (textiles) Yarn prices jump 60%, Centre eyes export floor price
+    Yarn prices have experienced a significant jump of 60 percent. In response to this price increase, the Centre is considering an export floor price.
+    sources: Industry Odisha
+
 [3672] (funding) Zepto Secures $48 Million Ahead of Proposed IPO
     Quick-commerce firm Zepto has secured $48 million in a funding round led by Glade Brook. The capital is raised ahead of the company's proposed IPO.
     sources: Indian Retailer
@@ -8,7 +20,7 @@
 
 [3676] (retail) Kiaasa Retail Opens Four New Exclusive Brand Outlets
     Kiaasa Retail Limited has strengthened its pan-India retail presence. The company achieved this by opening four new exclusive brand outlets.
-    sources: The Tribune
+    sources: The Tribune, ANI News
 
 [3677] (retail) V-Mart Retail Reports 27% Q3 Revenue Growth
     V-Mart Retail reported a 27% increase in Q3 revenue reaching ₹1,427 crore. During the same period, same-store sales growth (SSSG) hit 14%.
@@ -16,7 +28,7 @@
 
 [3678] (textiles) India targets $60 billion textile exports by FY28
     India is targeting $60 billion in textile exports by the fiscal year 2028. The country also plans to add 10,000 new exporters to achieve this goal.
-    sources: The Economic Times
+    sources: The Economic Times, Textile Today
 
 [3679] (policy) Government Extends Textile PLI Deadline to February 2027
     The government has extended the deadline for the Textile PLI scheme to February 28, 2027. The extension aims to encourage wider industry participation in the initiative.
