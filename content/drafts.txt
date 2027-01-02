@@ -1,3 +1,23 @@
+[3695] (textiles) Nitin Spinners Expands Yarn and Fabric Capacity
+    Nitin Spinners has added 22,000 MT of yarn capacity and 35 million metres of fabric capacity. The expansion highlights growth in the company's textile production capabilities.
+    sources: Apparel Resources
+
+[3698] (retail) Carter’s Enters India with Three Stores
+    Carter’s has entered the Indian market by opening three stores. The brand also aims to launch 30 outlets within a year.
+    sources: Indian Retailer
+
+[3699] (brand-moves) Brand Licensing in India: Top Trends Shaping the Industry in 2027
+    The text provides a title regarding brand licensing trends in India for 2027. However, no snippet text is provided to extract further details.
+    sources: Indian Retailer
+
+[3704] (policy) Govt extends textile PLI application deadline to 28 February
+    The government has extended the application deadline for the textile PLI scheme to 28 February. The announcement was made regarding the production-linked incentive initiative.
+    sources: Livemint
+
+[3705] (brand-moves) Amit Aggarwal launches AM:IT for everyday Indian pret
+    Designer Amit Aggarwal is reimagining everyday Indian pret with the introduction of a new label named AM:IT. The brand focuses on accessible daily wear within the Indian market.
+    sources: IndulgExpress
+
 [3684] (funding) Puchkaman raises Rs 1.85 crore in seed funding
     Puchkaman has raised Rs 1.85 crore in a seed funding round. The investment was led by BeyondSeed.
     sources: ET HospitalityWorld
@@ -48,7 +68,7 @@
 
 [3646] (d2c) Bengaluru footwear startups and market trends list
     A list of 40 footwear brands and startups in Bengaluru, India, alongside market trends for December 2026, has been compiled. The text provides a directory-style overview of footwear businesses operating in the region.
-    sources: Tracxn, Tracxn
+    sources: Tracxn, Tracxn, Tracxn, Tracxn
 
 [3649] (d2c) Powerlook builds Rs 175 crore revenue from Borivali shop
     Brothers Amar and Raghav Pawar built the brand Powerlook, growing from a small shop in Borivali to achieving Rs 175 crore in revenue. The text details their journey in building the business.
@@ -120,7 +140,7 @@
 
 [3613] (funding) 19 Indian Fashion Brands That Raised Funding in 2026
     Nineteen Indian fashion brands successfully raised funding in the year 2026. The snippet outlines investment activities within the Indian fashion sector for this period.
-    sources: Apparel Resources, Apparel Resources
+    sources: Apparel Resources, Apparel Resources, Apparel Resources
 
 [3615] (retail) Reebok Opens New Store in Odisha
     Reebok has expanded its retail footprint by opening a new store in Odisha. The development marks a new retail addition for the brand in the region.
